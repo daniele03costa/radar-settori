@@ -1,12 +1,10 @@
 {
  "passo": "usa-ampiezza",
- "esito": "ok",
- "ultimo_tentativo": "2026-12-01T10:40:33Z",
+ "esito": "errore",
+ "ultimo_tentativo": "2026-12-01T11:10:13Z",
  "ultimo_successo": "2026-12-01T10:40:33Z",
- "errori_di_fila": 0,
- "messaggio": "",
- "avvisi": [],
+ "errori_di_fila": 1,
+ "messaggio": "ERRORE: ETF senza dati: ['XLK']",
  "aggiornato": "2026-11-30",
- "settori": 11,
  "titoli": 500
 }
