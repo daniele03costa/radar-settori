@@ -1,12 +1,12 @@
 {
  "passo": "europa",
  "esito": "ok",
- "ultimo_tentativo": "2026-12-01T23:01:12Z",
- "ultimo_successo": "2026-12-01T23:01:12Z",
+ "ultimo_tentativo": "2026-12-02T17:51:23Z",
+ "ultimo_successo": "2026-12-02T17:51:23Z",
  "errori_di_fila": 0,
  "messaggio": "",
  "avvisi": [],
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-02",
  "titoli": 467,
  "totale": 472,
  "indici": 15,
@@ -37,11 +37,6 @@
    "t": "IR5B.IR",
    "nome": "Irish Continental Group",
    "dal": "2026-11-20"
-  },
-  {
-   "t": "REC.MI",
-   "nome": "Recordati",
-   "dal": "2026-11-24"
   }
  ],
  "indici_mancanti": [

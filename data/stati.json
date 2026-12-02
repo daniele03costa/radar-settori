@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-01",
- "generato": "2026-12-01T23:00:05Z",
+ "generato": "2026-12-02T17:49:56Z",
  "ritardo": {
-  "attesa": "2026-11-30",
+  "attesa": "2026-12-01",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-02",
- "ampiezza_sp500": 58.2,
+ "ampiezza_sp500": 58.3,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2025-04-09",
-  "ampiezza": 58.2,
+  "ampiezza": 58.3,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -56,13 +56,13 @@
    "stato_nome": "Attenzione",
    "dal": "2026-11-05",
    "livello": 6,
-   "ampiezza": 46.1,
+   "ampiezza": 46.7,
    "ampiezza_un_mese_fa": 62.7,
    "titoli_sopra": 35,
-   "titoli_totali": 76,
+   "titoli_totali": 75,
    "titoli_al_livello": 4,
    "titoli_che_mancano": 31,
-   "punti_dal_livello": 40.1,
+   "punti_dal_livello": 40.7,
    "drawdown": -18,
    "percentile_drawdown": 90
   },

@@ -1,14 +1,14 @@
 {
  "aggiornato": "2026-12-01",
- "generato": "2026-12-01T23:00:01Z",
+ "generato": "2026-12-02T17:49:52Z",
  "settori": [
   {
    "etf": "XLK",
    "nome": "Tecnologia",
-   "b200": 46.1,
-   "b50": 34.2,
-   "b20": 68.4,
-   "n": 76,
+   "b200": 46.7,
+   "b50": 34.7,
+   "b20": 69.3,
+   "n": 75,
    "sopra": 35,
    "soglia_default": 6,
    "simbolo_breadth": null,
@@ -152,9 +152,9 @@
  },
  "punto_nel_tempo": true,
  "indice": {
-  "b200": 58.2,
-  "b50": 62.7,
-  "n": 500
+  "b200": 58.3,
+  "b50": 62.9,
+  "n": 499
  },
  "parametri": {}
 }
