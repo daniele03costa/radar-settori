@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-02",
- "generato": "2026-12-02T17:51:23Z",
+ "generato": "2026-12-02T22:42:00Z",
  "ritardo": {
   "attesa": "2026-12-01",
   "sedute": 0
@@ -219,8 +219,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 13,
    "punti_dal_livello": 51.8,
-   "drawdown": -4.5,
-   "percentile_drawdown": 51
+   "drawdown": -4.3,
+   "percentile_drawdown": 49
   },
   {
    "etf": "ENERGIA",
@@ -238,8 +238,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 72.9,
-   "drawdown": -5.8,
-   "percentile_drawdown": 45
+   "drawdown": -5.7,
+   "percentile_drawdown": 44
   },
   {
    "etf": "MATERIALI",
@@ -257,7 +257,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 30.9,
-   "drawdown": -9.3,
+   "drawdown": -9.2,
    "percentile_drawdown": 73
   },
   {
@@ -429,7 +429,7 @@
    "titoli_che_mancano": 22,
    "punti_dal_livello": 51.3,
    "drawdown": -3.4,
-   "percentile_drawdown": 48
+   "percentile_drawdown": 47
   },
   {
    "etf": "DAX",
