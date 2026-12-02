@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-01",
- "generato": "2026-12-02T00:03:56Z",
+ "generato": "2026-12-02T17:56:28Z",
  "ritardo": {
-  "attesa": "2026-11-30",
+  "attesa": "2026-12-01",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-02",
- "ampiezza_indice": 39,
+ "ampiezza_indice": 38.9,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-07",
-  "ampiezza": 39,
+  "ampiezza": 38.9,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -32,7 +32,7 @@
    "ampiezza": 39.6,
    "titoli_sopra": 21,
    "titoli_totali": 53,
-   "drawdown": -8.5
+   "drawdown": -8.6
   }
  ],
  "cambi_recenti": [
@@ -48,7 +48,7 @@
    "ampiezza": 39.6,
    "titoli_sopra": 21,
    "titoli_totali": 53,
-   "drawdown": -8.5
+   "drawdown": -8.6
   },
   {
    "data": "2026-11-30",
@@ -59,10 +59,10 @@
    "a": "trigger",
    "da_nome": "Zona blu",
    "a_nome": "Trigger",
-   "ampiezza": 25.7,
-   "titoli_sopra": 38,
-   "titoli_totali": 148,
-   "drawdown": -16.6
+   "ampiezza": 26.2,
+   "titoli_sopra": 39,
+   "titoli_totali": 149,
+   "drawdown": -16.4
   },
   {
    "data": "2026-11-30",
@@ -73,9 +73,9 @@
    "a": "normale",
    "da_nome": "Attenzione",
    "a_nome": "Normale",
-   "ampiezza": 51.8,
-   "titoli_sopra": 116,
-   "titoli_totali": 224,
+   "ampiezza": 52,
+   "titoli_sopra": 117,
+   "titoli_totali": 225,
    "drawdown": -17
   },
   {
@@ -227,10 +227,10 @@
    "a": "blu",
    "da_nome": "Attenzione",
    "a_nome": "Zona blu",
-   "ampiezza": 11.5,
+   "ampiezza": 11.4,
    "titoli_sopra": 17,
-   "titoli_totali": 148,
-   "drawdown": -28.3
+   "titoli_totali": 149,
+   "drawdown": -28.1
   },
   {
    "data": "2026-11-18",
@@ -264,7 +264,7 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 14.7,
-   "drawdown": -37,
+   "drawdown": -35.9,
    "percentile_drawdown": 96,
    "trigger": {
     "data": "2026-11-27",
@@ -283,22 +283,22 @@
    "stato_nome": "Trigger",
    "dal": "2026-11-30",
    "livello": 17,
-   "ampiezza": 24.3,
-   "ampiezza_un_mese_fa": 32.4,
-   "titoli_sopra": 36,
-   "titoli_totali": 148,
+   "ampiezza": 24.8,
+   "ampiezza_un_mese_fa": 32.2,
+   "titoli_sopra": 37,
+   "titoli_totali": 149,
    "titoli_al_livello": 25,
-   "titoli_che_mancano": 11,
-   "punti_dal_livello": 7.3,
-   "drawdown": -17.3,
-   "percentile_drawdown": 86,
+   "titoli_che_mancano": 12,
+   "punti_dal_livello": 7.8,
+   "drawdown": -17.1,
+   "percentile_drawdown": 85,
    "trigger": {
     "data": "2026-11-30",
     "conferme": [
      "spinta di ampiezza a 20 sedute",
      "prezzo sopra la media 20 in salita"
     ],
-    "annullato_se_chiude_sotto": 12003.82
+    "annullato_se_chiude_sotto": 11818.4
    }
   },
   {
@@ -373,8 +373,8 @@
    "titoli_al_livello": 8,
    "titoli_che_mancano": 4,
    "punti_dal_livello": 13,
-   "drawdown": -9.1,
-   "percentile_drawdown": 78,
+   "drawdown": -9.2,
+   "percentile_drawdown": 79,
    "per_il_trigger": {
     "punti_che_mancano": 0,
     "ampiezza_obiettivo": 33.7,
@@ -411,15 +411,15 @@
    "stato_nome": "Cooldown",
    "dal": "2026-11-10",
    "livello": 21,
-   "ampiezza": 78,
+   "ampiezza": 76,
    "ampiezza_un_mese_fa": 38,
-   "titoli_sopra": 39,
+   "titoli_sopra": 38,
    "titoli_totali": 50,
    "titoli_al_livello": 10,
-   "titoli_che_mancano": 29,
-   "punti_dal_livello": 57,
-   "drawdown": -1.6,
-   "percentile_drawdown": 27
+   "titoli_che_mancano": 28,
+   "punti_dal_livello": 55,
+   "drawdown": -2.3,
+   "percentile_drawdown": 33
   },
   {
    "etf": "ASIA-COMUNICAZIONI",
@@ -437,8 +437,8 @@
    "titoli_al_livello": 15,
    "titoli_che_mancano": 6,
    "punti_dal_livello": 10.6,
-   "drawdown": -8.5,
-   "percentile_drawdown": 83
+   "drawdown": -8.6,
+   "percentile_drawdown": 84
   },
   {
    "etf": "ASIA-IMMOBILIARE",
@@ -487,13 +487,13 @@
    "stato_nome": "Normale",
    "dal": "2026-07-09",
    "livello": 24,
-   "ampiezza": 66.7,
+   "ampiezza": 64.1,
    "ampiezza_un_mese_fa": 66.7,
-   "titoli_sopra": 26,
+   "titoli_sopra": 25,
    "titoli_totali": 39,
    "titoli_al_livello": 9,
-   "titoli_che_mancano": 17,
-   "punti_dal_livello": 42.7,
+   "titoli_che_mancano": 16,
+   "punti_dal_livello": 40.1,
    "drawdown": 0,
    "percentile_drawdown": 0
   },
@@ -506,14 +506,14 @@
    "stato_nome": "Normale",
    "dal": "2026-11-02",
    "livello": 21,
-   "ampiezza": 40,
+   "ampiezza": 39,
    "ampiezza_un_mese_fa": 31.4,
-   "titoli_sopra": 42,
+   "titoli_sopra": 41,
    "titoli_totali": 105,
    "titoli_al_livello": 22,
-   "titoli_che_mancano": 20,
-   "punti_dal_livello": 19,
-   "drawdown": -2.3,
+   "titoli_che_mancano": 19,
+   "punti_dal_livello": 18,
+   "drawdown": -2.4,
    "percentile_drawdown": 43
   },
   {
@@ -570,8 +570,8 @@
    "titoli_al_livello": 14,
    "titoli_che_mancano": 22,
    "punti_dal_livello": 22.9,
-   "drawdown": -18.1,
-   "percentile_drawdown": 75
+   "drawdown": -18.5,
+   "percentile_drawdown": 76
   },
   {
    "etf": "SET50",
@@ -601,13 +601,13 @@
    "stato_nome": "Normale",
    "dal": "2026-11-27",
    "livello": 17,
-   "ampiezza": 31.4,
+   "ampiezza": 31.9,
    "ampiezza_un_mese_fa": 29.3,
-   "titoli_sopra": 60,
+   "titoli_sopra": 61,
    "titoli_totali": 191,
    "titoli_al_livello": 32,
-   "titoli_che_mancano": 28,
-   "punti_dal_livello": 14.4,
+   "titoli_che_mancano": 29,
+   "punti_dal_livello": 14.9,
    "drawdown": -7.7,
    "percentile_drawdown": 71
   },
@@ -646,8 +646,8 @@
    "titoli_al_livello": 17,
    "titoli_che_mancano": 69,
    "punti_dal_livello": 47.3,
-   "drawdown": -0.2,
-   "percentile_drawdown": 15
+   "drawdown": -0.3,
+   "percentile_drawdown": 16
   },
   {
    "etf": "NIKKEI-225",
@@ -658,14 +658,14 @@
    "stato_nome": "Normale",
    "dal": "2026-11-30",
    "livello": 15,
-   "ampiezza": 53.6,
-   "ampiezza_un_mese_fa": 54.5,
-   "titoli_sopra": 120,
-   "titoli_totali": 224,
+   "ampiezza": 53.8,
+   "ampiezza_un_mese_fa": 54.2,
+   "titoli_sopra": 121,
+   "titoli_totali": 225,
    "titoli_al_livello": 33,
-   "titoli_che_mancano": 87,
-   "punti_dal_livello": 38.6,
-   "drawdown": -17,
+   "titoli_che_mancano": 88,
+   "punti_dal_livello": 38.8,
+   "drawdown": -16.6,
    "percentile_drawdown": 84
   }
  ],

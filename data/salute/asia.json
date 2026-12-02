@@ -1,20 +1,16 @@
 {
  "passo": "asia",
  "esito": "ok",
- "ultimo_tentativo": "2026-12-02T00:03:57Z",
- "ultimo_successo": "2026-12-02T00:03:57Z",
+ "ultimo_tentativo": "2026-12-02T17:56:28Z",
+ "ultimo_successo": "2026-12-02T17:56:28Z",
  "errori_di_fila": 0,
  "messaggio": "",
  "avvisi": [],
  "aggiornato": "2026-12-01",
- "titoli": 1043,
+ "titoli": 1044,
  "totale": 1045,
  "indici": 6,
  "mancanti": [
-  {
-   "t": "6702.T",
-   "nome": "Fujitsu"
-  },
   {
    "t": "601059.SS",
    "nome": "Cinda Securities"
