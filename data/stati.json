@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-02",
- "generato": "2026-12-02T22:40:30Z",
+ "generato": "2026-12-03T04:09:23Z",
  "ritardo": {
-  "attesa": "2026-12-01",
+  "attesa": "2026-12-02",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-03",
- "ampiezza_sp500": 60.7,
+ "ampiezza_sp500": 60.5,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2025-04-09",
-  "ampiezza": 60.7,
+  "ampiezza": 60.5,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -56,13 +56,13 @@
    "stato_nome": "Attenzione",
    "dal": "2026-11-05",
    "livello": 6,
-   "ampiezza": 48,
+   "ampiezza": 47.4,
    "ampiezza_un_mese_fa": 56,
    "titoli_sopra": 36,
-   "titoli_totali": 75,
+   "titoli_totali": 76,
    "titoli_al_livello": 4,
    "titoli_che_mancano": 32,
-   "punti_dal_livello": 42,
+   "punti_dal_livello": 41.4,
    "drawdown": -18.8,
    "percentile_drawdown": 91
   },
@@ -73,13 +73,13 @@
    "stato_nome": "Cooldown",
    "dal": "2026-11-09",
    "livello": 5,
-   "ampiezza": 58.1,
-   "ampiezza_un_mese_fa": 61.3,
-   "titoli_sopra": 18,
-   "titoli_totali": 31,
+   "ampiezza": 56.7,
+   "ampiezza_un_mese_fa": 60,
+   "titoli_sopra": 17,
+   "titoli_totali": 30,
    "titoli_al_livello": 1,
-   "titoli_che_mancano": 17,
-   "punti_dal_livello": 53.1,
+   "titoli_che_mancano": 16,
+   "punti_dal_livello": 51.7,
    "drawdown": -6.8,
    "percentile_drawdown": 59
   },

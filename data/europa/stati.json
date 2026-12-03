@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-02",
- "generato": "2026-12-02T22:42:00Z",
+ "generato": "2026-12-03T04:11:01Z",
  "ritardo": {
-  "attesa": "2026-12-01",
+  "attesa": "2026-12-02",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-03",
- "ampiezza_indice": 67.8,
+ "ampiezza_indice": 68.3,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2022-10-17",
-  "ampiezza": 67.8,
+  "ampiezza": 68.3,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -106,7 +106,7 @@
    "titoli_che_mancano": 9,
    "punti_dal_livello": 38,
    "drawdown": -2.2,
-   "percentile_drawdown": 36
+   "percentile_drawdown": 35
   },
   {
    "etf": "OMX-HELSINKI-25",
@@ -219,8 +219,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 13,
    "punti_dal_livello": 51.8,
-   "drawdown": -4.3,
-   "percentile_drawdown": 49
+   "drawdown": -4.7,
+   "percentile_drawdown": 52
   },
   {
    "etf": "ENERGIA",
@@ -238,7 +238,7 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 72.9,
-   "drawdown": -5.7,
+   "drawdown": -5.8,
    "percentile_drawdown": 44
   },
   {
@@ -307,13 +307,13 @@
    "stato_nome": "Normale",
    "dal": "2022-10-13",
    "livello": 12,
-   "ampiezza": 60,
+   "ampiezza": 62.9,
    "ampiezza_un_mese_fa": 51.4,
-   "titoli_sopra": 21,
+   "titoli_sopra": 22,
    "titoli_totali": 35,
    "titoli_al_livello": 4,
-   "titoli_che_mancano": 17,
-   "punti_dal_livello": 48,
+   "titoli_che_mancano": 18,
+   "punti_dal_livello": 50.9,
    "drawdown": -2.8,
    "percentile_drawdown": 31
   },
@@ -326,13 +326,13 @@
    "stato_nome": "Normale",
    "dal": "2025-04-14",
    "livello": 10,
-   "ampiezza": 76,
+   "ampiezza": 80,
    "ampiezza_un_mese_fa": 68,
-   "titoli_sopra": 19,
+   "titoli_sopra": 20,
    "titoli_totali": 25,
    "titoli_al_livello": 2,
-   "titoli_che_mancano": 17,
-   "punti_dal_livello": 66,
+   "titoli_che_mancano": 18,
+   "punti_dal_livello": 70,
    "drawdown": -2.5,
    "percentile_drawdown": 41
   },
@@ -410,7 +410,7 @@
    "titoli_che_mancano": 21,
    "punti_dal_livello": 68,
    "drawdown": -2.1,
-   "percentile_drawdown": 39
+   "percentile_drawdown": 40
   },
   {
    "etf": "CONSUMI-DISCREZIONALI",
@@ -428,7 +428,7 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 22,
    "punti_dal_livello": 51.3,
-   "drawdown": -3.4,
+   "drawdown": -3.3,
    "percentile_drawdown": 47
   },
   {
@@ -459,13 +459,13 @@
    "stato_nome": "Normale",
    "dal": "2026-06-09",
    "livello": 20,
-   "ampiezza": 86.1,
+   "ampiezza": 88.9,
    "ampiezza_un_mese_fa": 75,
-   "titoli_sopra": 31,
+   "titoli_sopra": 32,
    "titoli_totali": 36,
    "titoli_al_livello": 7,
-   "titoli_che_mancano": 24,
-   "punti_dal_livello": 66.1,
+   "titoli_che_mancano": 25,
+   "punti_dal_livello": 68.9,
    "drawdown": 0,
    "percentile_drawdown": 0
   },
@@ -478,13 +478,13 @@
    "stato_nome": "Normale",
    "dal": "2023-01-02",
    "livello": 7,
-   "ampiezza": 72.5,
+   "ampiezza": 75,
    "ampiezza_un_mese_fa": 52.5,
-   "titoli_sopra": 29,
+   "titoli_sopra": 30,
    "titoli_totali": 40,
    "titoli_al_livello": 2,
-   "titoli_che_mancano": 27,
-   "punti_dal_livello": 65.5,
+   "titoli_che_mancano": 28,
+   "punti_dal_livello": 68,
    "drawdown": -6.1,
    "percentile_drawdown": 49
   },
@@ -497,15 +497,15 @@
    "stato_nome": "Normale",
    "dal": "2025-04-10",
    "livello": 12,
-   "ampiezza": 63.2,
+   "ampiezza": 64.2,
    "ampiezza_un_mese_fa": 50.5,
-   "titoli_sopra": 60,
+   "titoli_sopra": 61,
    "titoli_totali": 95,
    "titoli_al_livello": 11,
-   "titoli_che_mancano": 49,
-   "punti_dal_livello": 51.2,
+   "titoli_che_mancano": 50,
+   "punti_dal_livello": 52.2,
    "drawdown": -0.5,
-   "percentile_drawdown": 24
+   "percentile_drawdown": 25
   },
   {
    "etf": "FTSE-100",
@@ -515,14 +515,14 @@
    "stato": "normale",
    "stato_nome": "Normale",
    "dal": "2025-04-10",
-   "livello": 19,
+   "livello": 18,
    "ampiezza": 70,
    "ampiezza_un_mese_fa": 63,
    "titoli_sopra": 70,
    "titoli_totali": 100,
-   "titoli_al_livello": 19,
-   "titoli_che_mancano": 51,
-   "punti_dal_livello": 51,
+   "titoli_al_livello": 18,
+   "titoli_che_mancano": 52,
+   "punti_dal_livello": 52,
    "drawdown": 0,
    "percentile_drawdown": 0
   },

@@ -1,14 +1,14 @@
 {
  "aggiornato": "2026-12-02",
- "generato": "2026-12-02T22:40:25Z",
+ "generato": "2026-12-03T04:09:23Z",
  "settori": [
   {
    "etf": "XLK",
    "nome": "Tecnologia",
-   "b200": 48.0,
-   "b50": 32.0,
-   "b20": 62.7,
-   "n": 75,
+   "b200": 47.4,
+   "b50": 31.6,
+   "b20": 61.8,
+   "n": 76,
    "sopra": 36,
    "soglia_default": 6,
    "simbolo_breadth": null,
@@ -135,11 +135,11 @@
   {
    "etf": "XLU",
    "nome": "Utility",
-   "b200": 58.1,
-   "b50": 93.5,
-   "b20": 93.5,
-   "n": 31,
-   "sopra": 18,
+   "b200": 56.7,
+   "b50": 93.3,
+   "b20": 93.3,
+   "n": 30,
+   "sopra": 17,
    "soglia_default": 5,
    "simbolo_breadth": "SUTH",
    "dd": -6.8,
@@ -152,8 +152,8 @@
  },
  "punto_nel_tempo": true,
  "indice": {
-  "b200": 60.7,
-  "b50": 64.1,
+  "b200": 60.5,
+  "b50": 63.9,
   "n": 499
  },
  "parametri": {}
