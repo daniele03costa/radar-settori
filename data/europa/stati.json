@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-03",
- "generato": "2026-12-04T01:59:48Z",
+ "generato": "2026-12-04T05:30:02Z",
  "ritardo": {
   "attesa": "2026-12-03",
   "sedute": 0
@@ -143,8 +143,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 9,
    "punti_dal_livello": 46.6,
-   "drawdown": -8.7,
-   "percentile_drawdown": 54
+   "drawdown": -8.8,
+   "percentile_drawdown": 55
   },
   {
    "etf": "ISEQ",
@@ -162,8 +162,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 9,
    "punti_dal_livello": 65.9,
-   "drawdown": -2.5,
-   "percentile_drawdown": 31
+   "drawdown": -2.6,
+   "percentile_drawdown": 32
   },
   {
    "etf": "BEL-20",
@@ -295,8 +295,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 15,
    "punti_dal_livello": 78.2,
-   "drawdown": -0.5,
-   "percentile_drawdown": 16
+   "drawdown": -0.4,
+   "percentile_drawdown": 15
   },
   {
    "etf": "IBEX-35",
@@ -352,7 +352,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 18,
    "punti_dal_livello": 44,
-   "drawdown": -4,
+   "drawdown": -4.1,
    "percentile_drawdown": 44
   },
   {
@@ -466,7 +466,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 24,
    "punti_dal_livello": 58,
-   "drawdown": -3.5,
+   "drawdown": -3.6,
    "percentile_drawdown": 49
   },
   {
@@ -496,14 +496,14 @@
    "stato": "normale",
    "stato_nome": "Normale",
    "dal": "2025-04-10",
-   "livello": 19,
+   "livello": 18,
    "ampiezza": 68,
    "ampiezza_un_mese_fa": 70,
    "titoli_sopra": 68,
    "titoli_totali": 100,
-   "titoli_al_livello": 19,
-   "titoli_che_mancano": 49,
-   "punti_dal_livello": 49,
+   "titoli_al_livello": 18,
+   "titoli_che_mancano": 50,
+   "punti_dal_livello": 50,
    "drawdown": 0,
    "percentile_drawdown": 0
   },
