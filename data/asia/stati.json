@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-03",
- "generato": "2026-12-03T21:54:47Z",
+ "generato": "2026-12-04T06:09:36Z",
  "ritardo": {
-  "attesa": "2026-12-02",
+  "attesa": "2026-12-03",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-04",
- "ampiezza_indice": 38,
+ "ampiezza_indice": 37.9,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-07",
-  "ampiezza": 38,
+  "ampiezza": 37.9,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -32,7 +32,7 @@
    "ampiezza": 37.7,
    "titoli_sopra": 20,
    "titoli_totali": 53,
-   "drawdown": -8.5
+   "drawdown": -8.2
   },
   {
    "data": "2026-12-03",
@@ -62,7 +62,7 @@
    "ampiezza": 37.7,
    "titoli_sopra": 20,
    "titoli_totali": 53,
-   "drawdown": -8.5
+   "drawdown": -8.2
   },
   {
    "data": "2026-12-03",
@@ -292,7 +292,7 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 3,
    "punti_dal_livello": 5.8,
-   "drawdown": -36.4,
+   "drawdown": -36.9,
    "percentile_drawdown": 96,
    "trigger": {
     "data": "2026-11-27",
@@ -325,7 +325,7 @@
     "conferme": [
      "prezzo sopra la media 20 in salita"
     ],
-    "annullato_se_chiude_sotto": 10475.67
+    "annullato_se_chiude_sotto": 10476.28
    }
   },
   {
@@ -344,7 +344,7 @@
    "titoli_al_livello": 25,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 9.2,
-   "drawdown": -14.6,
+   "drawdown": -14.8,
    "percentile_drawdown": 82,
    "trigger": {
     "data": "2026-11-30",
@@ -352,7 +352,7 @@
      "spinta di ampiezza a 20 sedute",
      "prezzo sopra la media 20 in salita"
     ],
-    "annullato_se_chiude_sotto": 11818.4
+    "annullato_se_chiude_sotto": 11818
    }
   },
   {
@@ -371,8 +371,8 @@
    "titoli_al_livello": 42,
    "titoli_che_mancano": 0,
    "punti_dal_livello": -6.5,
-   "drawdown": -7.2,
-   "percentile_drawdown": 59,
+   "drawdown": -7.9,
+   "percentile_drawdown": 62,
    "per_il_trigger": {
     "punti_che_mancano": 11.5,
     "ampiezza_obiettivo": 26,
@@ -400,8 +400,8 @@
    "titoli_al_livello": 8,
    "titoli_che_mancano": 0,
    "punti_dal_livello": -0.3,
-   "drawdown": -9.5,
-   "percentile_drawdown": 81,
+   "drawdown": -9.9,
+   "percentile_drawdown": 83,
    "per_il_trigger": {
     "punti_che_mancano": 7,
     "ampiezza_obiettivo": 33.7,
@@ -426,8 +426,8 @@
    "titoli_al_livello": 15,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 8.7,
-   "drawdown": -8.5,
-   "percentile_drawdown": 83
+   "drawdown": -8.2,
+   "percentile_drawdown": 82
   },
   {
    "etf": "FTSE-TWSE-TAIWAN-50",
@@ -445,8 +445,8 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 24,
    "punti_dal_livello": 48,
-   "drawdown": -17.2,
-   "percentile_drawdown": 88
+   "drawdown": -17.5,
+   "percentile_drawdown": 89
   },
   {
    "etf": "NIFTY-50",
@@ -457,15 +457,15 @@
    "stato_nome": "Cooldown",
    "dal": "2026-11-10",
    "livello": 21,
-   "ampiezza": 74,
+   "ampiezza": 72,
    "ampiezza_un_mese_fa": 46,
-   "titoli_sopra": 37,
+   "titoli_sopra": 36,
    "titoli_totali": 50,
    "titoli_al_livello": 10,
-   "titoli_che_mancano": 27,
-   "punti_dal_livello": 53,
-   "drawdown": -3.2,
-   "percentile_drawdown": 40
+   "titoli_che_mancano": 26,
+   "punti_dal_livello": 51,
+   "drawdown": -3.3,
+   "percentile_drawdown": 41
   },
   {
    "etf": "ASIA-ENERGIA",
@@ -483,8 +483,8 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 18.4,
-   "drawdown": -11.6,
-   "percentile_drawdown": 70
+   "drawdown": -11.2,
+   "percentile_drawdown": 69
   },
   {
    "etf": "ASIA-IMMOBILIARE",
@@ -502,7 +502,7 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 25.5,
-   "drawdown": -9.3,
+   "drawdown": -9.5,
    "percentile_drawdown": 61
   },
   {
@@ -521,8 +521,8 @@
    "titoli_al_livello": 22,
    "titoli_che_mancano": 15,
    "punti_dal_livello": 14.2,
-   "drawdown": -2.3,
-   "percentile_drawdown": 42
+   "drawdown": -2.6,
+   "percentile_drawdown": 45
   },
   {
    "etf": "ASIA-UTILITY",
@@ -560,7 +560,7 @@
    "titoli_che_mancano": 18,
    "punti_dal_livello": 20,
    "drawdown": 0,
-   "percentile_drawdown": 13
+   "percentile_drawdown": 0
   },
   {
    "etf": "HANG-SENG",
@@ -578,8 +578,8 @@
    "titoli_al_livello": 14,
    "titoli_che_mancano": 21,
    "punti_dal_livello": 21.8,
-   "drawdown": -19,
-   "percentile_drawdown": 77
+   "drawdown": -19.4,
+   "percentile_drawdown": 78
   },
   {
    "etf": "ASIA-SANITA",
@@ -597,8 +597,8 @@
    "titoli_al_livello": 19,
    "titoli_che_mancano": 22,
    "punti_dal_livello": 31.4,
-   "drawdown": -0.3,
-   "percentile_drawdown": 16
+   "drawdown": -0.4,
+   "percentile_drawdown": 17
   },
   {
    "etf": "SET50",
@@ -616,8 +616,8 @@
    "titoli_al_livello": 7,
    "titoli_che_mancano": 27,
    "punti_dal_livello": 53.4,
-   "drawdown": -2.9,
-   "percentile_drawdown": 38
+   "drawdown": -3.7,
+   "percentile_drawdown": 43
   },
   {
    "etf": "ASIA-INDUSTRIALI",
@@ -635,8 +635,8 @@
    "titoli_al_livello": 32,
    "titoli_che_mancano": 28,
    "punti_dal_livello": 14.4,
-   "drawdown": -5,
-   "percentile_drawdown": 59
+   "drawdown": -5.3,
+   "percentile_drawdown": 60
   },
   {
    "etf": "CSI-300",
@@ -654,8 +654,8 @@
    "titoli_al_livello": 39,
    "titoli_che_mancano": 57,
    "punti_dal_livello": 19.1,
-   "drawdown": -2.1,
-   "percentile_drawdown": 23
+   "drawdown": -2.3,
+   "percentile_drawdown": 24
   },
   {
    "etf": "ASIA-FINANZIARI",
@@ -666,15 +666,15 @@
    "stato_nome": "Normale",
    "dal": "2025-04-10",
    "livello": 12,
-   "ampiezza": 54.5,
+   "ampiezza": 53.8,
    "ampiezza_un_mese_fa": 49,
-   "titoli_sopra": 79,
+   "titoli_sopra": 78,
    "titoli_totali": 145,
    "titoli_al_livello": 17,
-   "titoli_che_mancano": 62,
-   "punti_dal_livello": 42.5,
-   "drawdown": -0.4,
-   "percentile_drawdown": 18
+   "titoli_che_mancano": 61,
+   "punti_dal_livello": 41.8,
+   "drawdown": -0.5,
+   "percentile_drawdown": 20
   },
   {
    "etf": "NIKKEI-225",
@@ -692,8 +692,8 @@
    "titoli_al_livello": 33,
    "titoli_che_mancano": 89,
    "punti_dal_livello": 39.2,
-   "drawdown": -16.2,
-   "percentile_drawdown": 83
+   "drawdown": -14.9,
+   "percentile_drawdown": 79
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti (europa.json → soglie, altrimenti il 5° percentile dell'ampiezza dal 2005) e le regole di signals.js."

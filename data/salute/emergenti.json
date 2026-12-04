@@ -1,22 +1,19 @@
 {
  "passo": "emergenti",
- "esito": "ok",
- "ultimo_tentativo": "2026-12-03T21:55:25Z",
+ "esito": "errore",
+ "ultimo_tentativo": "2026-12-04T06:10:01Z",
  "ultimo_successo": "2026-12-03T21:55:25Z",
- "errori_di_fila": 0,
- "messaggio": "",
- "avvisi": [],
+ "errori_di_fila": 1,
+ "messaggio": "Emergenti: i dati nuovi sono più vecchi di quelli pubblicati, resta il file già pubblicato",
  "aggiornato": "2026-12-03",
  "titoli": 252,
  "totale": 253,
- "indici": 5,
  "mancanti": [
   {
    "t": "OROBLANCO.SN",
    "nome": "Pampa Investments (ex Oro Blanco)"
   }
  ],
- "fermi": [],
  "indici_mancanti": [
   {
    "nome": "S&P Merval",
@@ -31,6 +28,6 @@
    "yahoo": "WIG20.WA"
   }
  ],
- "indici_fermi": [],
- "cambi_mancanti": []
+ "fermi": [],
+ "indici_fermi": []
 }
