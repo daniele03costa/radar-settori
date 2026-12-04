@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-03",
- "generato": "2026-12-03T21:55:24Z",
+ "generato": "2026-12-04T11:21:31Z",
  "inizio": "2005-01-03",
  "calendario": "feriale",
  "regione": "Emergenti",
@@ -17,12 +17,12 @@
    "n": 11,
    "sopra": 8,
    "soglia_default": 18,
-   "dd": -1.6,
-   "ultimo": 3181.89,
+   "dd": -2.1,
+   "ultimo": 3167.8,
    "prezzo_tipo": "paniere",
    "titoli": 11,
-   "m1_eur": 7.8,
-   "m3_eur": 11.6
+   "m1_eur": 7.3,
+   "m3_eur": 11.1
   },
   {
    "etf": "EM-CONSUMI-DISCREZIONALI",
@@ -31,17 +31,17 @@
    "tipo": "settore",
    "paese": "Emergenti",
    "b200": 39.3,
-   "b50": 42.9,
-   "b20": 57.1,
+   "b50": 35.7,
+   "b20": 50.0,
    "n": 28,
    "sopra": 11,
    "soglia_default": 15,
-   "dd": -17.0,
-   "ultimo": 6708.88,
+   "dd": -16.4,
+   "ultimo": 6753.08,
    "prezzo_tipo": "paniere",
    "titoli": 28,
-   "m1_eur": 8.4,
-   "m3_eur": 0.8
+   "m1_eur": 9.1,
+   "m3_eur": 1.4
   },
   {
    "etf": "EM-BENI-DI-PRIMA-NECESSITA",
@@ -55,12 +55,12 @@
    "n": 31,
    "sopra": 20,
    "soglia_default": 29,
-   "dd": -6.9,
-   "ultimo": 3200.11,
+   "dd": -6.4,
+   "ultimo": 3215.59,
    "prezzo_tipo": "paniere",
    "titoli": 31,
-   "m1_eur": 3.6,
-   "m3_eur": -0.1
+   "m1_eur": 4.1,
+   "m3_eur": 0.4
   },
   {
    "etf": "EM-ENERGIA",
@@ -70,16 +70,16 @@
    "paese": "Emergenti",
    "b200": 23.1,
    "b50": 7.7,
-   "b20": 46.2,
+   "b20": 38.5,
    "n": 13,
    "sopra": 3,
    "soglia_default": 18,
-   "dd": -23.7,
-   "ultimo": 5064.89,
+   "dd": -23.6,
+   "ultimo": 5073.27,
    "prezzo_tipo": "paniere",
    "titoli": 13,
-   "m1_eur": -2.4,
-   "m3_eur": -13.7
+   "m1_eur": -2.3,
+   "m3_eur": -13.6
   },
   {
    "etf": "EM-FINANZIARI",
@@ -88,17 +88,17 @@
    "tipo": "settore",
    "paese": "Emergenti",
    "b200": 41.8,
-   "b50": 29.1,
-   "b20": 27.3,
+   "b50": 32.7,
+   "b20": 30.9,
    "n": 55,
    "sopra": 23,
    "soglia_default": 13,
-   "dd": -9.5,
-   "ultimo": 3929.09,
+   "dd": -9.0,
+   "ultimo": 3949.62,
    "prezzo_tipo": "paniere",
    "titoli": 55,
-   "m1_eur": -1.9,
-   "m3_eur": -7.1
+   "m1_eur": -1.4,
+   "m3_eur": -6.6
   },
   {
    "etf": "EM-SANITA",
@@ -112,12 +112,12 @@
    "n": 6,
    "sopra": 5,
    "soglia_default": 17,
-   "dd": -9.1,
-   "ultimo": 429.43,
+   "dd": -8.4,
+   "ultimo": 432.96,
    "prezzo_tipo": "paniere",
    "titoli": 6,
-   "m1_eur": 20.5,
-   "m3_eur": 12.7
+   "m1_eur": 21.5,
+   "m3_eur": 13.6
   },
   {
    "etf": "EM-INDUSTRIALI",
@@ -131,12 +131,12 @@
    "n": 27,
    "sopra": 17,
    "soglia_default": 18,
-   "dd": -5.6,
-   "ultimo": 7000.31,
+   "dd": -5.3,
+   "ultimo": 7025.6,
    "prezzo_tipo": "paniere",
    "titoli": 27,
-   "m1_eur": 5.6,
-   "m3_eur": 2.8
+   "m1_eur": 6.0,
+   "m3_eur": 3.2
   },
   {
    "etf": "EM-MATERIALI",
@@ -146,16 +146,16 @@
    "paese": "Emergenti",
    "b200": 20.9,
    "b50": 30.2,
-   "b20": 39.5,
+   "b20": 41.9,
    "n": 43,
    "sopra": 9,
    "soglia_default": 24,
-   "dd": -20.2,
-   "ultimo": 3578.71,
+   "dd": -20.0,
+   "ultimo": 3587.61,
    "prezzo_tipo": "paniere",
    "titoli": 43,
-   "m1_eur": -3.3,
-   "m3_eur": -18.2
+   "m1_eur": -3.1,
+   "m3_eur": -18.0
   },
   {
    "etf": "EM-IMMOBILIARE",
@@ -163,17 +163,17 @@
    "nome": "Immobiliare",
    "tipo": "settore",
    "paese": "Emergenti",
-   "b200": 40.0,
-   "b50": 50.0,
+   "b200": 30.0,
+   "b50": 40.0,
    "b20": 80.0,
    "n": 10,
-   "sopra": 4,
+   "sopra": 3,
    "soglia_default": 14,
    "dd": -13.5,
-   "ultimo": 779.12,
+   "ultimo": 779.33,
    "prezzo_tipo": "paniere",
    "titoli": 10,
-   "m1_eur": 3.3,
+   "m1_eur": 3.4,
    "m3_eur": -5.0
   },
   {
@@ -182,18 +182,18 @@
    "nome": "Utility",
    "tipo": "settore",
    "paese": "Emergenti",
-   "b200": 48.1,
-   "b50": 51.9,
+   "b200": 44.4,
+   "b50": 48.1,
    "b20": 77.8,
    "n": 27,
-   "sopra": 13,
+   "sopra": 12,
    "soglia_default": 24,
-   "dd": -14.3,
-   "ultimo": 3719.9,
+   "dd": -13.6,
+   "ultimo": 3750.37,
    "prezzo_tipo": "paniere",
    "titoli": 27,
-   "m1_eur": 5.7,
-   "m3_eur": -3.7
+   "m1_eur": 6.6,
+   "m3_eur": -2.9
   },
   {
    "etf": "IBOVESPA",
@@ -202,17 +202,17 @@
    "tipo": "indice",
    "paese": "Brasile",
    "b200": 38.2,
-   "b50": 28.9,
+   "b50": 27.6,
    "b20": 52.6,
    "n": 76,
    "sopra": 29,
    "soglia_default": 19,
    "dd": -18.4,
-   "ultimo": 170703.08,
+   "ultimo": 170703.0,
    "prezzo_tipo": "indice",
    "titoli": 76,
-   "m1_eur": 2.2,
-   "m3_eur": -10.4
+   "m1_eur": 3.4,
+   "m3_eur": -9.4
   },
   {
    "etf": "S-P-BMV-IPC",
@@ -221,7 +221,7 @@
    "tipo": "indice",
    "paese": "Messico",
    "b200": 82.9,
-   "b50": 80.0,
+   "b50": 77.1,
    "b20": 68.6,
    "n": 35,
    "sopra": 29,
@@ -230,8 +230,8 @@
    "ultimo": 71732.46,
    "prezzo_tipo": "indice",
    "titoli": 35,
-   "m1_eur": 0.3,
-   "m3_eur": 2.1
+   "m1_eur": 0.7,
+   "m3_eur": 2.5
   },
   {
    "etf": "S-P-MERVAL",
@@ -245,12 +245,12 @@
    "n": 20,
    "sopra": 1,
    "soglia_default": 11,
-   "dd": -30.0,
-   "ultimo": 2175.89,
+   "dd": -30.2,
+   "ultimo": 2172.48,
    "prezzo_tipo": "paniere",
    "titoli": 20,
-   "m1_eur": -3.0,
-   "m3_eur": -18.4
+   "m1_eur": -3.1,
+   "m3_eur": -18.5
   },
   {
    "etf": "S-P-IPSA",
@@ -258,18 +258,18 @@
    "nome": "S&P IPSA",
    "tipo": "indice",
    "paese": "Cile",
-   "b200": 63.3,
-   "b50": 63.3,
-   "b20": 83.3,
+   "b200": 56.7,
+   "b50": 66.7,
+   "b20": 93.3,
    "n": 30,
-   "sopra": 19,
+   "sopra": 17,
    "soglia_default": 15,
-   "dd": -14.1,
-   "ultimo": 485.54,
+   "dd": -12.3,
+   "ultimo": 496.15,
    "prezzo_tipo": "paniere",
    "titoli": 30,
-   "m1_eur": -1.5,
-   "m3_eur": -4.2
+   "m1_eur": 0.7,
+   "m3_eur": -2.2
   },
   {
    "etf": "FTSE-JSE-TOP-40",
@@ -287,8 +287,8 @@
    "ultimo": 101850.0,
    "prezzo_tipo": "indice",
    "titoli": 41,
-   "m1_eur": -0.4,
-   "m3_eur": -8.4
+   "m1_eur": -0.6,
+   "m3_eur": -8.5
   },
   {
    "etf": "BIST-30",
@@ -297,17 +297,17 @@
    "tipo": "indice",
    "paese": "Turchia",
    "b200": 13.3,
-   "b50": 23.3,
-   "b20": 23.3,
+   "b50": 16.7,
+   "b20": 13.3,
    "n": 30,
    "sopra": 4,
    "soglia_default": 17,
-   "dd": -19.2,
-   "ultimo": 13960.5,
+   "dd": -20.9,
+   "ultimo": 13665.2,
    "prezzo_tipo": "indice",
    "titoli": 30,
-   "m1_eur": -0.9,
-   "m3_eur": -14.9
+   "m1_eur": -3.3,
+   "m3_eur": -16.9
   },
   {
    "etf": "WIG20",
@@ -316,17 +316,17 @@
    "tipo": "indice",
    "paese": "Polonia",
    "b200": 85.0,
-   "b50": 55.0,
+   "b50": 60.0,
    "b20": 35.0,
    "n": 20,
    "sopra": 17,
    "soglia_default": 5,
-   "dd": -2.4,
-   "ultimo": 5059.44,
+   "dd": -1.8,
+   "ultimo": 5091.81,
    "prezzo_tipo": "paniere",
    "titoli": 20,
-   "m1_eur": 1.2,
-   "m3_eur": 3.9
+   "m1_eur": 1.9,
+   "m3_eur": 4.5
   }
  ],
  "conta": {
@@ -334,8 +334,8 @@
   "indice": 7
  },
  "indice": {
-  "b200": 45.2,
-  "b50": 44.0,
+  "b200": 44.4,
+  "b50": 43.3,
   "n": 252
  },
  "parametri": {},
