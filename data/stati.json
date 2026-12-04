@@ -1,8 +1,8 @@
 {
  "aggiornato": "2026-12-03",
- "generato": "2026-12-03T21:47:23Z",
+ "generato": "2026-12-04T01:58:26Z",
  "ritardo": {
-  "attesa": "2026-12-02",
+  "attesa": "2026-12-03",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-04",
@@ -80,7 +80,7 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 16,
    "punti_dal_livello": 51.7,
-   "drawdown": -6.4,
+   "drawdown": -6.5,
    "percentile_drawdown": 58
   },
   {
@@ -131,7 +131,7 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 48.3,
-   "drawdown": -3.1,
+   "drawdown": -3.2,
    "percentile_drawdown": 35
   },
   {
@@ -166,7 +166,7 @@
    "titoli_che_mancano": 21,
    "punti_dal_livello": 64,
    "drawdown": -1.1,
-   "percentile_drawdown": 26
+   "percentile_drawdown": 27
   },
   {
    "etf": "XLY",
@@ -192,13 +192,13 @@
    "stato_nome": "Normale",
    "dal": "2025-09-30",
    "livello": 11,
-   "ampiezza": 80,
-   "ampiezza_un_mese_fa": 90,
-   "titoli_sopra": 48,
-   "titoli_totali": 60,
+   "ampiezza": 79.7,
+   "ampiezza_un_mese_fa": 89.8,
+   "titoli_sopra": 47,
+   "titoli_totali": 59,
    "titoli_al_livello": 6,
-   "titoli_che_mancano": 42,
-   "punti_dal_livello": 69,
+   "titoli_che_mancano": 41,
+   "punti_dal_livello": 68.7,
    "drawdown": -3.8,
    "percentile_drawdown": 50
   },

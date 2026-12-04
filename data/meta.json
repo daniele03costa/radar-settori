@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-03",
- "generato": "2026-12-03T21:47:20Z",
+ "generato": "2026-12-04T01:58:26Z",
  "settori": [
   {
    "etf": "XLK",
@@ -13,7 +13,7 @@
    "soglia_default": 6,
    "simbolo_breadth": null,
    "dd": -17.3,
-   "ultimo": 167.09
+   "ultimo": 167.05
   },
   {
    "etf": "XLC",
@@ -25,8 +25,8 @@
    "sopra": 9,
    "soglia_default": 5,
    "simbolo_breadth": null,
-   "dd": -9.5,
-   "ultimo": 108.63
+   "dd": -9.6,
+   "ultimo": 108.61
   },
   {
    "etf": "XLY",
@@ -39,7 +39,7 @@
    "soglia_default": 8,
    "simbolo_breadth": null,
    "dd": -3.0,
-   "ultimo": 120.77
+   "ultimo": 120.75
   },
   {
    "etf": "XLP",
@@ -52,7 +52,7 @@
    "soglia_default": 11,
    "simbolo_breadth": null,
    "dd": -1.1,
-   "ultimo": 91.7
+   "ultimo": 91.67
   },
   {
    "etf": "XLE",
@@ -65,7 +65,7 @@
    "soglia_default": 1,
    "simbolo_breadth": null,
    "dd": -10.3,
-   "ultimo": 62.83
+   "ultimo": 62.82
   },
   {
    "etf": "XLF",
@@ -78,20 +78,20 @@
    "soglia_default": 6,
    "simbolo_breadth": null,
    "dd": -4.4,
-   "ultimo": 56.6
+   "ultimo": 56.59
   },
   {
    "etf": "XLV",
    "nome": "Sanità",
-   "b200": 80.0,
-   "b50": 58.3,
-   "b20": 40.0,
-   "n": 60,
-   "sopra": 48,
+   "b200": 79.7,
+   "b50": 57.6,
+   "b20": 39.0,
+   "n": 59,
+   "sopra": 47,
    "soglia_default": 11,
    "simbolo_breadth": null,
    "dd": -3.8,
-   "ultimo": 182.52
+   "ultimo": 182.5
   },
   {
    "etf": "XLI",
@@ -104,7 +104,7 @@
    "soglia_default": 5,
    "simbolo_breadth": null,
    "dd": -7.6,
-   "ultimo": 172.3
+   "ultimo": 172.31
   },
   {
    "etf": "XLB",
@@ -117,7 +117,7 @@
    "soglia_default": 10,
    "simbolo_breadth": null,
    "dd": -3.2,
-   "ultimo": 52.2
+   "ultimo": 52.19
   },
   {
    "etf": "XLRE",
@@ -130,7 +130,7 @@
    "soglia_default": 8,
    "simbolo_breadth": null,
    "dd": -4.6,
-   "ultimo": 43.89
+   "ultimo": 43.91
   },
   {
    "etf": "XLU",
@@ -143,7 +143,7 @@
    "soglia_default": 5,
    "simbolo_breadth": "SUTH",
    "dd": -6.5,
-   "ultimo": 44.65
+   "ultimo": 44.64
   }
  ],
  "fonti": {
@@ -153,8 +153,8 @@
  "punto_nel_tempo": true,
  "indice": {
   "b200": 61.6,
-  "b50": 64.2,
-  "n": 498
+  "b50": 64.1,
+  "n": 497
  },
  "parametri": {}
 }

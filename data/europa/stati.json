@@ -1,8 +1,8 @@
 {
  "aggiornato": "2026-12-03",
- "generato": "2026-12-03T21:48:46Z",
+ "generato": "2026-12-04T01:59:48Z",
  "ritardo": {
-  "attesa": "2026-12-02",
+  "attesa": "2026-12-03",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-04",
@@ -105,8 +105,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 9,
    "punti_dal_livello": 38,
-   "drawdown": -3.1,
-   "percentile_drawdown": 45
+   "drawdown": -3,
+   "percentile_drawdown": 44
   },
   {
    "etf": "OMX-HELSINKI-25",
@@ -143,8 +143,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 9,
    "punti_dal_livello": 46.6,
-   "drawdown": -8.8,
-   "percentile_drawdown": 55
+   "drawdown": -8.7,
+   "percentile_drawdown": 54
   },
   {
    "etf": "ISEQ",
@@ -162,8 +162,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 9,
    "punti_dal_livello": 65.9,
-   "drawdown": -2.6,
-   "percentile_drawdown": 32
+   "drawdown": -2.5,
+   "percentile_drawdown": 31
   },
   {
    "etf": "BEL-20",
@@ -219,8 +219,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 62.4,
-   "drawdown": -6.8,
-   "percentile_drawdown": 50
+   "drawdown": -6.7,
+   "percentile_drawdown": 49
   },
   {
    "etf": "OBX",
@@ -238,8 +238,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 47.7,
-   "drawdown": -4.9,
-   "percentile_drawdown": 53
+   "drawdown": -4.7,
+   "percentile_drawdown": 52
   },
   {
    "etf": "MATERIALI",
@@ -295,8 +295,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 15,
    "punti_dal_livello": 78.2,
-   "drawdown": -0.4,
-   "percentile_drawdown": 15
+   "drawdown": -0.5,
+   "percentile_drawdown": 16
   },
   {
    "etf": "IBEX-35",
@@ -352,7 +352,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 18,
    "punti_dal_livello": 44,
-   "drawdown": -4.1,
+   "drawdown": -4,
    "percentile_drawdown": 44
   },
   {
@@ -372,7 +372,7 @@
    "titoli_che_mancano": 20,
    "punti_dal_livello": 60.4,
    "drawdown": 0,
-   "percentile_drawdown": 14
+   "percentile_drawdown": 0
   },
   {
    "etf": "UTILITY",
@@ -383,13 +383,13 @@
    "stato_nome": "Normale",
    "dal": "2025-01-15",
    "livello": 15,
-   "ampiezza": 80,
+   "ampiezza": 83.3,
    "ampiezza_un_mese_fa": 76.7,
-   "titoli_sopra": 24,
+   "titoli_sopra": 25,
    "titoli_totali": 30,
    "titoli_al_livello": 4,
-   "titoli_che_mancano": 20,
-   "punti_dal_livello": 65,
+   "titoli_che_mancano": 21,
+   "punti_dal_livello": 68.3,
    "drawdown": 0,
    "percentile_drawdown": 0
   },
@@ -409,8 +409,8 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 21,
    "punti_dal_livello": 68,
-   "drawdown": -1.7,
-   "percentile_drawdown": 34
+   "drawdown": -1.6,
+   "percentile_drawdown": 33
   },
   {
    "etf": "CONSUMI-DISCREZIONALI",
@@ -429,7 +429,7 @@
    "titoli_che_mancano": 22,
    "punti_dal_livello": 51.3,
    "drawdown": -3.6,
-   "percentile_drawdown": 50
+   "percentile_drawdown": 49
   },
   {
    "etf": "BENI-DI-PRIMA-NECESSITA",
@@ -447,27 +447,8 @@
    "titoli_al_livello": 7,
    "titoli_che_mancano": 23,
    "punti_dal_livello": 63.3,
-   "drawdown": -0.4,
-   "percentile_drawdown": 21
-  },
-  {
-   "etf": "FTSE-MIB",
-   "nome": "FTSE MIB",
-   "codice": "FTSE MIB",
-   "tipo": "indice",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2023-01-02",
-   "livello": 7,
-   "ampiezza": 65,
-   "ampiezza_un_mese_fa": 70,
-   "titoli_sopra": 26,
-   "titoli_totali": 40,
-   "titoli_al_livello": 2,
-   "titoli_che_mancano": 24,
-   "punti_dal_livello": 58,
-   "drawdown": -6.7,
-   "percentile_drawdown": 52
+   "drawdown": -0.3,
+   "percentile_drawdown": 19
   },
   {
    "etf": "DAX",
@@ -485,8 +466,27 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 24,
    "punti_dal_livello": 58,
-   "drawdown": -3.6,
+   "drawdown": -3.5,
    "percentile_drawdown": 49
+  },
+  {
+   "etf": "FTSE-MIB",
+   "nome": "FTSE MIB",
+   "codice": "FTSE MIB",
+   "tipo": "indice",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2023-01-02",
+   "livello": 7,
+   "ampiezza": 67.5,
+   "ampiezza_un_mese_fa": 70,
+   "titoli_sopra": 27,
+   "titoli_totali": 40,
+   "titoli_al_livello": 2,
+   "titoli_che_mancano": 25,
+   "punti_dal_livello": 60.5,
+   "drawdown": -6.7,
+   "percentile_drawdown": 52
   },
   {
    "etf": "FTSE-100",
@@ -497,13 +497,13 @@
    "stato_nome": "Normale",
    "dal": "2025-04-10",
    "livello": 19,
-   "ampiezza": 69,
+   "ampiezza": 68,
    "ampiezza_un_mese_fa": 70,
-   "titoli_sopra": 69,
+   "titoli_sopra": 68,
    "titoli_totali": 100,
    "titoli_al_livello": 19,
-   "titoli_che_mancano": 50,
-   "punti_dal_livello": 50,
+   "titoli_che_mancano": 49,
+   "punti_dal_livello": 49,
    "drawdown": 0,
    "percentile_drawdown": 0
   },
@@ -535,14 +535,14 @@
    "stato_nome": "Normale",
    "dal": "2022-10-13",
    "livello": 7,
-   "ampiezza": 71.9,
+   "ampiezza": 70.8,
    "ampiezza_un_mese_fa": 80.2,
-   "titoli_sopra": 69,
+   "titoli_sopra": 68,
    "titoli_totali": 96,
    "titoli_al_livello": 6,
-   "titoli_che_mancano": 63,
-   "punti_dal_livello": 64.9,
-   "drawdown": -3,
+   "titoli_che_mancano": 62,
+   "punti_dal_livello": 63.8,
+   "drawdown": -3.1,
    "percentile_drawdown": 43
   }
  ],
