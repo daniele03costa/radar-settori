@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-04",
- "generato": "2026-12-05T03:55:41Z",
+ "generato": "2026-12-05T14:32:46Z",
  "ritardo": {
   "attesa": "2026-12-04",
   "sedute": 0
@@ -393,8 +393,8 @@
    "titoli_al_livello": 10,
    "titoli_che_mancano": 27,
    "punti_dal_livello": 53,
-   "drawdown": -3,
-   "percentile_drawdown": 39
+   "drawdown": -3.2,
+   "percentile_drawdown": 40
   },
   {
    "etf": "ASIA-IMMOBILIARE",
@@ -507,8 +507,8 @@
    "titoli_al_livello": 19,
    "titoli_che_mancano": 20,
    "punti_dal_livello": 28.5,
-   "drawdown": -0.7,
-   "percentile_drawdown": 22
+   "drawdown": -0.8,
+   "percentile_drawdown": 23
   },
   {
    "etf": "HANG-SENG",
