@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-04",
- "generato": "2026-12-05T03:50:01Z",
+ "generato": "2026-12-05T09:00:05Z",
  "ritardo": {
   "attesa": "2026-12-04",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-07",
- "ampiezza_indice": 67,
+ "ampiezza_indice": 66.5,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2022-10-17",
-  "ampiezza": 67,
+  "ampiezza": 66.5,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -67,7 +67,7 @@
    "titoli_al_livello": 0,
    "titoli_che_mancano": 6,
    "punti_dal_livello": 41.9,
-   "drawdown": -5.9,
+   "drawdown": -6,
    "percentile_drawdown": 57
   },
   {
@@ -128,6 +128,25 @@
    "percentile_drawdown": 41
   },
   {
+   "etf": "ISEQ",
+   "nome": "ISEQ",
+   "codice": "ISEQ",
+   "tipo": "indice",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2022-10-25",
+   "livello": 11,
+   "ampiezza": 76.9,
+   "ampiezza_un_mese_fa": 84.6,
+   "titoli_sopra": 10,
+   "titoli_totali": 13,
+   "titoli_al_livello": 1,
+   "titoli_che_mancano": 9,
+   "punti_dal_livello": 65.9,
+   "drawdown": -3,
+   "percentile_drawdown": 34
+  },
+  {
    "etf": "COMUNICAZIONI",
    "nome": "Comunicazioni",
    "codice": "Comunicazioni",
@@ -164,25 +183,6 @@
    "punti_dal_livello": 46,
    "drawdown": 0,
    "percentile_drawdown": 0
-  },
-  {
-   "etf": "ISEQ",
-   "nome": "ISEQ",
-   "codice": "ISEQ",
-   "tipo": "indice",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2022-10-25",
-   "livello": 11,
-   "ampiezza": 84.6,
-   "ampiezza_un_mese_fa": 84.6,
-   "titoli_sopra": 11,
-   "titoli_totali": 13,
-   "titoli_al_livello": 1,
-   "titoli_che_mancano": 10,
-   "punti_dal_livello": 73.6,
-   "drawdown": -3,
-   "percentile_drawdown": 34
   },
   {
    "etf": "TECNOLOGIA",
@@ -239,7 +239,7 @@
    "titoli_che_mancano": 13,
    "punti_dal_livello": 51.8,
    "drawdown": -4.6,
-   "percentile_drawdown": 51
+   "percentile_drawdown": 52
   },
   {
    "etf": "MATERIALI",
@@ -257,7 +257,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 30.9,
-   "drawdown": -8.2,
+   "drawdown": -8.3,
    "percentile_drawdown": 70
   },
   {
@@ -394,6 +394,25 @@
    "percentile_drawdown": 34
   },
   {
+   "etf": "CONSUMI-DISCREZIONALI",
+   "nome": "Consumi discrezionali",
+   "codice": "Discrezionali",
+   "tipo": "settore",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2026-03-31",
+   "livello": 13,
+   "ampiezza": 64.3,
+   "ampiezza_un_mese_fa": 73.8,
+   "titoli_sopra": 27,
+   "titoli_totali": 42,
+   "titoli_al_livello": 5,
+   "titoli_che_mancano": 22,
+   "punti_dal_livello": 51.3,
+   "drawdown": -3.8,
+   "percentile_drawdown": 51
+  },
+  {
    "etf": "SANITA",
    "nome": "Sanità",
    "codice": "Sanità",
@@ -411,25 +430,6 @@
    "punti_dal_livello": 66.6,
    "drawdown": 0,
    "percentile_drawdown": 0
-  },
-  {
-   "etf": "CONSUMI-DISCREZIONALI",
-   "nome": "Consumi discrezionali",
-   "codice": "Discrezionali",
-   "tipo": "settore",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2026-03-31",
-   "livello": 13,
-   "ampiezza": 66.7,
-   "ampiezza_un_mese_fa": 73.8,
-   "titoli_sopra": 28,
-   "titoli_totali": 42,
-   "titoli_al_livello": 5,
-   "titoli_che_mancano": 23,
-   "punti_dal_livello": 53.7,
-   "drawdown": -3.7,
-   "percentile_drawdown": 50
   },
   {
    "etf": "FTSE-MIB",
@@ -478,13 +478,13 @@
    "stato_nome": "Normale",
    "dal": "2026-06-09",
    "livello": 20,
-   "ampiezza": 94.4,
+   "ampiezza": 91.7,
    "ampiezza_un_mese_fa": 80.6,
-   "titoli_sopra": 34,
+   "titoli_sopra": 33,
    "titoli_totali": 36,
    "titoli_al_livello": 7,
-   "titoli_che_mancano": 27,
-   "punti_dal_livello": 74.4,
+   "titoli_che_mancano": 26,
+   "punti_dal_livello": 71.7,
    "drawdown": 0,
    "percentile_drawdown": 0
   },
@@ -515,14 +515,14 @@
    "stato": "normale",
    "stato_nome": "Normale",
    "dal": "2025-04-10",
-   "livello": 18,
-   "ampiezza": 71,
+   "livello": 19,
+   "ampiezza": 70,
    "ampiezza_un_mese_fa": 66,
-   "titoli_sopra": 71,
+   "titoli_sopra": 70,
    "titoli_totali": 100,
-   "titoli_al_livello": 18,
-   "titoli_che_mancano": 53,
-   "punti_dal_livello": 53,
+   "titoli_al_livello": 19,
+   "titoli_che_mancano": 51,
+   "punti_dal_livello": 51,
    "drawdown": 0,
    "percentile_drawdown": 0
   },
@@ -542,8 +542,8 @@
    "titoli_al_livello": 6,
    "titoli_che_mancano": 59,
    "punti_dal_livello": 60.7,
-   "drawdown": -3.3,
-   "percentile_drawdown": 45
+   "drawdown": -3.4,
+   "percentile_drawdown": 46
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti (europa.json → soglie, altrimenti il 5° percentile dell'ampiezza dal 2005) e le regole di signals.js."
