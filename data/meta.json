@@ -1,149 +1,149 @@
 {
- "aggiornato": "2026-12-04",
- "generato": "2026-12-05T13:38:50Z",
+ "aggiornato": "2026-12-07",
+ "generato": "2026-12-08T07:52:51Z",
  "settori": [
   {
    "etf": "XLK",
    "nome": "Tecnologia",
-   "b200": 48.7,
-   "b50": 31.6,
-   "b20": 56.6,
+   "b200": 46.1,
+   "b50": 30.3,
+   "b20": 39.5,
    "n": 76,
-   "sopra": 37,
+   "sopra": 35,
    "soglia_default": 6,
    "simbolo_breadth": null,
-   "dd": -20.4,
-   "ultimo": 160.81
+   "dd": -22.2,
+   "ultimo": 157.23
   },
   {
    "etf": "XLC",
    "nome": "Comunicazioni",
-   "b200": 36.4,
+   "b200": 45.5,
    "b50": 59.1,
-   "b20": 72.7,
+   "b20": 81.8,
    "n": 22,
-   "sopra": 8,
+   "sopra": 10,
    "soglia_default": 5,
    "simbolo_breadth": null,
-   "dd": -10.0,
-   "ultimo": 108.03
+   "dd": -8.5,
+   "ultimo": 109.91
   },
   {
    "etf": "XLY",
    "nome": "Consumi discrezionali",
-   "b200": 61.7,
-   "b50": 68.1,
-   "b20": 53.2,
-   "n": 47,
-   "sopra": 29,
+   "b200": 62.5,
+   "b50": 64.6,
+   "b20": 50.0,
+   "n": 48,
+   "sopra": 30,
    "soglia_default": 8,
    "simbolo_breadth": null,
-   "dd": -3.7,
-   "ultimo": 119.95
+   "dd": -5.8,
+   "ultimo": 117.33
   },
   {
    "etf": "XLP",
    "nome": "Beni di prima necessità",
    "b200": 75.0,
    "b50": 84.4,
-   "b20": 72.7,
+   "b20": 63.6,
    "n": 32,
    "sopra": 24,
    "soglia_default": 11,
    "simbolo_breadth": null,
-   "dd": -0.1,
-   "ultimo": 92.62
+   "dd": -0.2,
+   "ultimo": 92.45
   },
   {
    "etf": "XLE",
    "nome": "Energia",
    "b200": 57.1,
    "b50": 19.0,
-   "b20": 57.1,
+   "b20": 33.3,
    "n": 21,
    "sopra": 12,
    "soglia_default": 1,
    "simbolo_breadth": null,
-   "dd": -10.2,
-   "ultimo": 62.91
+   "dd": -10.8,
+   "ultimo": 62.49
   },
   {
    "etf": "XLF",
    "nome": "Finanziari",
-   "b200": 59.2,
-   "b50": 57.9,
-   "b20": 31.6,
-   "n": 76,
-   "sopra": 45,
+   "b200": 57.1,
+   "b50": 50.6,
+   "b20": 28.6,
+   "n": 77,
+   "sopra": 44,
    "soglia_default": 6,
    "simbolo_breadth": null,
-   "dd": -4.6,
-   "ultimo": 56.45
+   "dd": -5.0,
+   "ultimo": 56.25
   },
   {
    "etf": "XLV",
    "nome": "Sanità",
-   "b200": 79.7,
-   "b50": 69.5,
-   "b20": 59.3,
+   "b200": 81.4,
+   "b50": 71.2,
+   "b20": 64.4,
    "n": 59,
-   "sopra": 47,
+   "sopra": 48,
    "soglia_default": 11,
    "simbolo_breadth": null,
    "dd": -2.3,
-   "ultimo": 185.38
+   "ultimo": 185.34
   },
   {
    "etf": "XLI",
    "nome": "Industriali",
-   "b200": 63.0,
-   "b50": 77.1,
-   "b20": 86.7,
+   "b200": 55.6,
+   "b50": 73.5,
+   "b20": 61.4,
    "n": 81,
-   "sopra": 51,
+   "sopra": 45,
    "soglia_default": 5,
    "simbolo_breadth": null,
-   "dd": -8.5,
-   "ultimo": 170.65
+   "dd": -10.5,
+   "ultimo": 166.91
   },
   {
    "etf": "XLB",
    "nome": "Materiali",
-   "b200": 62.5,
-   "b50": 66.7,
-   "b20": 75.0,
+   "b200": 54.2,
+   "b50": 62.5,
+   "b20": 50.0,
    "n": 24,
-   "sopra": 15,
+   "sopra": 13,
    "soglia_default": 10,
    "simbolo_breadth": null,
-   "dd": -2.4,
-   "ultimo": 52.59
+   "dd": -4.0,
+   "ultimo": 51.72
   },
   {
    "etf": "XLRE",
    "nome": "Immobiliare",
    "b200": 46.7,
-   "b50": 90.0,
-   "b20": 73.3,
+   "b50": 76.7,
+   "b20": 66.7,
    "n": 30,
    "sopra": 14,
    "soglia_default": 8,
    "simbolo_breadth": null,
-   "dd": -3.6,
-   "ultimo": 44.36
+   "dd": -4.0,
+   "ultimo": 44.19
   },
   {
    "etf": "XLU",
    "nome": "Utility",
-   "b200": 56.7,
+   "b200": 50.0,
    "b50": 93.3,
-   "b20": 86.7,
+   "b20": 66.7,
    "n": 30,
-   "sopra": 17,
+   "sopra": 15,
    "soglia_default": 5,
    "simbolo_breadth": "SUTH",
-   "dd": -7.0,
-   "ultimo": 44.41
+   "dd": -7.5,
+   "ultimo": 44.16
   }
  ],
  "fonti": {
@@ -152,9 +152,9 @@
  },
  "punto_nel_tempo": true,
  "indice": {
-  "b200": 60.0,
-  "b50": 64.0,
-  "n": 498
+  "b200": 58.0,
+  "b50": 61.0,
+  "n": 500
  },
  "parametri": {}
 }
