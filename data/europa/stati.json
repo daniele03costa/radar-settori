@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-08",
- "generato": "2026-12-09T07:07:38Z",
+ "generato": "2026-12-09T12:40:42Z",
  "ritardo": {
   "attesa": "2026-12-08",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-09",
- "ampiezza_indice": 64.5,
+ "ampiezza_indice": 65,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2022-10-17",
-  "ampiezza": 64.5,
+  "ampiezza": 65,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -147,25 +147,6 @@
    "percentile_drawdown": 12
   },
   {
-   "etf": "ISEQ",
-   "nome": "ISEQ",
-   "codice": "ISEQ",
-   "tipo": "indice",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2022-10-25",
-   "livello": 11,
-   "ampiezza": 76.9,
-   "ampiezza_un_mese_fa": 76.9,
-   "titoli_sopra": 10,
-   "titoli_totali": 13,
-   "titoli_al_livello": 1,
-   "titoli_che_mancano": 9,
-   "punti_dal_livello": 65.9,
-   "drawdown": -3.5,
-   "percentile_drawdown": 37
-  },
-  {
    "etf": "COMUNICAZIONI",
    "nome": "Comunicazioni",
    "codice": "Comunicazioni",
@@ -183,6 +164,25 @@
    "punti_dal_livello": 42.5,
    "drawdown": -0.8,
    "percentile_drawdown": 19
+  },
+  {
+   "etf": "ISEQ",
+   "nome": "ISEQ",
+   "codice": "ISEQ",
+   "tipo": "indice",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2022-10-25",
+   "livello": 11,
+   "ampiezza": 84.6,
+   "ampiezza_un_mese_fa": 76.9,
+   "titoli_sopra": 11,
+   "titoli_totali": 13,
+   "titoli_al_livello": 1,
+   "titoli_che_mancano": 10,
+   "punti_dal_livello": 73.6,
+   "drawdown": -3.5,
+   "percentile_drawdown": 37
   },
   {
    "etf": "TECNOLOGIA",
@@ -219,8 +219,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 62.4,
-   "drawdown": -7,
-   "percentile_drawdown": 51
+   "drawdown": -7.1,
+   "percentile_drawdown": 52
   },
   {
    "etf": "OBX",
@@ -238,7 +238,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 47.7,
-   "drawdown": -4.5,
+   "drawdown": -4.6,
    "percentile_drawdown": 51
   },
   {
@@ -307,13 +307,13 @@
    "stato_nome": "Normale",
    "dal": "2022-10-13",
    "livello": 12,
-   "ampiezza": 57.1,
+   "ampiezza": 60,
    "ampiezza_un_mese_fa": 71.4,
-   "titoli_sopra": 20,
+   "titoli_sopra": 21,
    "titoli_totali": 35,
    "titoli_al_livello": 4,
-   "titoli_che_mancano": 16,
-   "punti_dal_livello": 45.1,
+   "titoli_che_mancano": 17,
+   "punti_dal_livello": 48,
    "drawdown": -4,
    "percentile_drawdown": 40
   },
@@ -333,8 +333,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 18,
    "punti_dal_livello": 58.3,
-   "drawdown": -1.1,
-   "percentile_drawdown": 25
+   "drawdown": -1.2,
+   "percentile_drawdown": 26
   },
   {
    "etf": "CAC-40",
@@ -390,8 +390,8 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 20,
    "punti_dal_livello": 46.5,
-   "drawdown": -4.9,
-   "percentile_drawdown": 59
+   "drawdown": -4.8,
+   "percentile_drawdown": 58
   },
   {
    "etf": "OMX-STOCKHOLM-30",
@@ -429,7 +429,7 @@
    "titoli_che_mancano": 22,
    "punti_dal_livello": 66.6,
    "drawdown": -0.6,
-   "percentile_drawdown": 24
+   "percentile_drawdown": 23
   },
   {
    "etf": "FTSE-MIB",
@@ -451,25 +451,6 @@
    "percentile_drawdown": 53
   },
   {
-   "etf": "BENI-DI-PRIMA-NECESSITA",
-   "nome": "Beni di prima necessità",
-   "codice": "Beni primari",
-   "tipo": "settore",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2026-06-09",
-   "livello": 20,
-   "ampiezza": 86.1,
-   "ampiezza_un_mese_fa": 77.8,
-   "titoli_sopra": 31,
-   "titoli_totali": 36,
-   "titoli_al_livello": 7,
-   "titoli_che_mancano": 24,
-   "punti_dal_livello": 66.1,
-   "drawdown": -0.7,
-   "percentile_drawdown": 26
-  },
-  {
    "etf": "DAX",
    "nome": "DAX",
    "codice": "DAX",
@@ -489,23 +470,23 @@
    "percentile_drawdown": 51
   },
   {
-   "etf": "FTSE-100",
-   "nome": "FTSE 100",
-   "codice": "FTSE 100",
-   "tipo": "indice",
+   "etf": "BENI-DI-PRIMA-NECESSITA",
+   "nome": "Beni di prima necessità",
+   "codice": "Beni primari",
+   "tipo": "settore",
    "stato": "normale",
    "stato_nome": "Normale",
-   "dal": "2025-04-10",
-   "livello": 19,
-   "ampiezza": 66,
-   "ampiezza_un_mese_fa": 66,
-   "titoli_sopra": 66,
-   "titoli_totali": 100,
-   "titoli_al_livello": 19,
-   "titoli_che_mancano": 47,
-   "punti_dal_livello": 47,
-   "drawdown": -0.2,
-   "percentile_drawdown": 10
+   "dal": "2026-06-09",
+   "livello": 20,
+   "ampiezza": 88.9,
+   "ampiezza_un_mese_fa": 77.8,
+   "titoli_sopra": 32,
+   "titoli_totali": 36,
+   "titoli_al_livello": 7,
+   "titoli_che_mancano": 25,
+   "punti_dal_livello": 68.9,
+   "drawdown": -0.5,
+   "percentile_drawdown": 23
   },
   {
    "etf": "INDUSTRIALI",
@@ -527,6 +508,25 @@
    "percentile_drawdown": 28
   },
   {
+   "etf": "FTSE-100",
+   "nome": "FTSE 100",
+   "codice": "FTSE 100",
+   "tipo": "indice",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2025-04-10",
+   "livello": 18,
+   "ampiezza": 66,
+   "ampiezza_un_mese_fa": 66,
+   "titoli_sopra": 66,
+   "titoli_totali": 100,
+   "titoli_al_livello": 18,
+   "titoli_che_mancano": 48,
+   "punti_dal_livello": 48,
+   "drawdown": -0.2,
+   "percentile_drawdown": 10
+  },
+  {
    "etf": "FINANZIARI",
    "nome": "Finanziari",
    "codice": "Finanziari",
@@ -535,14 +535,14 @@
    "stato_nome": "Normale",
    "dal": "2022-10-13",
    "livello": 7,
-   "ampiezza": 67.7,
+   "ampiezza": 68.8,
    "ampiezza_un_mese_fa": 82.3,
-   "titoli_sopra": 65,
+   "titoli_sopra": 66,
    "titoli_totali": 96,
    "titoli_al_livello": 6,
-   "titoli_che_mancano": 59,
-   "punti_dal_livello": 60.7,
-   "drawdown": -3.2,
+   "titoli_che_mancano": 60,
+   "punti_dal_livello": 61.8,
+   "drawdown": -3.3,
    "percentile_drawdown": 45
   }
  ],
