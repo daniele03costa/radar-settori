@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-08",
- "generato": "2026-12-09T07:16:38Z",
+ "generato": "2026-12-09T19:10:18Z",
  "ritardo": {
   "attesa": "2026-12-08",
   "sedute": 0
@@ -452,8 +452,8 @@
    "titoli_al_livello": 10,
    "titoli_che_mancano": 27,
    "punti_dal_livello": 53,
-   "drawdown": -2.4,
-   "percentile_drawdown": 34
+   "drawdown": -2.2,
+   "percentile_drawdown": 33
   },
   {
    "etf": "ASIA-IMMOBILIARE",
