@@ -1,14 +1,13 @@
 {
  "passo": "globali",
- "esito": "ok",
- "ultimo_tentativo": "2026-12-09T18:16:47Z",
+ "esito": "errore",
+ "ultimo_tentativo": "2026-12-10T08:24:35Z",
  "ultimo_successo": "2026-12-09T18:16:47Z",
- "errori_di_fila": 0,
- "messaggio": "",
- "avvisi": [],
+ "errori_di_fila": 1,
+ "messaggio": "Globali: i dati scaricati (2026-12-08) sono più vecchi di quelli pubblicati (2026-12-09), non sovrascrivo",
  "aggiornato": "2026-12-09",
- "correzioni": 2,
  "titoli": 35,
  "totale": 35,
- "fermi": []
+ "fermi": [],
+ "avvisi": []
 }
