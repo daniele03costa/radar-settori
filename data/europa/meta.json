@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-09",
- "generato": "2026-12-09T18:18:03Z",
+ "generato": "2026-12-10T10:48:04Z",
  "inizio": "2005-01-03",
  "calendario": "milano",
  "regione": "Europa",
@@ -18,7 +18,7 @@
    "sopra": 13,
    "soglia_default": 8,
    "dd": -11.1,
-   "ultimo": 3437.83,
+   "ultimo": 3436.95,
    "prezzo_tipo": "paniere",
    "titoli": 25,
    "m1_eur": -2.2,
@@ -36,12 +36,12 @@
    "n": 22,
    "sopra": 12,
    "soglia_default": 12,
-   "dd": -0.7,
-   "ultimo": 647.53,
+   "dd": -0.8,
+   "ultimo": 647.23,
    "prezzo_tipo": "paniere",
    "titoli": 22,
    "m1_eur": 1.0,
-   "m3_eur": 4.5
+   "m3_eur": 4.4
   },
   {
    "etf": "CONSUMI-DISCREZIONALI",
@@ -56,7 +56,7 @@
    "sopra": 27,
    "soglia_default": 13,
    "dd": -4.2,
-   "ultimo": 2153.4,
+   "ultimo": 2152.66,
    "prezzo_tipo": "paniere",
    "titoli": 42,
    "m1_eur": -3.7,
@@ -74,8 +74,8 @@
    "n": 36,
    "sopra": 30,
    "soglia_default": 20,
-   "dd": -1.1,
-   "ultimo": 1430.47,
+   "dd": -1.2,
+   "ultimo": 1429.63,
    "prezzo_tipo": "paniere",
    "titoli": 36,
    "m1_eur": 1.8,
@@ -93,12 +93,12 @@
    "n": 19,
    "sopra": 13,
    "soglia_default": 6,
-   "dd": -5.8,
-   "ultimo": 2078.83,
+   "dd": -5.9,
+   "ultimo": 2076.89,
    "prezzo_tipo": "paniere",
    "titoli": 19,
-   "m1_eur": 4.8,
-   "m3_eur": 1.6
+   "m1_eur": 4.7,
+   "m3_eur": 1.5
   },
   {
    "etf": "FINANZIARI",
@@ -113,11 +113,11 @@
    "sopra": 69,
    "soglia_default": 7,
    "dd": -2.3,
-   "ultimo": 1262.91,
+   "ultimo": 1262.37,
    "prezzo_tipo": "paniere",
    "titoli": 96,
    "m1_eur": -1.5,
-   "m3_eur": -1.2
+   "m3_eur": -1.3
   },
   {
    "etf": "SANITA",
@@ -132,7 +132,7 @@
    "sopra": 29,
    "soglia_default": 24,
    "dd": -0.5,
-   "ultimo": 4473.8,
+   "ultimo": 4472.96,
    "prezzo_tipo": "paniere",
    "titoli": 32,
    "m1_eur": 3.3,
@@ -151,11 +151,11 @@
    "sopra": 62,
    "soglia_default": 12,
    "dd": 0.0,
-   "ultimo": 3643.22,
+   "ultimo": 3641.85,
    "prezzo_tipo": "paniere",
    "titoli": 96,
    "m1_eur": 1.6,
-   "m3_eur": 4.6
+   "m3_eur": 4.5
   },
   {
    "etf": "MATERIALI",
@@ -170,7 +170,7 @@
    "sopra": 17,
    "soglia_default": 11,
    "dd": -8.6,
-   "ultimo": 2024.34,
+   "ultimo": 2023.54,
    "prezzo_tipo": "paniere",
    "titoli": 43,
    "m1_eur": -1.9,
@@ -188,11 +188,11 @@
    "n": 14,
    "sopra": 5,
    "soglia_default": 1,
-   "dd": -6.5,
-   "ultimo": 430.84,
+   "dd": -6.6,
+   "ultimo": 430.64,
    "prezzo_tipo": "paniere",
    "titoli": 14,
-   "m1_eur": 0.1,
+   "m1_eur": 0.0,
    "m3_eur": 3.6
   },
   {
@@ -208,7 +208,7 @@
    "sopra": 23,
    "soglia_default": 15,
    "dd": -1.2,
-   "ultimo": 1160.68,
+   "ultimo": 1160.44,
    "prezzo_tipo": "paniere",
    "titoli": 30,
    "m1_eur": 1.0,
@@ -227,7 +227,7 @@
    "sopra": 28,
    "soglia_default": 7,
    "dd": -6.1,
-   "ultimo": 50452.52,
+   "ultimo": 50453.0,
    "prezzo_tipo": "indice",
    "titoli": 40,
    "m1_eur": -2.5,
@@ -325,8 +325,8 @@
    "ultimo": 15129.19,
    "prezzo_tipo": "indice",
    "titoli": 19,
-   "m1_eur": -0.4,
-   "m3_eur": 11.6
+   "m1_eur": -0.5,
+   "m3_eur": 11.5
   },
   {
    "etf": "FTSE-100",
@@ -341,11 +341,11 @@
    "sopra": 66,
    "soglia_default": 18,
    "dd": 0.0,
-   "ultimo": 10978.17,
+   "ultimo": 10978.2,
    "prezzo_tipo": "indice",
    "titoli": 100,
-   "m1_eur": 2.3,
-   "m3_eur": 6.3
+   "m1_eur": 2.1,
+   "m3_eur": 6.1
   },
   {
    "etf": "OMX-COPENHAGEN-25",
@@ -360,7 +360,7 @@
    "sopra": 17,
    "soglia_default": 13,
    "dd": -1.2,
-   "ultimo": 6410.05,
+   "ultimo": 6410.98,
    "prezzo_tipo": "paniere",
    "titoli": 23,
    "m1_eur": 0.3,
@@ -379,7 +379,7 @@
    "sopra": 23,
    "soglia_default": 12,
    "dd": -1.8,
-   "ultimo": 3522.61,
+   "ultimo": 3523.23,
    "prezzo_tipo": "paniere",
    "titoli": 30,
    "m1_eur": -1.3,
@@ -416,12 +416,12 @@
    "n": 24,
    "sopra": 17,
    "soglia_default": 19,
-   "dd": -3.4,
-   "ultimo": 7325.87,
+   "dd": -3.6,
+   "ultimo": 7310.13,
    "prezzo_tipo": "paniere",
    "titoli": 24,
-   "m1_eur": 2.0,
-   "m3_eur": 2.8
+   "m1_eur": 1.8,
+   "m3_eur": 2.6
   },
   {
    "etf": "BEL-20",

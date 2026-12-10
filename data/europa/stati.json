@@ -1,8 +1,8 @@
 {
  "aggiornato": "2026-12-09",
- "generato": "2026-12-09T18:18:04Z",
+ "generato": "2026-12-10T10:48:05Z",
  "ritardo": {
-  "attesa": "2026-12-08",
+  "attesa": "2026-12-09",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-10",
@@ -53,7 +53,7 @@
    "titoli_al_livello": 0,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 34.7,
-   "drawdown": -6.5,
+   "drawdown": -6.6,
    "percentile_drawdown": 60
   },
   {
@@ -168,7 +168,7 @@
    "titoli_che_mancano": 10,
    "punti_dal_livello": 42.5,
    "drawdown": -0.7,
-   "percentile_drawdown": 17
+   "percentile_drawdown": 18
   },
   {
    "etf": "TECNOLOGIA",
@@ -205,7 +205,7 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 62.4,
-   "drawdown": -5.8,
+   "drawdown": -5.9,
    "percentile_drawdown": 45
   },
   {
@@ -243,8 +243,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 13,
    "punti_dal_livello": 51.8,
-   "drawdown": -3.4,
-   "percentile_drawdown": 43
+   "drawdown": -3.6,
+   "percentile_drawdown": 45
   },
   {
    "etf": "SMI",
@@ -395,8 +395,8 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 22,
    "punti_dal_livello": 51.3,
-   "drawdown": -4.1,
-   "percentile_drawdown": 53
+   "drawdown": -4.2,
+   "percentile_drawdown": 54
   },
   {
    "etf": "SANITA",
@@ -415,7 +415,7 @@
    "titoli_che_mancano": 22,
    "punti_dal_livello": 66.6,
    "drawdown": -0.5,
-   "percentile_drawdown": 22
+   "percentile_drawdown": 23
   },
   {
    "etf": "BENI-DI-PRIMA-NECESSITA",
@@ -433,8 +433,8 @@
    "titoli_al_livello": 7,
    "titoli_che_mancano": 23,
    "punti_dal_livello": 63.3,
-   "drawdown": -1.1,
-   "percentile_drawdown": 34
+   "drawdown": -1.2,
+   "percentile_drawdown": 35
   },
   {
    "etf": "DAX",
