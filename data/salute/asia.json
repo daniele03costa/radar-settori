@@ -1,26 +1,17 @@
 {
  "passo": "asia",
- "esito": "ok",
- "ultimo_tentativo": "2026-12-10T10:54:56Z",
+ "esito": "errore",
+ "ultimo_tentativo": "2026-12-10T21:03:53Z",
  "ultimo_successo": "2026-12-10T10:54:56Z",
- "errori_di_fila": 0,
- "messaggio": "",
- "avvisi": [],
+ "errori_di_fila": 1,
+ "messaggio": "Asia: i dati nuovi sono più vecchi di quelli pubblicati, resta il file già pubblicato",
  "aggiornato": "2026-12-10",
  "titoli": 1044,
  "totale": 1045,
- "indici": 6,
  "mancanti": [
   {
    "t": "601059.SS",
    "nome": "Cinda Securities"
-  }
- ],
- "fermi": [
-  {
-   "t": "BANPU.BK",
-   "nome": "Banpu",
-   "dal": "2026-08-11"
   }
  ],
  "indici_mancanti": [
@@ -37,6 +28,12 @@
    "yahoo": "^SET50.BK"
   }
  ],
- "indici_fermi": [],
- "cambi_mancanti": []
+ "fermi": [
+  {
+   "t": "BANPU.BK",
+   "nome": "Banpu",
+   "dal": "2026-08-11"
+  }
+ ],
+ "indici_fermi": []
 }
