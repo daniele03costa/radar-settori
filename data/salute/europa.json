@@ -1,13 +1,15 @@
 {
  "passo": "europa",
- "esito": "errore",
- "ultimo_tentativo": "2026-12-11T08:28:42Z",
- "ultimo_successo": "2026-12-10T20:02:44Z",
- "errori_di_fila": 1,
- "messaggio": "Europa: i dati nuovi sono più vecchi di quelli pubblicati, resta il file già pubblicato",
+ "esito": "ok",
+ "ultimo_tentativo": "2026-12-11T08:43:59Z",
+ "ultimo_successo": "2026-12-11T08:43:59Z",
+ "errori_di_fila": 0,
+ "messaggio": "",
+ "avvisi": [],
  "aggiornato": "2026-12-10",
  "titoli": 467,
  "totale": 472,
+ "indici": 15,
  "mancanti": [
   {
    "t": "IIA.VI",
@@ -30,12 +32,6 @@
    "nome": "Roche"
   }
  ],
- "indici_mancanti": [
-  {
-   "nome": "OMX Stockholm 30",
-   "yahoo": "^OMXS30"
-  }
- ],
  "fermi": [
   {
    "t": "IR5B.IR",
@@ -43,5 +39,12 @@
    "dal": "2026-11-20"
   }
  ],
- "indici_fermi": []
+ "indici_mancanti": [
+  {
+   "nome": "OMX Stockholm 30",
+   "yahoo": "^OMXS30"
+  }
+ ],
+ "indici_fermi": [],
+ "cambi_mancanti": []
 }
