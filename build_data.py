@@ -257,6 +257,12 @@ def yahoo_industry_lookup(tickers: List[str], limit: int = 200) -> Dict[str, Opt
     return found
 
 
+def componenti_del_gruppo(sec: dict) -> Dict[str, str]:
+    """Un gruppo definito dalla composizione del suo ETF (\"componenti\" in settings.json, come SOXX):
+    ticker di Yahoo -> nome. Vuoto per i settori definiti dalle azioni dell'S&P 500."""
+    return {yahoo_symbol(c["t"]): c.get("nome") or c["t"] for c in (sec.get("componenti") or [])}
+
+
 def titoli_del_gruppo(sec: dict, tickers: Iterable[str], sector_of: Dict[str, Optional[str]],
                       sotto_of: Dict[str, Optional[str]]) -> List[str]:
     """Le azioni di un settore; per un gruppo più stretto (\"sottosettori\" in settings.json) solo quelle dei suoi
@@ -475,14 +481,18 @@ def build(cfg: dict,
             calendar = calendar[:-1]
 
     # 2) Titoli
-    universe = sorted(cur_set | set(ex_members))
-    log(f"Scarico {len(universe)} titoli ({len(cur_set)} attuali, {len(ex_members)} ex membri)…")
+    # le azioni dei gruppi definiti dalla composizione del loro ETF (SOXX) che non sono nell'S&P 500 (TSMC, ASML…)
+    componenti_di = {s["etf"]: componenti_del_gruppo(s) for s in sectors if s.get("componenti")}
+    extra = sorted({t for c in componenti_di.values() for t in c} - cur_set - set(ex_members))
+    universe = sorted(cur_set | set(ex_members) | set(extra))
+    log(f"Scarico {len(universe)} titoli ({len(cur_set)} attuali, {len(ex_members)} ex membri, "
+        f"{len(extra)} fuori dall'S&P 500 per i gruppi definiti dal loro ETF)…")
     stk = downloader(universe, start_dl, fields=("Close",))["Close"]
     stk = stk.reindex(calendar)
     # i titoli a cui manca l'ultima seduta: l'ultimo prezzo scambiato di quel giorno
     if ultimi is not None and len(calendar):
         try:
-            senza = [t for t in stk.columns if t in cur_set and pd.isna(stk.at[calendar[-1], t]) and stk[t].notna().any()]
+            senza = [t for t in stk.columns if (t in cur_set or t in extra) and pd.isna(stk.at[calendar[-1], t]) and stk[t].notna().any()]
             if senza:
                 stk, n_ult = aggiungi_ultimi(stk, ultimi(senza), solo_il=calendar[-1])
                 stk = stk.reindex(calendar)
@@ -560,13 +570,24 @@ def build(cfg: dict,
         etf, gics = sec["etf"], sec["gics"]
         if etf not in etfs:
             continue
-        tick = [t for t in titoli_del_gruppo(sec, stk.columns, sector_of, sotto_of) if t in have]
+        comp = componenti_di.get(etf)
+        if comp:
+            # composizione attuale dell'ETF per tutta la storia: ogni azione conta da quando ha i prezzi
+            tick = [t for t in comp if t in have]
+            mancano = [t for t in comp if t not in have]
+            if mancano:
+                log(f"  {etf}: senza prezzi su Yahoo {mancano}")
+        else:
+            tick = [t for t in titoli_del_gruppo(sec, stk.columns, sector_of, sotto_of) if t in have]
         if not tick:
             log(f"{etf}: nessun titolo trovato, salto")
             continue
         closes = stk[tick]
-        mem = pd.DataFrame({t: membership_mask(calendar, members.get(t, [])) for t in tick},
-                           index=calendar)
+        if comp:
+            mem = pd.DataFrame(True, index=calendar, columns=tick)
+        else:
+            mem = pd.DataFrame({t: membership_mask(calendar, members.get(t, [])) for t in tick},
+                               index=calendar)
         b200, b50, n200, up200, b20 = breadth(closes, mem)
 
         close = etf_close[etf].reindex(calendar)
@@ -581,15 +602,17 @@ def build(cfg: dict,
         auto_level = max(1, int(round(np.nanpercentile(b200_hist, pct)))) if len(b200_hist) else 10
         level = cfg.get("soglie", {}).get(etf, auto_level)
 
-        current_members = [t for t in tick if t in cur_set]
-        snap = stock_snapshot(closes[current_members], current_members, names)
+        current_members = tick if comp else [t for t in tick if t in cur_set]
+        snap = stock_snapshot(closes[current_members], current_members, {**(comp or {}), **names})
         if not sec.get("parte_di"):      # le azioni di un gruppo più stretto restano nel loro settore (una volta sola)
             elenco_titoli.extend({"t": r["t"], "nome": r["nome"], "etf": etf} for r in snap)
 
         payload = {
             "etf": etf,
             "nome": sec["nome"],
-            "gics": f"{gics} · {' e '.join(sec['sottosettori'])}" if sec.get("sottosettori") else gics,
+            "gics": (f"{gics} · composizione dell'ETF {etf}" if comp
+                     else f"{gics} · {' e '.join(sec['sottosettori'])}" if sec.get("sottosettori") else gics),
+            "componenti_al": sec.get("componenti_al") if comp else None,
             "parte_di": sec.get("parte_di"),
             "nota": sec.get("nota"),
             "borsa": sec.get("borsa"),          # per il link a TradingView (gli SPDR sono su AMEX, SOXX al Nasdaq)
@@ -649,7 +672,7 @@ def build(cfg: dict,
     log(f"Elenco titoli: {len(elenco_titoli)} azioni" + (f", {senza} ancora senza prezzi sufficienti" if senza else ""))
 
     # ampiezza dell'intero indice (tutti i membri con prezzi, qualunque settore)
-    all_tick = [t for t in stk.columns if t in have]
+    all_tick = [t for t in stk.columns if t in have and t in members]   # solo l'S&P 500, senza le azioni in più dei gruppi
     mem_all = pd.DataFrame({t: membership_mask(calendar, members.get(t, [])) for t in all_tick}, index=calendar)
     i200, i50, in200, iup200, i20 = breadth(stk[all_tick], mem_all)
     keep = calendar >= pd.Timestamp(cfg["inizio_storico"])
