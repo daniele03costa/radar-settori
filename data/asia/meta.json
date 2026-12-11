@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-10",
- "generato": "2026-12-10T10:54:54Z",
+ "generato": "2026-12-11T08:28:14Z",
  "inizio": "2005-01-03",
  "calendario": "feriale",
  "regione": "Asia",
@@ -17,12 +17,12 @@
    "n": 149,
    "sopra": 31,
    "soglia_default": 17,
-   "dd": -18.9,
-   "ultimo": 13802.77,
+   "dd": -19.0,
+   "ultimo": 13790.38,
    "prezzo_tipo": "paniere",
    "titoli": 149,
-   "m1_eur": -1.3,
-   "m3_eur": -9.4
+   "m1_eur": -1.4,
+   "m3_eur": -9.5
   },
   {
    "etf": "ASIA-COMUNICAZIONI",
@@ -36,12 +36,12 @@
    "n": 53,
    "sopra": 21,
    "soglia_default": 29,
-   "dd": -8.7,
-   "ultimo": 12412.22,
+   "dd": -8.2,
+   "ultimo": 12480.11,
    "prezzo_tipo": "paniere",
    "titoli": 53,
-   "m1_eur": -0.4,
-   "m3_eur": -3.0
+   "m1_eur": 0.2,
+   "m3_eur": -2.4
   },
   {
    "etf": "ASIA-CONSUMI-DISCREZIONALI",
@@ -56,7 +56,7 @@
    "sopra": 44,
    "soglia_default": 21,
    "dd": -2.0,
-   "ultimo": 4929.92,
+   "ultimo": 4929.99,
    "prezzo_tipo": "paniere",
    "titoli": 105,
    "m1_eur": 1.1,
@@ -74,12 +74,12 @@
    "n": 88,
    "sopra": 51,
    "soglia_default": 30,
-   "dd": -0.3,
-   "ultimo": 10990.66,
+   "dd": 0.0,
+   "ultimo": 11032.56,
    "prezzo_tipo": "paniere",
    "titoli": 88,
-   "m1_eur": 9.1,
-   "m3_eur": 10.8
+   "m1_eur": 9.6,
+   "m3_eur": 11.2
   },
   {
    "etf": "ASIA-ENERGIA",
@@ -87,18 +87,18 @@
    "nome": "Energia",
    "tipo": "settore",
    "paese": "Asia",
-   "b200": 26.5,
+   "b200": 29.4,
    "b50": 23.5,
-   "b20": 52.9,
+   "b20": 55.9,
    "n": 34,
-   "sopra": 9,
+   "sopra": 10,
    "soglia_default": 11,
-   "dd": -13.2,
-   "ultimo": 28323.22,
+   "dd": -12.3,
+   "ultimo": 28646.73,
    "prezzo_tipo": "paniere",
    "titoli": 35,
-   "m1_eur": 0.5,
-   "m3_eur": -10.6
+   "m1_eur": 1.6,
+   "m3_eur": -9.6
   },
   {
    "etf": "ASIA-FINANZIARI",
@@ -112,12 +112,12 @@
    "n": 145,
    "sopra": 68,
    "soglia_default": 12,
-   "dd": -2.2,
-   "ultimo": 6891.9,
+   "dd": -2.0,
+   "ultimo": 6901.76,
    "prezzo_tipo": "paniere",
    "titoli": 145,
-   "m1_eur": 1.7,
-   "m3_eur": 0.0
+   "m1_eur": 1.8,
+   "m3_eur": 0.1
   },
   {
    "etf": "ASIA-SANITA",
@@ -132,7 +132,7 @@
    "sopra": 44,
    "soglia_default": 28,
    "dd": -0.0,
-   "ultimo": 13073.23,
+   "ultimo": 13073.79,
    "prezzo_tipo": "paniere",
    "titoli": 69,
    "m1_eur": 5.1,
@@ -144,18 +144,18 @@
    "nome": "Industriali",
    "tipo": "settore",
    "paese": "Asia",
-   "b200": 34.6,
+   "b200": 35.1,
    "b50": 50.8,
    "b20": 73.3,
    "n": 191,
-   "sopra": 66,
+   "sopra": 67,
    "soglia_default": 17,
-   "dd": -6.5,
-   "ultimo": 5262.55,
+   "dd": -6.4,
+   "ultimo": 5269.28,
    "prezzo_tipo": "paniere",
    "titoli": 191,
-   "m1_eur": 3.7,
-   "m3_eur": -1.8
+   "m1_eur": 3.9,
+   "m3_eur": -1.6
   },
   {
    "etf": "ASIA-MATERIALI",
@@ -164,17 +164,17 @@
    "tipo": "settore",
    "paese": "Asia",
    "b200": 18.7,
-   "b50": 34.1,
-   "b20": 70.7,
+   "b50": 35.0,
+   "b20": 71.5,
    "n": 123,
    "sopra": 23,
    "soglia_default": 15,
-   "dd": -14.0,
-   "ultimo": 11684.26,
+   "dd": -13.8,
+   "ultimo": 11714.64,
    "prezzo_tipo": "paniere",
    "titoli": 123,
-   "m1_eur": 0.5,
-   "m3_eur": -7.6
+   "m1_eur": 0.8,
+   "m3_eur": -7.4
   },
   {
    "etf": "ASIA-IMMOBILIARE",
@@ -188,12 +188,12 @@
    "n": 24,
    "sopra": 11,
    "soglia_default": 12,
-   "dd": -9.3,
-   "ultimo": 2813.62,
+   "dd": -9.4,
+   "ultimo": 2812.65,
    "prezzo_tipo": "paniere",
    "titoli": 24,
    "m1_eur": -0.4,
-   "m3_eur": 6.0
+   "m3_eur": 5.9
   },
   {
    "etf": "ASIA-UTILITY",
@@ -207,12 +207,12 @@
    "n": 39,
    "sopra": 25,
    "soglia_default": 24,
-   "dd": -1.9,
-   "ultimo": 2265.92,
+   "dd": -1.6,
+   "ultimo": 2273.58,
    "prezzo_tipo": "paniere",
    "titoli": 39,
-   "m1_eur": 0.7,
-   "m3_eur": 4.7
+   "m1_eur": 1.1,
+   "m3_eur": 5.0
   },
   {
    "etf": "NIKKEI-225",
@@ -230,8 +230,8 @@
    "ultimo": 59814.04,
    "prezzo_tipo": "indice",
    "titoli": 225,
-   "m1_eur": -1.2,
-   "m3_eur": -4.3
+   "m1_eur": -1.3,
+   "m3_eur": -4.5
   },
   {
    "etf": "HANG-SENG",
@@ -249,8 +249,8 @@
    "ultimo": 22424.43,
    "prezzo_tipo": "indice",
    "titoli": 95,
-   "m1_eur": -5.1,
-   "m3_eur": -3.9
+   "m1_eur": -5.2,
+   "m3_eur": -4.0
   },
   {
    "etf": "CSI-300",
@@ -258,18 +258,18 @@
    "nome": "CSI 300",
    "tipo": "indice",
    "paese": "Cina",
-   "b200": 37.1,
+   "b200": 37.5,
    "b50": 49.2,
    "b20": 58.9,
    "n": 299,
-   "sopra": 111,
+   "sopra": 112,
    "soglia_default": 13,
-   "dd": -2.8,
-   "ultimo": 9427.48,
+   "dd": -2.9,
+   "ultimo": 9418.37,
    "prezzo_tipo": "paniere",
    "titoli": 299,
-   "m1_eur": 1.7,
-   "m3_eur": 2.9
+   "m1_eur": 1.6,
+   "m3_eur": 2.8
   },
   {
    "etf": "KOSPI-200",
@@ -283,12 +283,12 @@
    "n": 200,
    "sopra": 49,
    "soglia_default": 21,
-   "dd": -6.3,
-   "ultimo": 6052.75,
+   "dd": -6.2,
+   "ultimo": 6058.96,
    "prezzo_tipo": "paniere",
    "titoli": 200,
-   "m1_eur": 10.0,
-   "m3_eur": -2.6
+   "m1_eur": 10.1,
+   "m3_eur": -2.5
   },
   {
    "etf": "FTSE-TWSE-TAIWAN-50",
@@ -303,10 +303,10 @@
    "sopra": 20,
    "soglia_default": 18,
    "dd": -24.2,
-   "ultimo": 5611.68,
+   "ultimo": 5613.35,
    "prezzo_tipo": "paniere",
    "titoli": 50,
-   "m1_eur": -11.5,
+   "m1_eur": -11.4,
    "m3_eur": -15.3
   },
   {
@@ -316,17 +316,17 @@
    "tipo": "indice",
    "paese": "India",
    "b200": 72.0,
-   "b50": 82.0,
-   "b20": 46.0,
+   "b50": 84.0,
+   "b20": 48.0,
    "n": 50,
    "sopra": 36,
    "soglia_default": 21,
-   "dd": -2.9,
-   "ultimo": 10790.05,
+   "dd": -2.7,
+   "ultimo": 10812.6,
    "prezzo_tipo": "paniere",
    "titoli": 50,
-   "m1_eur": 5.2,
-   "m3_eur": 13.8
+   "m1_eur": 5.4,
+   "m3_eur": 14.0
   },
   {
    "etf": "LQ45",
@@ -334,18 +334,18 @@
    "nome": "LQ45",
    "tipo": "indice",
    "paese": "Indonesia",
-   "b200": 15.6,
+   "b200": 17.8,
    "b50": 40.0,
-   "b20": 44.4,
+   "b20": 46.7,
    "n": 45,
-   "sopra": 7,
+   "sopra": 8,
    "soglia_default": 12,
    "dd": -37.7,
    "ultimo": 556.73,
    "prezzo_tipo": "indice",
    "titoli": 45,
-   "m1_eur": 4.3,
-   "m3_eur": -16.1
+   "m1_eur": 7.3,
+   "m3_eur": -13.7
   },
   {
    "etf": "SET50",
@@ -359,12 +359,12 @@
    "n": 49,
    "sopra": 31,
    "soglia_default": 16,
-   "dd": -3.9,
-   "ultimo": 2559.24,
+   "dd": -4.1,
+   "ultimo": 2553.61,
    "prezzo_tipo": "paniere",
    "titoli": 50,
-   "m1_eur": 0.3,
-   "m3_eur": 0.7
+   "m1_eur": 0.1,
+   "m3_eur": 0.5
   },
   {
    "etf": "FTSE-BURSA-MALAYSIA-KLCI",
@@ -382,8 +382,8 @@
    "ultimo": 1536.48,
    "prezzo_tipo": "indice",
    "titoli": 30,
-   "m1_eur": -5.9,
-   "m3_eur": -8.0
+   "m1_eur": -3.0,
+   "m3_eur": -5.3
   }
  ],
  "conta": {
@@ -391,8 +391,8 @@
   "indice": 9
  },
  "indice": {
-  "b200": 38.5,
-  "b50": 48.0,
+  "b200": 38.7,
+  "b50": 48.1,
   "n": 1020
  },
  "parametri": {},
