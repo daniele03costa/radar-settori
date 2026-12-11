@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-10",
- "generato": "2026-12-11T08:27:39Z",
+ "generato": "2026-12-11T09:20:15Z",
  "ritardo": {
   "attesa": "2026-12-10",
   "sedute": 0
@@ -63,6 +63,23 @@
   }
  ],
  "settori": [
+  {
+   "etf": "SOXX",
+   "nome": "Semiconduttori",
+   "stato": "attenzione",
+   "stato_nome": "Attenzione",
+   "dal": "2026-10-29",
+   "livello": 6,
+   "ampiezza": 10.5,
+   "ampiezza_un_mese_fa": 36.8,
+   "titoli_sopra": 2,
+   "titoli_totali": 19,
+   "titoli_al_livello": 1,
+   "titoli_che_mancano": 1,
+   "punti_dal_livello": 4.5,
+   "drawdown": -41,
+   "percentile_drawdown": 97
+  },
   {
    "etf": "XLK",
    "nome": "Tecnologia",

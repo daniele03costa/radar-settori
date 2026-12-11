@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-10",
- "generato": "2026-12-11T08:42:35Z",
+ "generato": "2026-12-11T09:20:11Z",
  "settori": [
   {
    "etf": "XLK",
@@ -12,8 +12,23 @@
    "sopra": 30,
    "soglia_default": 6,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -23.7,
    "ultimo": 154.2
+  },
+  {
+   "etf": "SOXX",
+   "nome": "Semiconduttori",
+   "b200": 10.5,
+   "b50": 5.3,
+   "b20": 5.3,
+   "n": 19,
+   "sopra": 2,
+   "soglia_default": 6,
+   "simbolo_breadth": null,
+   "parte_di": "XLK",
+   "dd": -41.0,
+   "ultimo": 128.74
   },
   {
    "etf": "XLC",
@@ -25,6 +40,7 @@
    "sopra": 12,
    "soglia_default": 5,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -8.8,
    "ultimo": 109.53
   },
@@ -38,6 +54,7 @@
    "sopra": 26,
    "soglia_default": 8,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -8.2,
    "ultimo": 114.36
   },
@@ -51,6 +68,7 @@
    "sopra": 21,
    "soglia_default": 11,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -3.0,
    "ultimo": 89.91
   },
@@ -64,6 +82,7 @@
    "sopra": 10,
    "soglia_default": 1,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -11.8,
    "ultimo": 61.79
   },
@@ -77,6 +96,7 @@
    "sopra": 35,
    "soglia_default": 6,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -7.7,
    "ultimo": 54.67
   },
@@ -90,6 +110,7 @@
    "sopra": 47,
    "soglia_default": 11,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -5.3,
    "ultimo": 179.64
   },
@@ -103,6 +124,7 @@
    "sopra": 41,
    "soglia_default": 5,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -12.9,
    "ultimo": 162.46
   },
@@ -116,6 +138,7 @@
    "sopra": 11,
    "soglia_default": 10,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -7.7,
    "ultimo": 49.75
   },
@@ -129,6 +152,7 @@
    "sopra": 12,
    "soglia_default": 8,
    "simbolo_breadth": null,
+   "parte_di": null,
    "dd": -5.7,
    "ultimo": 43.37
   },
@@ -142,6 +166,7 @@
    "sopra": 9,
    "soglia_default": 5,
    "simbolo_breadth": "SUTH",
+   "parte_di": null,
    "dd": -10.2,
    "ultimo": 42.88
   }
