@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-10",
- "generato": "2026-12-11T08:28:18Z",
+ "generato": "2026-12-11T08:41:54Z",
  "ritardo": {
   "attesa": "2026-12-10",
   "sedute": 0
@@ -395,8 +395,8 @@
    "titoli_al_livello": 10,
    "titoli_che_mancano": 26,
    "punti_dal_livello": 51,
-   "drawdown": -2.7,
-   "percentile_drawdown": 36
+   "drawdown": -2.8,
+   "percentile_drawdown": 37
   },
   {
    "etf": "ASIA-COMUNICAZIONI",
