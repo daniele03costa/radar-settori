@@ -37,6 +37,10 @@ def synthetic_market(seed: int = 7):
     # i gruppi più stretti di un settore (SOXX): niente azioni proprie, una parte di quelle del settore madre
     stretti = {s["parte_di"]: s for s in cfg["settori"] if s.get("parte_di")}
     rets_stretti = {s["etf"]: [] for s in stretti.values()}
+    # un gruppo definito dalla composizione del suo ETF (SOXX): le sue azioni dell'S&P 500 più qualcuna fuori dall'indice
+    sotto_figlio = {e: (s.get("sottosettori") or ["Semiconductors", "Semiconductor Materials & Equipment"]) for e, s in stretti.items()}
+    ind_figlio = {e: (s.get("industrie_yahoo") or ["Semiconductors"]) for e, s in stretti.items()}
+    comp_stretti = {s["etf"]: [] for s in stretti.values()}
     for k, sec in enumerate(cfg["settori"]):
         if sec.get("parte_di"):
             continue
@@ -62,16 +66,18 @@ def synthetic_market(seed: int = 7):
                 rets_stretti[figlio["etf"]].append(np.nan_to_num(r))
             if j < n:
                 rows.append({"ticker": t, "nome": f"Società {t}", "gics": sec["gics"],
-                             "sotto": figlio["sottosettori"][j % 2] if nel_figlio else "Altro",
+                             "sotto": sotto_figlio[sec["etf"]][j % 2] if nel_figlio else "Altro",
                              "aggiunto": pd.NaT})
                 if j % 7 == 0:
                     intervals[t] = [(pd.Timestamp("2012-05-01"), None)]
+                if nel_figlio:
+                    comp_stretti[figlio["etf"]].append(t)
             else:
                 # ex membro uscito dall'indice
                 intervals[t] = [(pd.Timestamp("2004-01-02"), pd.Timestamp("2016-03-18"))]
                 sector_lookup[t] = sec["gics"]
                 if figlio is not None:
-                    industry_lookup[t] = figlio["industrie_yahoo"][0] if nel_figlio else "Software"
+                    industry_lookup[t] = ind_figlio[sec["etf"]][0] if nel_figlio else "Software"
         etf_r = np.mean(member_rets, axis=0)
         etf = 30 * np.exp(np.cumsum(etf_r))
         if sec["etf"] == "XLRE":
@@ -81,6 +87,17 @@ def synthetic_market(seed: int = 7):
         closes[sec["etf"]] = etf
     for e, rr in rets_stretti.items():
         closes[e] = 20 * np.exp(np.cumsum(np.mean(rr, axis=0)))
+    # tre azioni fuori dall'S&P 500 (come TSMC o ASML), una quotata da poco
+    for j in range(3):
+        px = 40 * np.exp(np.cumsum(mkt * 1.2 + rng.normal(0, 0.015, T)))
+        if j == 2:
+            px[: T - 400] = np.nan
+        closes[f"ESTERO{j}"] = px
+    for sec in cfg["settori"]:
+        if sec.get("componenti"):
+            figli = comp_stretti[sec["etf"]]
+            sec["componenti"] = [{"t": t, "nome": f"Società {t}"} for t in figli[:6]] + \
+                                [{"t": f"ESTERO{j}", "nome": f"Estera {j}"} for j in range(3)] + [{"t": "INESISTENTE"}]
     closes["SPY"] = 100 * np.exp(np.cumsum(mkt))               # il prezzo dell'S&P 500 per lo storico dell'ampiezza
     close_df = pd.DataFrame(closes, index=dates)
     adj_df = close_df * np.linspace(0.55, 1.0, T)[:, None]
@@ -319,46 +336,65 @@ def test_ultima_seduta_dagli_ultimi_prezzi():
 
 
 def test_semiconduttori_soxx():
-    """SOXX: le azioni dei sottosettori dei semiconduttori (anche ex membri), che restano anche in XLK e una volta sola nell'elenco."""
+    """SOXX: le azioni dell'ETF (anche fuori dall'S&P 500), che non entrano nell'ampiezza dell'indice né nell'elenco."""
     cfg, current, intervals, downloader, lookup = synthetic_market()
     soxx_cfg = next(s for s in cfg["settori"] if s["etf"] == "SOXX")
+    attesi = {c["t"] for c in soxx_cfg["componenti"]} - {"INESISTENTE"}
     with tempfile.TemporaryDirectory() as d:
         out = Path(d)
         meta = bd.build(cfg, current, intervals, downloader, lookup, out_dir=out, adesso=DOPO_LA_CHIUSURA,
                         industry_lookup=lookup.industrie)
         soxx = json.loads((out / "settori" / "SOXX.json").read_text())
         xlk = json.loads((out / "settori" / "XLK.json").read_text())
-        attesi = set(current.loc[current["sotto"].isin(soxx_cfg["sottosettori"]), "ticker"])
-        assert attesi and {r["t"] for r in soxx["titoli"]} <= attesi
-        assert {r["t"] for r in soxx["titoli"]} <= {r["t"] for r in xlk["titoli"]}
-        assert soxx["parte_di"] == "XLK" and "Semiconductors" in soxx["gics"] and soxx["nota"]
+        assert {r["t"] for r in soxx["titoli"]} == attesi
+        assert {"ESTERO0", "ESTERO1", "ESTERO2"} <= {r["t"] for r in soxx["titoli"]}
+        assert next(r for r in soxx["titoli"] if r["t"] == "ESTERO0")["nome"] == "Estera 0"
+        assert not {r["t"] for r in xlk["titoli"]} & {"ESTERO0", "ESTERO1", "ESTERO2"}
+        assert soxx["parte_di"] == "XLK" and "composizione" in soxx["gics"] and soxx["nota"]
         i = soxx["date"].index("2010-01-04")
         assert soxx["close"][-1] is not None and soxx["b200"][i] is not None
-        assert (out / "cache" / "industrie_ex_membri.json").exists()
+        # tutte le azioni con almeno 200 sedute contano oggi; quella quotata da poco solo da quando ha la media 200
+        assert soxx["n"][-1] == len(attesi) and soxx["n"][i] <= len(attesi) - 1
         voce = next(s for s in meta["settori"] if s["etf"] == "SOXX")
-        assert voce["parte_di"] == "XLK" and 1 <= voce["soglia_default"] <= 100
-        # nell'elenco per la ricerca e nella pagina Azioni ogni azione compare una volta sola, con il suo settore
+        assert voce["parte_di"] == "XLK" and 1 <= voce["soglia_default"] <= 100 and voce["n"] == len(attesi)
+        # le azioni estere non entrano nell'elenco, nella pagina Azioni né nell'ampiezza dell'S&P 500
         elenco = json.loads((out / "titoli.json").read_text())["titoli"]
         assert len(elenco) == len({r["t"] for r in elenco}) and "SOXX" not in {r["etf"] for r in elenco}
+        assert not {r["t"] for r in elenco} & {"ESTERO0", "ESTERO1", "ESTERO2"}
         pz = json.loads((out / "prezzi_sp500.json").read_text())
         assert len(pz["titoli"]) == len({x["t"] for x in pz["titoli"]}) and "Semiconduttori" not in {x["settore"] for x in pz["titoli"]}
-    # senza la ricerca delle industrie gli ex membri dei semiconduttori non entrano nella storia
+        indice = json.loads((out / "indice.json").read_text())
     with tempfile.TemporaryDirectory() as d:
-        bd.build(cfg, current, intervals, downloader, lookup, out_dir=Path(d), adesso=DOPO_LA_CHIUSURA)
-        senza_ex = json.loads((Path(d) / "settori" / "SOXX.json").read_text())
-        assert senza_ex["n"][i] < soxx["n"][i]
-    # un titolo in "escludi" resta fuori
-    cfg2 = json.loads(json.dumps(cfg))
-    escluso = sorted(r["t"] for r in soxx["titoli"])[0]
-    next(s for s in cfg2["settori"] if s["etf"] == "SOXX")["escludi"] = [escluso]
-    with tempfile.TemporaryDirectory() as d:
-        bd.build(cfg2, current, intervals, downloader, lookup, out_dir=Path(d), adesso=DOPO_LA_CHIUSURA,
-                 industry_lookup=lookup.industrie)
-        soxx2 = json.loads((Path(d) / "settori" / "SOXX.json").read_text())
-        assert escluso not in {r["t"] for r in soxx2["titoli"]} and len(soxx2["titoli"]) == len(soxx["titoli"]) - 1
+        cfg0 = json.loads(json.dumps(cfg))
+        cfg0["settori"] = [s for s in cfg0["settori"] if s["etf"] != "SOXX"]
+        bd.build(cfg0, current, intervals, downloader, lookup, out_dir=Path(d), adesso=DOPO_LA_CHIUSURA)
+        assert json.loads((Path(d) / "indice.json").read_text())["n"] == indice["n"]
     # se Yahoo non ha SOXX, il gruppo si salta e il resto si pubblica
     def senza_soxx(tickers, start, fields=("Close", "Adj Close")):
         return downloader([t for t in tickers if t != "SOXX"], start, fields)
     with tempfile.TemporaryDirectory() as d:
         meta3 = bd.build(cfg, current, intervals, senza_soxx, lookup, out_dir=Path(d), adesso=DOPO_LA_CHIUSURA)
         assert "SOXX" not in {s["etf"] for s in meta3["settori"]} and len(meta3["settori"]) == 11
+
+
+def test_semiconduttori_per_sottosettore():
+    """Un gruppo si può ancora definire dai sottosettori GICS (com'era SOXX prima): restano fuori le azioni in «escludi»."""
+    cfg, current, intervals, downloader, lookup = synthetic_market()
+    sec = next(s for s in cfg["settori"] if s["etf"] == "SOXX")
+    sec.pop("componenti")
+    sec.update({"sottosettori": ["Semiconductors", "Semiconductor Materials & Equipment"],
+                "industrie_yahoo": ["Semiconductors"], "escludi": []})
+    with tempfile.TemporaryDirectory() as d:
+        bd.build(cfg, current, intervals, downloader, lookup, out_dir=Path(d), adesso=DOPO_LA_CHIUSURA,
+                 industry_lookup=lookup.industrie)
+        soxx = json.loads((Path(d) / "settori" / "SOXX.json").read_text())
+    attesi = set(current.loc[current["sotto"].isin(sec["sottosettori"]), "ticker"])
+    assert attesi and {r["t"] for r in soxx["titoli"]} <= attesi and "Semiconductors" in soxx["gics"]
+    escluso = sorted(r["t"] for r in soxx["titoli"])[0]
+    sec["escludi"] = [escluso]
+    with tempfile.TemporaryDirectory() as d:
+        bd.build(cfg, current, intervals, downloader, lookup, out_dir=Path(d), adesso=DOPO_LA_CHIUSURA,
+                 industry_lookup=lookup.industrie)
+        soxx2 = json.loads((Path(d) / "settori" / "SOXX.json").read_text())
+    assert escluso not in {r["t"] for r in soxx2["titoli"]} and len(soxx2["titoli"]) == len(soxx["titoli"]) - 1
+
