@@ -11,7 +11,7 @@
  */
 "use strict";
 
-const VERSIONE = "2026-11-11-azioni-usa-confronto";
+const VERSIONE = "2026-12-11-soxx";
 const GUSCIO = `radar-guscio-${VERSIONE}`;
 const DATI = "radar-dati";
 const ATTESA_RETE = 6000;

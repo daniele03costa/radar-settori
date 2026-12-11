@@ -178,10 +178,13 @@
     $("#kicker").textContent = `USA · Settori · ${d.gics}`;
     $("#titolo").innerHTML = `${esc(d.nome)}<span class="etf">${d.etf}</span>`;
     $("#links").innerHTML = `
-      <a class="btn-link" href="https://www.tradingview.com/chart/?symbol=AMEX%3A${d.etf}" target="_blank" rel="noopener">${d.etf} su TradingView ↗</a>
+      <a class="btn-link" href="https://www.tradingview.com/chart/?symbol=${d.borsa || "AMEX"}%3A${d.etf}" target="_blank" rel="noopener">${d.etf} su TradingView ↗</a>
       ${simbolo ? `<a class="btn-link" href="https://www.tradingview.com/chart/?symbol=INDEX%3A${encodeURIComponent(simbolo)}" target="_blank" rel="noopener">Ampiezza del settore (${esc(simbolo)}) ↗</a>` : ""}
       <a class="btn-link" href="https://www.tradingview.com/chart/?symbol=INDEX%3AS5TH" target="_blank" rel="noopener">Ampiezza S&amp;P 500 (S5TH) ↗</a>`;
     }
+    // un gruppo più stretto di un settore (SOXX, i semiconduttori): da quali azioni viene l'ampiezza
+    const nota = $("#sec-nota");
+    if (nota) { nota.hidden = !(!eu() && d.nota); nota.textContent = !eu() && d.nota ? d.nota : ""; }
     const { stato, testo } = descriviStato(d, a);
     const b = $("#stato");
     b.className = "badge st-" + stato;
@@ -280,7 +283,7 @@
       <p>Dal ${dataIt(primo)} l'ampiezza ha chiuso a questo livello o sotto ${R.art("nel", `<b>${num(st.analisi.quotaSotto, 1)}%</b>`)} delle sedute.
         ${n ? `${eu() && d.tipo === "indice" ? "L'indice" : "Il settore"} ha ${n} titoli: uno vale <b>${num(100 / n, 1)} punti</b>, quindi il livello ${R.art("del", num(lv, 0) + "%")} vuol dire <b>${R.titoliLivello(0, n, lv).soglia} ${R.titoliLivello(0, n, lv).soglia === 1 ? "titolo" : "titoli"} su ${n}</b> sopra la media 200${R.titoliLivello(0, n, lv).soglia === 0 ? ", cioè tutti sotto" : ""}.` : ""}
         Livello di riarmo: <b>${num(st.analisi.riarmo, 0)}%</b>.</p>
-      <p class="small">Predefinito: ${num(def, 0)}% (${eu() ? `5° percentile dell'ampiezza dal 2005: per ${M.t.ilNome} non c'è una tabella di riferimento` : "tabella quant-rea «200 LEVEL SETTORI»"}).
+      <p class="small">Predefinito: ${num(def, 0)}% (${eu() ? `5° percentile dell'ampiezza dal 2005: per ${M.t.ilNome} non c'è una tabella di riferimento` : d.parte_di ? `5° percentile dell'ampiezza dal 2005: per ${esc(d.nome.toLowerCase())} non c'è una tabella di riferimento` : "tabella quant-rea «200 LEVEL SETTORI»"}).
         ${lv !== def ? `<button class="linkish" type="button" id="soglia-reset">Torna a ${num(def, 0)}%</button>` : ""}
         La modifica vale solo in questo browser e serve a vedere come cambiano zone blu, trigger ed episodi.
         <button class="linkish" type="button" id="copia-config">Copia configurazione</button> per renderla valida per tutti (va incollata nel file <code>${eu() ? M.t.file : "settings.json"}</code>).</p>`;

@@ -2,8 +2,8 @@
 """
 Radar Settori — generatore dei dati.
 
-Scarica i prezzi giornalieri degli 11 ETF settoriali SPDR e dei titoli dell'S&P 500,
-calcola per ogni settore:
+Scarica i prezzi giornalieri degli 11 ETF settoriali SPDR (più i gruppi di settings.json come i semiconduttori, SOXX)
+e dei titoli dell'S&P 500, calcola per ogni settore:
   • % di titoli sopra la media mobile a 200 e a 50 sedute (ampiezza / breadth)
   • prezzo, media 200 e drawdown dal massimo a 52 settimane dell'ETF
   • la situazione attuale di ogni titolo del settore
@@ -97,6 +97,8 @@ def fetch_current_constituents() -> pd.DataFrame:
         "ticker": t["Symbol"].astype(str).map(yahoo_symbol),
         "nome": t["Security"].astype(str),
         "gics": t["GICS Sector"].astype(str),
+        # sottosettore GICS: serve ai gruppi più stretti di un settore (i semiconduttori di SOXX)
+        "sotto": t["GICS Sub-Industry"].astype(str) if "GICS Sub-Industry" in t.columns else None,
         "aggiunto": pd.to_datetime(t.get("Date added", pd.Series([None] * len(t))), errors="coerce"),
     })
     return out.drop_duplicates("ticker").reset_index(drop=True)
@@ -238,6 +240,32 @@ def yahoo_sector_lookup(tickers: List[str], limit: int = 200) -> Dict[str, Optio
             log(f"  settori ex membri {n + 1}/{min(len(tickers), limit)}")
         time.sleep(0.4)
     return found
+
+
+def yahoo_industry_lookup(tickers: List[str], limit: int = 200) -> Dict[str, Optional[str]]:
+    """Industria di Yahoo (es. «Semiconductors») per gli ex membri: serve ai gruppi definiti da un sottosettore."""
+    import yfinance as yf
+
+    found: Dict[str, Optional[str]] = {}
+    for t in tickers[:limit]:
+        try:
+            info = yf.Ticker(t).get_info() or {}
+            found[t] = info.get("industry") or None
+        except Exception:  # noqa: BLE001
+            continue  # ci riprova al prossimo aggiornamento
+        time.sleep(0.4)
+    return found
+
+
+def titoli_del_gruppo(sec: dict, tickers: Iterable[str], sector_of: Dict[str, Optional[str]],
+                      sotto_of: Dict[str, Optional[str]]) -> List[str]:
+    """Le azioni di un settore; per un gruppo più stretto (\"sottosettori\" in settings.json) solo quelle dei suoi
+    sottosettori GICS, o per gli ex membri delle industrie di Yahoo corrispondenti, meno quelle in \"escludi\"."""
+    if not sec.get("sottosettori"):
+        return [t for t in tickers if sector_of.get(t) == sec["gics"]]
+    voci = set(sec["sottosettori"]) | set(sec.get("industrie_yahoo") or [])
+    fuori = set(sec.get("escludi") or [])
+    return [t for t in tickers if sector_of.get(t) == sec["gics"] and sotto_of.get(t) in voci and t not in fuori]
 
 
 # ---------------------------------------------------------------------------
@@ -396,9 +424,12 @@ def build(cfg: dict,
           sector_lookup: Callable[[List[str]], Dict[str, Optional[str]]],
           out_dir: Path = DATA_DIR,
           adesso: Optional[pd.Timestamp] = None,
-          ultimi: Optional[Callable[[List[str]], Dict[str, Tuple[pd.Timestamp, float]]]] = None) -> dict:
+          ultimi: Optional[Callable[[List[str]], Dict[str, Tuple[pd.Timestamp, float]]]] = None,
+          industry_lookup: Optional[Callable[[List[str]], Dict[str, Optional[str]]]] = None) -> dict:
     sectors = cfg["settori"]
     etfs = [s["etf"] for s in sectors]
+    # gli 11 settori sono indispensabili; un gruppo in più (\"parte_di\", come SOXX) se manca si salta
+    etfs_base = [s["etf"] for s in sectors if not s.get("parte_di")]
     point_in_time = bool(cfg.get("includi_ex_membri", True))
     members = reconcile_membership(current, intervals, point_in_time)
 
@@ -424,9 +455,13 @@ def build(cfg: dict,
                 log(f"  {n_ult} ETF completati con l'ultimo prezzo scambiato (la chiusura non era ancora nella serie)")
         except Exception as e:  # noqa: BLE001
             log(f"  ultimi prezzi degli ETF non disponibili ({e})")
-    missing = [e for e in etfs if e not in etf_close.columns or etf_close[e].dropna().empty]
+    missing = [e for e in etfs_base if e not in etf_close.columns or etf_close[e].dropna().empty]
     if missing:
         raise RuntimeError(f"ETF senza dati: {missing}")
+    extra_mancanti = [e for e in etfs if e not in etfs_base and (e not in etf_close.columns or etf_close[e].dropna().empty)]
+    if extra_mancanti:
+        log(f"ETF senza dati, gruppi saltati: {extra_mancanti}")
+    etfs = [e for e in etfs if e not in extra_mancanti]
     calendar = etf_close.dropna(how="all").index
     # le regole usano le chiusure: se Wall Street è ancora aperta, la seduta di oggi non si pubblica
     in_corso = seduta_in_corso("NYSE", adesso)
@@ -490,6 +525,30 @@ def build(cfg: dict,
         if cache.get(t):
             sector_of[t] = cache[t]
 
+    # sottosettore di ogni ticker, per i gruppi più stretti di un settore (SOXX): GICS per i membri attuali,
+    # industria di Yahoo per gli ex membri di quei settori (una volta sola, poi dalla cache)
+    sotto_of: Dict[str, Optional[str]] = {}
+    if "sotto" in current.columns:
+        sotto_of = {t: (None if pd.isna(v) else str(v)) for t, v in zip(current["ticker"], current["sotto"])}
+    madri = {s["gics"] for s in sectors if s.get("sottosettori")}
+    if madri and industry_lookup is not None:
+        cache_i_file = out_dir / "cache" / "industrie_ex_membri.json"
+        cache_i: Dict[str, Optional[str]] = {}
+        if cache_i_file.exists():
+            cache_i = json.loads(cache_i_file.read_text(encoding="utf-8"))
+        todo_i = [t for t in ex_with_data if sector_of.get(t) in madri and t not in cache_i]
+        if todo_i:
+            log(f"Cerco l'industria di {len(todo_i)} ex membri…")
+            try:
+                cache_i.update(industry_lookup(todo_i))
+            except Exception as e:  # noqa: BLE001
+                log(f"  industrie degli ex membri non disponibili ({e})")
+            cache_i_file.parent.mkdir(parents=True, exist_ok=True)
+            cache_i_file.write_text(json.dumps(dict(sorted(cache_i.items())), indent=0), encoding="utf-8")
+        for t in ex_with_data:
+            if cache_i.get(t):
+                sotto_of[t] = cache_i[t]
+
     names = dict(zip(current["ticker"], current["nome"]))
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "settori").mkdir(parents=True, exist_ok=True)
@@ -499,7 +558,9 @@ def build(cfg: dict,
 
     for sec in sectors:
         etf, gics = sec["etf"], sec["gics"]
-        tick = [t for t in stk.columns if sector_of.get(t) == gics and t in have]
+        if etf not in etfs:
+            continue
+        tick = [t for t in titoli_del_gruppo(sec, stk.columns, sector_of, sotto_of) if t in have]
         if not tick:
             log(f"{etf}: nessun titolo trovato, salto")
             continue
@@ -522,12 +583,16 @@ def build(cfg: dict,
 
         current_members = [t for t in tick if t in cur_set]
         snap = stock_snapshot(closes[current_members], current_members, names)
-        elenco_titoli.extend({"t": r["t"], "nome": r["nome"], "etf": etf} for r in snap)
+        if not sec.get("parte_di"):      # le azioni di un gruppo più stretto restano nel loro settore (una volta sola)
+            elenco_titoli.extend({"t": r["t"], "nome": r["nome"], "etf": etf} for r in snap)
 
         payload = {
             "etf": etf,
             "nome": sec["nome"],
-            "gics": gics,
+            "gics": f"{gics} · {' e '.join(sec['sottosettori'])}" if sec.get("sottosettori") else gics,
+            "parte_di": sec.get("parte_di"),
+            "nota": sec.get("nota"),
+            "borsa": sec.get("borsa"),          # per il link a TradingView (gli SPDR sono su AMEX, SOXX al Nasdaq)
             "aggiornato": last_date.strftime("%Y-%m-%d"),
             "soglia_default": level,
             "simbolo_breadth": sec.get("simbolo_breadth"),
@@ -552,6 +617,7 @@ def build(cfg: dict,
             "n": int(n200.iloc[-1]), "sopra": int(up200.iloc[-1]),
             "soglia_default": level,
             "simbolo_breadth": sec.get("simbolo_breadth"),
+            "parte_di": sec.get("parte_di"),
             "dd": rnd(dd.iloc[-1], 1),
             "ultimo": rnd(close.iloc[-1], 2),
         })
@@ -560,7 +626,7 @@ def build(cfg: dict,
 
     # elenco di tutte le azioni attuali dell'indice con il loro settore (per la ricerca nel sito);
     # chi non ha ancora abbastanza prezzi resta nell'elenco con un avviso
-    gics_etf = {s["gics"]: s["etf"] for s in sectors}
+    gics_etf = {s["gics"]: s["etf"] for s in sectors if not s.get("parte_di")}
     presenti = {r["t"] for r in elenco_titoli}
     for t, g in zip(current["ticker"], current["gics"]):
         if t not in presenti and gics_etf.get(g):
@@ -666,7 +732,8 @@ def _main() -> Optional[dict]:
         log(f"Storico composizione non disponibile ({e}): uso solo i titoli attuali")
         intervals = {}
     try:
-        meta = build(cfg, current, intervals, yahoo_downloader, yahoo_sector_lookup, ultimi=yahoo_ultimi)
+        meta = build(cfg, current, intervals, yahoo_downloader, yahoo_sector_lookup, ultimi=yahoo_ultimi,
+                     industry_lookup=yahoo_industry_lookup)
     except RuntimeError as e:
         log(f"ERRORE: {e}")
         return None

@@ -132,7 +132,7 @@
         c: gruppi.length ? `var(--st-${gruppi[0][0]})` : "var(--st-normale)",
         html: gruppi.length
           ? gruppi.map(([k, v]) => `<span class="st-pill st-${k}">${S.STATI[k]}</span> ${v.map(link).join(", ")}`).join(" · ")
-          : `Nessuno degli 11 settori in zona blu o in attenzione.`,
+          : `Nessun settore in zona blu o in attenzione.`,
       });
     }
     // rotazione contro SPY

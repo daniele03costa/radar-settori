@@ -785,3 +785,6 @@ a.hm:hover { background: var(--surface-2); }
   .main { padding: 0; max-width: none; }
   .card, .kpi { box-shadow: none; break-inside: avoid; }
 }
+
+/* pagina Settori: da quali azioni viene l'ampiezza di un gruppo più stretto (SOXX) */
+p.nota-gruppo.small { margin: -6px 0 14px; color: var(--muted); max-width: 80ch; }

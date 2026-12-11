@@ -21,11 +21,31 @@
   "percentile_soglia_default": 5,
   "_parametri": "Parametri degli stati. Lascia vuoto per i valori standard; i nomi sono quelli di PARAMETRI in signals.js.",
   "parametri": {},
+  "_settori": "Gli 11 settori GICS più SOXX (semiconduttori): un gruppo più stretto dentro Tecnologia, con \"parte_di\" (le sue azioni restano anche in XLK), \"sottosettori\" GICS per i membri attuali, \"industrie_yahoo\" per gli ex membri e \"escludi\" per i titoli da lasciare fuori. Il livello blu di SOXX, non essendo in \"soglie\", è il 5° percentile storico.",
   "settori": [
     {
       "etf": "XLK",
       "nome": "Tecnologia",
       "gics": "Information Technology"
+    },
+    {
+      "etf": "SOXX",
+      "nome": "Semiconduttori",
+      "gics": "Information Technology",
+      "parte_di": "XLK",
+      "borsa": "NASDAQ",
+      "sottosettori": [
+        "Semiconductors",
+        "Semiconductor Materials & Equipment"
+      ],
+      "industrie_yahoo": [
+        "Semiconductors",
+        "Semiconductor Equipment & Materials"
+      ],
+      "escludi": [
+        "FSLR"
+      ],
+      "nota": "Ampiezza calcolata sulle azioni dei semiconduttori dell'S&P 500 (sottosettori GICS Semiconductors e Semiconductor Materials & Equipment), senza First Solar, che produce pannelli solari. Queste azioni sono contate anche in Tecnologia (XLK). L'ETF SOXX contiene anche società fuori dall'S&P 500, come TSMC, ASML e ARM."
     },
     {
       "etf": "XLC",

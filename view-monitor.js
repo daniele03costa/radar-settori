@@ -403,9 +403,9 @@
     const P = R.parametri();
     const out = [];
     out.push(aperta
-      ? `## Pagina aperta: ${m.nome} · Monitor\nLa pagina mostra tre riquadri (ampiezza ${eu ? `di tutte le azioni ${m.t.agg} del sito` : "dell'intero S&P 500"} negli ultimi 12 mesi, stato ${eu ? `di ${contaEu(righe)}` : "degli 11 settori"}, ${eu ? "gruppo" : "settore"} più vicino alla zona blu), la tabella ${eu ? "dei settori e degli indici, ognuno ordinato" : "di tutti i settori ordinata"} dal più vicino a un segnale (con il mini grafico degli ultimi 6 mesi della quota di titoli sopra la media 200) e la sezione «Da tenere d'occhio».`
+      ? `## Pagina aperta: ${m.nome} · Monitor\nLa pagina mostra tre riquadri (ampiezza ${eu ? `di tutte le azioni ${m.t.agg} del sito` : "dell'intero S&P 500"} negli ultimi 12 mesi, stato ${eu ? `di ${contaEu(righe)}` : `dei ${righe.length} settori`}, ${eu ? "gruppo" : "settore"} più vicino alla zona blu), la tabella ${eu ? "dei settori e degli indici, ognuno ordinato" : "di tutti i settori ordinata"} dal più vicino a un segnale (con il mini grafico degli ultimi 6 mesi della quota di titoli sopra la media 200) e la sezione «Da tenere d'occhio».`
       : eu ? `## Panoramica di settori e indici ${m.t.aggM} (sempre disponibile, anche se la pagina aperta è un'altra)`
-        : "## Panoramica di tutti gli 11 settori USA (sempre disponibile, anche se la pagina aperta è un'altra)");
+        : `## Panoramica di tutti i ${righe.length} settori USA (gli 11 settori GICS e SOXX, i semiconduttori, che sono anche dentro XLK; sempre disponibile, anche se la pagina aperta è un'altra)`);
     if (eu) out.push(`${m.nome}: per ogni settore (tutte le azioni ${m.t.agg} del sito di quel settore) e per ogni indice (le sue azioni di oggi) la quota di titoli sopra la media 200 dal 2005, con gli stessi stati e regole degli USA. Il prezzo è il livello dell'indice o, per un settore, un paniere a pesi uguali delle sue azioni in euro. Livelli blu predefiniti: 5° percentile dell'ampiezza di ogni gruppo dal 2005. Per gli anni passati si usano i titoli di oggi (survivorship bias: l'ampiezza dei primi anni è un po' più alta del vero).`);
     if (indice && indice.b200 && indice.b200.length) {
       const N = indice.b200.length;

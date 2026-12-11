@@ -305,7 +305,7 @@
       tipi: null,
       t: {
         gruppo: "settore", gruppi: "settori", Gruppo: "Settore", Gruppi: "Settori", unGruppo: "un settore", delGruppo: "del settore",
-        nGruppi: n => `${n} settori`, tutti: "tutti gli 11 settori", tuttiI: "tutti i settori",
+        nGruppi: n => `${n} settori`, tutti: "tutti i settori", tuttiI: "tutti i settori",
         indice: "S&P 500", indiceIntero: "S&P 500 intero", indiceKpi: "S&P 500, titoli sopra la media 200",
         bench: "SPY", rotazione: "Rotazione vs SPY", rotazioneTesto: "Rotazione contro SPY", prezzo: "ETF", prezzoDel: "dell'ETF", ilPrezzo: "l'ETF", azioni: "azioni dell'S&P 500", inIndice: "nell'S&P 500",
         dal: "dal 2005", rendimenti: "I rendimenti sono dell'ETF, dividendi inclusi.", regione: "USA", manca: "Dati non disponibili.",
