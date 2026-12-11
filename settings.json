@@ -21,7 +21,7 @@
   "percentile_soglia_default": 5,
   "_parametri": "Parametri degli stati. Lascia vuoto per i valori standard; i nomi sono quelli di PARAMETRI in signals.js.",
   "parametri": {},
-  "_settori": "Gli 11 settori GICS più SOXX (semiconduttori): un gruppo più stretto dentro Tecnologia, con \"parte_di\" (le sue azioni restano anche in XLK), \"sottosettori\" GICS per i membri attuali, \"industrie_yahoo\" per gli ex membri e \"escludi\" per i titoli da lasciare fuori. Il livello blu di SOXX, non essendo in \"soglie\", è il 5° percentile storico.",
+  "_settori": "Gli 11 settori GICS più SOXX (semiconduttori): un gruppo con \"parte_di\" (le sue azioni dell'S&P 500 restano anche in XLK). SOXX è definito da \"componenti\", la composizione dell'ETF (da aggiornare a mano dalla pagina iShares, con la data in \"componenti_al\"); in alternativa un gruppo si può definire con \"sottosettori\" GICS, \"industrie_yahoo\" per gli ex membri ed \"escludi\". Il livello blu di SOXX, non essendo in \"soglie\", è il 5° percentile storico.",
   "settori": [
     {
       "etf": "XLK",
@@ -34,18 +34,40 @@
       "gics": "Information Technology",
       "parte_di": "XLK",
       "borsa": "NASDAQ",
-      "sottosettori": [
-        "Semiconductors",
-        "Semiconductor Materials & Equipment"
+      "componenti_al": "2026-12-10",
+      "componenti": [
+        {"t": "NVDA", "nome": "Nvidia"},
+        {"t": "AVGO", "nome": "Broadcom"},
+        {"t": "AMD", "nome": "Advanced Micro Devices"},
+        {"t": "MU", "nome": "Micron Technology"},
+        {"t": "INTC", "nome": "Intel"},
+        {"t": "TXN", "nome": "Texas Instruments"},
+        {"t": "ADI", "nome": "Analog Devices"},
+        {"t": "QCOM", "nome": "Qualcomm"},
+        {"t": "NXPI", "nome": "NXP Semiconductors"},
+        {"t": "MPWR", "nome": "Monolithic Power Systems"},
+        {"t": "KLAC", "nome": "KLA Corporation"},
+        {"t": "MRVL", "nome": "Marvell Technology"},
+        {"t": "AMAT", "nome": "Applied Materials"},
+        {"t": "TSM", "nome": "TSMC (ADR)"},
+        {"t": "LRCX", "nome": "Lam Research"},
+        {"t": "SKHY", "nome": "SK Hynix (ADR)"},
+        {"t": "TER", "nome": "Teradyne"},
+        {"t": "MCHP", "nome": "Microchip Technology"},
+        {"t": "ALAB", "nome": "Astera Labs"},
+        {"t": "ON", "nome": "ON Semiconductor"},
+        {"t": "ENTG", "nome": "Entegris"},
+        {"t": "ASML", "nome": "ASML (ADR)"},
+        {"t": "MTSI", "nome": "MACOM Technology Solutions"},
+        {"t": "CRDO", "nome": "Credo Technology"},
+        {"t": "CBRS", "nome": "Cerebras Systems"},
+        {"t": "TSEM", "nome": "Tower Semiconductor"},
+        {"t": "ASX", "nome": "ASE Technology (ADR)"},
+        {"t": "UMC", "nome": "United Microelectronics (ADR)"},
+        {"t": "STM", "nome": "STMicroelectronics (ADR)"},
+        {"t": "ARM", "nome": "Arm Holdings (ADR)"}
       ],
-      "industrie_yahoo": [
-        "Semiconductors",
-        "Semiconductor Equipment & Materials"
-      ],
-      "escludi": [
-        "FSLR"
-      ],
-      "nota": "Ampiezza calcolata sulle azioni dei semiconduttori dell'S&P 500 (sottosettori GICS Semiconductors e Semiconductor Materials & Equipment), senza First Solar, che produce pannelli solari. Queste azioni sono contate anche in Tecnologia (XLK). L'ETF SOXX contiene anche società fuori dall'S&P 500, come TSMC, ASML e ARM."
+      "nota": "Ampiezza calcolata sulle 30 azioni dell'ETF SOXX (composizione iShares al 10/12/2026), comprese quelle fuori dall'S&P 500 come TSMC, ASML, SK Hynix e ARM (quotazioni USA). Lo storico usa la composizione di oggi: ogni azione conta da quando ha i prezzi, quindi il passato è un po' più favorevole del reale. Le azioni dell'S&P 500 qui dentro restano contate anche in Tecnologia (XLK)."
     },
     {
       "etf": "XLC",
