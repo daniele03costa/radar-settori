@@ -1,12 +1,12 @@
 {
  "passo": "crypto",
  "esito": "ok",
- "ultimo_tentativo": "2026-12-10T20:02:50Z",
- "ultimo_successo": "2026-12-10T20:02:50Z",
+ "ultimo_tentativo": "2026-12-11T08:28:47Z",
+ "ultimo_successo": "2026-12-11T08:28:47Z",
  "errori_di_fila": 0,
  "messaggio": "",
  "avvisi": [],
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-10",
  "titoli": 10,
  "fonte": "CoinGecko"
 }
