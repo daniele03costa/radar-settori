@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-10",
- "generato": "2026-12-11T09:20:15Z",
+ "generato": "2026-12-11T09:55:10Z",
  "ritardo": {
   "attesa": "2026-12-10",
   "sedute": 0
@@ -49,6 +49,19 @@
    "drawdown": -12.9
   },
   {
+   "data": "2026-12-01",
+   "etf": "SOXX",
+   "nome": "Semiconduttori",
+   "da": "blu",
+   "a": "trigger",
+   "da_nome": "Zona blu",
+   "a_nome": "Trigger",
+   "ampiezza": 21.4,
+   "titoli_sopra": 6,
+   "titoli_totali": 28,
+   "drawdown": -33.6
+  },
+  {
    "data": "2026-11-27",
    "etf": "XLI",
    "nome": "Industriali",
@@ -66,19 +79,27 @@
   {
    "etf": "SOXX",
    "nome": "Semiconduttori",
-   "stato": "attenzione",
-   "stato_nome": "Attenzione",
-   "dal": "2026-10-29",
-   "livello": 6,
-   "ampiezza": 10.5,
-   "ampiezza_un_mese_fa": 36.8,
-   "titoli_sopra": 2,
-   "titoli_totali": 19,
+   "stato": "trigger",
+   "stato_nome": "Trigger",
+   "dal": "2026-12-01",
+   "livello": 4,
+   "ampiezza": 3.6,
+   "ampiezza_un_mese_fa": 25,
+   "titoli_sopra": 1,
+   "titoli_totali": 28,
    "titoli_al_livello": 1,
-   "titoli_che_mancano": 1,
-   "punti_dal_livello": 4.5,
+   "titoli_che_mancano": 0,
+   "punti_dal_livello": -0.4,
    "drawdown": -41,
-   "percentile_drawdown": 97
+   "percentile_drawdown": 97,
+   "trigger": {
+    "data": "2026-12-01",
+    "conferme": [
+     "spinta di ampiezza a 20 sedute",
+     "divergenza prezzo/ampiezza"
+    ],
+    "annullato_se_chiude_sotto": 121.48
+   }
   },
   {
    "etf": "XLK",

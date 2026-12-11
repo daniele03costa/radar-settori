@@ -1,10 +1,12 @@
 {
  "passo": "usa-ampiezza",
- "esito": "errore",
- "ultimo_tentativo": "2026-12-11T09:42:53Z",
- "ultimo_successo": "2026-12-11T09:20:16Z",
- "errori_di_fila": 1,
- "messaggio": "ERRORE: ETF senza dati: ['XLY']",
+ "esito": "ok",
+ "ultimo_tentativo": "2026-12-11T09:55:11Z",
+ "ultimo_successo": "2026-12-11T09:55:11Z",
+ "errori_di_fila": 0,
+ "messaggio": "",
+ "avvisi": [],
  "aggiornato": "2026-12-10",
- "titoli": 519
+ "settori": 12,
+ "titoli": 528
 }

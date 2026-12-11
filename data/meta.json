@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-10",
- "generato": "2026-12-11T09:20:11Z",
+ "generato": "2026-12-11T09:55:05Z",
  "settori": [
   {
    "etf": "XLK",
@@ -19,12 +19,12 @@
   {
    "etf": "SOXX",
    "nome": "Semiconduttori",
-   "b200": 10.5,
-   "b50": 5.3,
-   "b20": 5.3,
-   "n": 19,
-   "sopra": 2,
-   "soglia_default": 6,
+   "b200": 3.6,
+   "b50": 3.3,
+   "b20": 3.3,
+   "n": 28,
+   "sopra": 1,
+   "soglia_default": 4,
    "simbolo_breadth": null,
    "parte_di": "XLK",
    "dd": -41.0,
