@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-11",
- "generato": "2026-12-12T12:02:21Z",
+ "generato": "2026-12-12T20:55:46Z",
  "ritardo": {
   "attesa": "2026-12-11",
   "sedute": 0
@@ -229,7 +229,7 @@
     "conferme": [
      "prezzo sopra la media 20 in salita"
     ],
-    "annullato_se_chiude_sotto": 10476.28
+    "annullato_se_chiude_sotto": 10476.27
    }
   },
   {
