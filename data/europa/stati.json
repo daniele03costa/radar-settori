@@ -1,8 +1,8 @@
 {
  "aggiornato": "2026-12-11",
- "generato": "2026-12-11T21:16:28Z",
+ "generato": "2026-12-12T12:00:41Z",
  "ritardo": {
-  "attesa": "2026-12-10",
+  "attesa": "2026-12-11",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-14",
@@ -38,7 +38,7 @@
    "titoli_al_livello": 0,
    "titoli_che_mancano": 6,
    "punti_dal_livello": 41.9,
-   "drawdown": -6.4,
+   "drawdown": -6.3,
    "percentile_drawdown": 59
   },
   {
@@ -171,8 +171,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 10,
    "punti_dal_livello": 51.9,
-   "drawdown": -11.9,
-   "percentile_drawdown": 71
+   "drawdown": -11.7,
+   "percentile_drawdown": 70
   },
   {
    "etf": "COMUNICAZIONI",
@@ -209,7 +209,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 11,
    "punti_dal_livello": 23.9,
-   "drawdown": -10.1,
+   "drawdown": -10,
    "percentile_drawdown": 76
   },
   {
@@ -228,8 +228,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 47.7,
-   "drawdown": -7.3,
-   "percentile_drawdown": 65
+   "drawdown": -6.8,
+   "percentile_drawdown": 63
   },
   {
    "etf": "IBEX-35",
@@ -342,8 +342,8 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 17,
    "punti_dal_livello": 54.7,
-   "drawdown": -4.1,
-   "percentile_drawdown": 56
+   "drawdown": -4.3,
+   "percentile_drawdown": 58
   },
   {
    "etf": "CONSUMI-DISCREZIONALI",
@@ -380,7 +380,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 19,
    "punti_dal_livello": 61.7,
-   "drawdown": -2,
+   "drawdown": -1.9,
    "percentile_drawdown": 34
   },
   {
@@ -456,8 +456,8 @@
    "titoli_al_livello": 7,
    "titoli_che_mancano": 24,
    "punti_dal_livello": 66.1,
-   "drawdown": -1.4,
-   "percentile_drawdown": 38
+   "drawdown": -1.3,
+   "percentile_drawdown": 37
   },
   {
    "etf": "FTSE-100",
@@ -467,14 +467,14 @@
    "stato": "normale",
    "stato_nome": "Normale",
    "dal": "2025-04-10",
-   "livello": 19,
+   "livello": 18,
    "ampiezza": 63,
    "ampiezza_un_mese_fa": 73,
    "titoli_sopra": 63,
    "titoli_totali": 100,
-   "titoli_al_livello": 19,
-   "titoli_che_mancano": 44,
-   "punti_dal_livello": 44,
+   "titoli_al_livello": 18,
+   "titoli_che_mancano": 45,
+   "punti_dal_livello": 45,
    "drawdown": -1.7,
    "percentile_drawdown": 32
   },
@@ -513,8 +513,8 @@
    "titoli_al_livello": 11,
    "titoli_che_mancano": 49,
    "punti_dal_livello": 51.2,
-   "drawdown": -1,
-   "percentile_drawdown": 32
+   "drawdown": -0.9,
+   "percentile_drawdown": 31
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti (europa.json → soglie, altrimenti il 5° percentile dell'ampiezza dal 2005) e le regole di signals.js."
