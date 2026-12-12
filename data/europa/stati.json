@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-11",
- "generato": "2026-12-12T12:00:41Z",
+ "generato": "2026-12-12T15:35:20Z",
  "ritardo": {
   "attesa": "2026-12-11",
   "sedute": 0
@@ -467,14 +467,14 @@
    "stato": "normale",
    "stato_nome": "Normale",
    "dal": "2025-04-10",
-   "livello": 18,
+   "livello": 19,
    "ampiezza": 63,
    "ampiezza_un_mese_fa": 73,
    "titoli_sopra": 63,
    "titoli_totali": 100,
-   "titoli_al_livello": 18,
-   "titoli_che_mancano": 45,
-   "punti_dal_livello": 45,
+   "titoli_al_livello": 19,
+   "titoli_che_mancano": 44,
+   "punti_dal_livello": 44,
    "drawdown": -1.7,
    "percentile_drawdown": 32
   },
