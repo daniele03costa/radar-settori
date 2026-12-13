@@ -1,12 +1,10 @@
 {
  "passo": "crypto",
- "esito": "ok",
- "ultimo_tentativo": "2026-12-12T20:06:00Z",
+ "esito": "errore",
+ "ultimo_tentativo": "2026-12-13T13:37:12Z",
  "ultimo_successo": "2026-12-12T20:06:00Z",
- "errori_di_fila": 0,
- "messaggio": "",
- "avvisi": [],
+ "errori_di_fila": 1,
+ "messaggio": "Crypto: solo 10 monete valide, manca bitcoin: resta il file già pubblicato",
  "aggiornato": "2026-12-11",
- "titoli": 10,
- "fonte": "CoinGecko"
+ "titoli": 10
 }
