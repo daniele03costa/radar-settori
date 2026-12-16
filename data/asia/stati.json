@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-15",
- "generato": "2026-12-16T01:25:35Z",
+ "generato": "2026-12-16T10:01:08Z",
  "ritardo": {
-  "attesa": "2026-12-14",
+  "attesa": "2026-12-15",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-16",
- "ampiezza_indice": 35.6,
+ "ampiezza_indice": 35.7,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-07",
-  "ampiezza": 35.6,
+  "ampiezza": 35.7,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -32,7 +32,7 @@
    "ampiezza": 35.8,
    "titoli_sopra": 19,
    "titoli_totali": 53,
-   "drawdown": -8.4
+   "drawdown": -8.3
   }
  ],
  "cambi_recenti": [
@@ -48,7 +48,7 @@
    "ampiezza": 35.8,
    "titoli_sopra": 19,
    "titoli_totali": 53,
-   "drawdown": -8.4
+   "drawdown": -8.3
   },
   {
    "data": "2026-12-14",
@@ -344,7 +344,7 @@
    "titoli_al_livello": 15,
    "titoli_che_mancano": 4,
    "punti_dal_livello": 6.8,
-   "drawdown": -8.4,
+   "drawdown": -8.3,
    "percentile_drawdown": 83
   },
   {
@@ -394,14 +394,14 @@
    "stato_nome": "Cooldown",
    "dal": "2026-11-10",
    "livello": 21,
-   "ampiezza": 74,
+   "ampiezza": 76,
    "ampiezza_un_mese_fa": 74,
-   "titoli_sopra": 37,
+   "titoli_sopra": 38,
    "titoli_totali": 50,
    "titoli_al_livello": 10,
-   "titoli_che_mancano": 27,
-   "punti_dal_livello": 53,
-   "drawdown": -2.3,
+   "titoli_che_mancano": 28,
+   "punti_dal_livello": 55,
+   "drawdown": -2.2,
    "percentile_drawdown": 33
   },
   {
@@ -420,7 +420,7 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 12.5,
-   "drawdown": -15.6,
+   "drawdown": -15.7,
    "percentile_drawdown": 85
   },
   {
@@ -458,8 +458,8 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 16,
    "punti_dal_livello": 40.1,
-   "drawdown": -0.5,
-   "percentile_drawdown": 17
+   "drawdown": -0.6,
+   "percentile_drawdown": 18
   },
   {
    "etf": "HANG-SENG",
@@ -515,8 +515,8 @@
    "titoli_al_livello": 19,
    "titoli_che_mancano": 22,
    "punti_dal_livello": 31.4,
-   "drawdown": -2,
-   "percentile_drawdown": 35
+   "drawdown": -1.9,
+   "percentile_drawdown": 34
   },
   {
    "etf": "SET50",
@@ -554,7 +554,7 @@
    "titoli_che_mancano": 25,
    "punti_dal_livello": 23.8,
    "drawdown": -1.8,
-   "percentile_drawdown": 38
+   "percentile_drawdown": 37
   },
   {
    "etf": "ASIA-INDUSTRIALI",
@@ -584,13 +584,13 @@
    "stato_nome": "Normale",
    "dal": "2025-04-10",
    "livello": 12,
-   "ampiezza": 35.2,
+   "ampiezza": 35.9,
    "ampiezza_un_mese_fa": 57.2,
-   "titoli_sopra": 51,
+   "titoli_sopra": 52,
    "titoli_totali": 145,
    "titoli_al_livello": 17,
-   "titoli_che_mancano": 34,
-   "punti_dal_livello": 23.2,
+   "titoli_che_mancano": 35,
+   "punti_dal_livello": 23.9,
    "drawdown": -4.3,
    "percentile_drawdown": 60
   },
