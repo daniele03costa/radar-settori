@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-15",
- "generato": "2026-12-16T10:01:12Z",
+ "generato": "2026-12-16T15:35:47Z",
  "ritardo": {
   "attesa": "2026-12-15",
   "sedute": 0
@@ -95,8 +95,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 50.5,
-   "drawdown": -3.4,
-   "percentile_drawdown": 37
+   "drawdown": -4.4,
+   "percentile_drawdown": 44
   },
   {
    "etf": "ENERGIA",
@@ -133,8 +133,8 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 8,
    "punti_dal_livello": 36,
-   "drawdown": -2.9,
-   "percentile_drawdown": 39
+   "drawdown": -3.9,
+   "percentile_drawdown": 46
   },
   {
    "etf": "ATX",
@@ -152,8 +152,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 8,
    "punti_dal_livello": 41.4,
-   "drawdown": -11.9,
-   "percentile_drawdown": 65
+   "drawdown": -13.3,
+   "percentile_drawdown": 69
   },
   {
    "etf": "TECNOLOGIA",
@@ -247,8 +247,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 13,
    "punti_dal_livello": 67.7,
-   "drawdown": -2.4,
-   "percentile_drawdown": 37
+   "drawdown": -2.9,
+   "percentile_drawdown": 41
   },
   {
    "etf": "OMX-COPENHAGEN-25",
@@ -285,8 +285,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 39.4,
-   "drawdown": -5.9,
-   "percentile_drawdown": 49
+   "drawdown": -6.6,
+   "percentile_drawdown": 52
   },
   {
    "etf": "AEX",
@@ -304,8 +304,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 15,
    "punti_dal_livello": 58,
-   "drawdown": -3.6,
-   "percentile_drawdown": 51
+   "drawdown": -5,
+   "percentile_drawdown": 58
   },
   {
    "etf": "OMX-STOCKHOLM-30",
@@ -342,8 +342,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 17,
    "punti_dal_livello": 41.5,
-   "drawdown": -5.8,
-   "percentile_drawdown": 55
+   "drawdown": -6.9,
+   "percentile_drawdown": 59
   },
   {
    "etf": "UTILITY",
@@ -418,8 +418,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 19,
    "punti_dal_livello": 45.5,
-   "drawdown": -8.3,
-   "percentile_drawdown": 56
+   "drawdown": -9.4,
+   "percentile_drawdown": 59
   },
   {
    "etf": "DAX",
@@ -437,8 +437,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 20,
    "punti_dal_livello": 48,
-   "drawdown": -5.3,
-   "percentile_drawdown": 59
+   "drawdown": -6.1,
+   "percentile_drawdown": 62
   },
   {
    "etf": "BENI-DI-PRIMA-NECESSITA",
@@ -467,16 +467,16 @@
    "stato": "normale",
    "stato_nome": "Normale",
    "dal": "2025-04-10",
-   "livello": 19,
+   "livello": 18,
    "ampiezza": 58,
    "ampiezza_un_mese_fa": 67,
    "titoli_sopra": 58,
    "titoli_totali": 100,
-   "titoli_al_livello": 19,
-   "titoli_che_mancano": 39,
-   "punti_dal_livello": 39,
-   "drawdown": -2,
-   "percentile_drawdown": 35
+   "titoli_al_livello": 18,
+   "titoli_che_mancano": 40,
+   "punti_dal_livello": 40,
+   "drawdown": -3.4,
+   "percentile_drawdown": 50
   },
   {
    "etf": "FINANZIARI",
