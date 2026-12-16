@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-15",
- "generato": "2026-12-16T10:01:37Z",
+ "generato": "2026-12-16T16:11:05Z",
  "inizio": "2005-01-03",
  "calendario": "feriale",
  "regione": "Emergenti",
@@ -18,7 +18,7 @@
    "sopra": 6,
    "soglia_default": 18,
    "dd": -1.8,
-   "ultimo": 3175.12,
+   "ultimo": 3175.11,
    "prezzo_tipo": "paniere",
    "titoli": 11,
    "m1_eur": -1.5,
@@ -189,7 +189,7 @@
    "sopra": 8,
    "soglia_default": 24,
    "dd": -14.2,
-   "ultimo": 3724.93,
+   "ultimo": 3724.92,
    "prezzo_tipo": "paniere",
    "titoli": 27,
    "m1_eur": 5.6,
@@ -207,12 +207,12 @@
    "n": 76,
    "sopra": 17,
    "soglia_default": 19,
-   "dd": -21.8,
-   "ultimo": 163550.0,
+   "dd": -22.3,
+   "ultimo": 162466.0,
    "prezzo_tipo": "indice",
    "titoli": 76,
-   "m1_eur": -2.7,
-   "m3_eur": -16.2
+   "m1_eur": -3.3,
+   "m3_eur": -16.7
   },
   {
    "etf": "S-P-BMV-IPC",
@@ -226,12 +226,12 @@
    "n": 35,
    "sopra": 21,
    "soglia_default": 24,
-   "dd": -5.1,
-   "ultimo": 68378.44,
+   "dd": -5.5,
+   "ultimo": 68113.19,
    "prezzo_tipo": "indice",
    "titoli": 35,
-   "m1_eur": -7.8,
-   "m3_eur": -0.5
+   "m1_eur": -8.2,
+   "m3_eur": -0.9
   },
   {
    "etf": "S-P-MERVAL",
@@ -283,12 +283,12 @@
    "n": 41,
    "sopra": 13,
    "soglia_default": 25,
-   "dd": -16.8,
-   "ultimo": 100129.8,
+   "dd": -17.3,
+   "ultimo": 99533.9,
    "prezzo_tipo": "indice",
    "titoli": 41,
-   "m1_eur": -4.8,
-   "m3_eur": -6.8
+   "m1_eur": -5.4,
+   "m3_eur": -7.3
   },
   {
    "etf": "BIST-30",
@@ -303,11 +303,11 @@
    "sopra": 7,
    "soglia_default": 17,
    "dd": -20.6,
-   "ultimo": 13708.7,
+   "ultimo": 13719.7,
    "prezzo_tipo": "indice",
    "titoli": 30,
-   "m1_eur": -6.8,
-   "m3_eur": -15.0
+   "m1_eur": -6.7,
+   "m3_eur": -14.9
   },
   {
    "etf": "WIG20",

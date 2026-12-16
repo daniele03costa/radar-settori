@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-15",
- "generato": "2026-12-16T10:01:07Z",
+ "generato": "2026-12-16T16:10:32Z",
  "inizio": "2005-01-03",
  "calendario": "feriale",
  "regione": "Asia",
@@ -37,7 +37,7 @@
    "sopra": 19,
    "soglia_default": 29,
    "dd": -8.3,
-   "ultimo": 12455.88,
+   "ultimo": 12455.87,
    "prezzo_tipo": "paniere",
    "titoli": 53,
    "m1_eur": -1.4,
@@ -226,12 +226,12 @@
    "n": 225,
    "sopra": 105,
    "soglia_default": 15,
-   "dd": -18.9,
-   "ultimo": 58683.56,
+   "dd": -19.6,
+   "ultimo": 58198.21,
    "prezzo_tipo": "indice",
    "titoli": 225,
-   "m1_eur": -0.3,
-   "m3_eur": -5.8
+   "m1_eur": -1.1,
+   "m3_eur": -6.5
   },
   {
    "etf": "HANG-SENG",
@@ -245,12 +245,12 @@
    "n": 95,
    "sopra": 33,
    "soglia_default": 15,
-   "dd": -20.2,
-   "ultimo": 22332.37,
+   "dd": -20.9,
+   "ultimo": 22126.36,
    "prezzo_tipo": "indice",
    "titoli": 95,
-   "m1_eur": -3.4,
-   "m3_eur": -3.0
+   "m1_eur": -4.3,
+   "m3_eur": -3.9
   },
   {
    "etf": "CSI-300",
@@ -340,12 +340,12 @@
    "n": 45,
    "sopra": 7,
    "soglia_default": 12,
-   "dd": -39.4,
-   "ultimo": 541.47,
+   "dd": -40.0,
+   "ultimo": 536.29,
    "prezzo_tipo": "indice",
    "titoli": 45,
-   "m1_eur": -3.6,
-   "m3_eur": -17.1
+   "m1_eur": -4.6,
+   "m3_eur": -17.9
   },
   {
    "etf": "SET50",
@@ -379,11 +379,11 @@
    "sopra": 5,
    "soglia_default": 27,
    "dd": -14.0,
-   "ultimo": 1523.67,
+   "ultimo": 1522.6,
    "prezzo_tipo": "indice",
    "titoli": 30,
-   "m1_eur": -3.4,
-   "m3_eur": -4.0
+   "m1_eur": -3.5,
+   "m3_eur": -4.1
   }
  ],
  "conta": {

@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-15",
- "generato": "2026-12-16T10:01:08Z",
+ "generato": "2026-12-16T16:10:33Z",
  "ritardo": {
   "attesa": "2026-12-15",
   "sedute": 0
@@ -234,7 +234,7 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 2,
    "punti_dal_livello": 3.6,
-   "drawdown": -39.4,
+   "drawdown": -39.9,
    "percentile_drawdown": 97,
    "trigger": {
     "data": "2026-11-27",
@@ -382,8 +382,8 @@
    "titoli_al_livello": 33,
    "titoli_che_mancano": 72,
    "punti_dal_livello": 31.7,
-   "drawdown": -18.9,
-   "percentile_drawdown": 88
+   "drawdown": -19.6,
+   "percentile_drawdown": 89
   },
   {
    "etf": "NIFTY-50",
@@ -477,8 +477,8 @@
    "titoli_al_livello": 14,
    "titoli_che_mancano": 19,
    "punti_dal_livello": 19.7,
-   "drawdown": -20.1,
-   "percentile_drawdown": 79
+   "drawdown": -20.9,
+   "percentile_drawdown": 81
   },
   {
    "etf": "ASIA-BENI-DI-PRIMA-NECESSITA",

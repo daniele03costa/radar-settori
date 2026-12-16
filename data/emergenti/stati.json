@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-15",
- "generato": "2026-12-16T10:01:38Z",
+ "generato": "2026-12-16T16:11:06Z",
  "ritardo": {
   "attesa": "2026-12-15",
   "sedute": 0
@@ -22,6 +22,20 @@
  "cambi_ultima_seduta": [
   {
    "data": "2026-12-15",
+   "etf": "IBOVESPA",
+   "nome": "Ibovespa",
+   "codice": "Ibovespa",
+   "da": "trigger",
+   "a": "fallito",
+   "da_nome": "Trigger",
+   "a_nome": "Fallito",
+   "ampiezza": 22.4,
+   "titoli_sopra": 17,
+   "titoli_totali": 76,
+   "drawdown": -22.3
+  },
+  {
+   "data": "2026-12-15",
    "etf": "S-P-MERVAL",
    "nome": "S&P Merval",
    "codice": "Merval",
@@ -36,6 +50,20 @@
   }
  ],
  "cambi_recenti": [
+  {
+   "data": "2026-12-15",
+   "etf": "IBOVESPA",
+   "nome": "Ibovespa",
+   "codice": "Ibovespa",
+   "da": "trigger",
+   "a": "fallito",
+   "da_nome": "Trigger",
+   "a_nome": "Fallito",
+   "ampiezza": 22.4,
+   "titoli_sopra": 17,
+   "titoli_totali": 76,
+   "drawdown": -22.3
+  },
   {
    "data": "2026-12-15",
    "etf": "S-P-MERVAL",
@@ -95,6 +123,34 @@
  ],
  "settori": [
   {
+   "etf": "IBOVESPA",
+   "nome": "Ibovespa",
+   "codice": "Ibovespa",
+   "tipo": "indice",
+   "stato": "fallito",
+   "stato_nome": "Fallito",
+   "dal": "2026-12-15",
+   "livello": 19,
+   "ampiezza": 22.4,
+   "ampiezza_un_mese_fa": 30.3,
+   "titoli_sopra": 17,
+   "titoli_totali": 76,
+   "titoli_al_livello": 14,
+   "titoli_che_mancano": 3,
+   "punti_dal_livello": 3.4,
+   "drawdown": -22.3,
+   "percentile_drawdown": 92,
+   "per_il_trigger": {
+    "punti_che_mancano": 1.6,
+    "ampiezza_obiettivo": 24,
+    "conferme_presenti": [
+     "divergenza prezzo/ampiezza"
+    ],
+    "conferme_necessarie": 2,
+    "rimbalzo_a_V_sopra": 44
+   }
+  },
+  {
    "etf": "EM-UTILITY",
    "nome": "Utility",
    "codice": "Utility",
@@ -118,32 +174,6 @@
      "spinta di ampiezza a 20 sedute"
     ],
     "annullato_se_chiude_sotto": 3362.22
-   }
-  },
-  {
-   "etf": "IBOVESPA",
-   "nome": "Ibovespa",
-   "codice": "Ibovespa",
-   "tipo": "indice",
-   "stato": "trigger",
-   "stato_nome": "Trigger",
-   "dal": "2026-11-25",
-   "livello": 19,
-   "ampiezza": 22.4,
-   "ampiezza_un_mese_fa": 30.3,
-   "titoli_sopra": 17,
-   "titoli_totali": 76,
-   "titoli_al_livello": 14,
-   "titoli_che_mancano": 3,
-   "punti_dal_livello": 3.4,
-   "drawdown": -21.8,
-   "percentile_drawdown": 91,
-   "trigger": {
-    "data": "2026-11-25",
-    "conferme": [
-     "divergenza prezzo/ampiezza"
-    ],
-    "annullato_se_chiude_sotto": 162568.65
    }
   },
   {
@@ -263,7 +293,7 @@
    "titoli_al_livello": 10,
    "titoli_che_mancano": 3,
    "punti_dal_livello": 6.7,
-   "drawdown": -16.8,
+   "drawdown": -17.3,
    "percentile_drawdown": 94
   },
   {
@@ -453,8 +483,8 @@
    "titoli_al_livello": 8,
    "titoli_che_mancano": 13,
    "punti_dal_livello": 36,
-   "drawdown": -5.1,
-   "percentile_drawdown": 52
+   "drawdown": -5.5,
+   "percentile_drawdown": 54
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti (europa.json → soglie, altrimenti il 5° percentile dell'ampiezza dal 2005) e le regole di signals.js."
