@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-15",
- "generato": "2026-12-16T00:38:59Z",
+ "generato": "2026-12-16T09:59:23Z",
  "settori": [
   {
    "etf": "XLK",
@@ -14,7 +14,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -24.8,
-   "ultimo": 152.0
+   "ultimo": 151.98
   },
   {
    "etf": "SOXX",
@@ -28,7 +28,7 @@
    "simbolo_breadth": null,
    "parte_di": "XLK",
    "dd": -41.2,
-   "ultimo": 128.4
+   "ultimo": 128.36
   },
   {
    "etf": "XLC",
@@ -42,7 +42,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -10.1,
-   "ultimo": 108.01
+   "ultimo": 107.98
   },
   {
    "etf": "XLY",
@@ -56,7 +56,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -8.7,
-   "ultimo": 113.66
+   "ultimo": 113.63
   },
   {
    "etf": "XLP",
@@ -69,8 +69,8 @@
    "soglia_default": 11,
    "simbolo_breadth": null,
    "parte_di": null,
-   "dd": -5.2,
-   "ultimo": 87.9
+   "dd": -5.1,
+   "ultimo": 87.92
   },
   {
    "etf": "XLE",
@@ -84,7 +84,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -18.7,
-   "ultimo": 56.96
+   "ultimo": 56.94
   },
   {
    "etf": "XLF",
@@ -98,7 +98,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -10.8,
-   "ultimo": 52.81
+   "ultimo": 52.83
   },
   {
    "etf": "XLV",
@@ -126,7 +126,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -14.6,
-   "ultimo": 159.19
+   "ultimo": 159.21
   },
   {
    "etf": "XLB",
@@ -140,7 +140,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -10.9,
-   "ultimo": 48.0
+   "ultimo": 48.02
   },
   {
    "etf": "XLRE",
@@ -154,7 +154,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -5.4,
-   "ultimo": 43.51
+   "ultimo": 43.52
   },
   {
    "etf": "XLU",
