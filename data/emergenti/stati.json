@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-16",
- "generato": "2026-12-17T02:56:00Z",
+ "generato": "2026-12-17T11:50:11Z",
  "ritardo": {
   "attesa": "2026-12-16",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-17",
- "ampiezza_indice": 35.7,
+ "ampiezza_indice": 34.9,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-27",
-  "ampiezza": 35.7,
+  "ampiezza": 34.9,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -166,8 +166,8 @@
    "titoli_al_livello": 6,
    "titoli_che_mancano": 1,
    "punti_dal_livello": 1.9,
-   "drawdown": -14.4,
-   "percentile_drawdown": 74,
+   "drawdown": -14.7,
+   "percentile_drawdown": 75,
    "trigger": {
     "data": "2026-11-26",
     "conferme": [
@@ -185,21 +185,19 @@
    "stato_nome": "Zona blu",
    "dal": "2026-11-19",
    "livello": 23,
-   "ampiezza": 14,
+   "ampiezza": 11.6,
    "ampiezza_un_mese_fa": 20.9,
-   "titoli_sopra": 6,
+   "titoli_sopra": 5,
    "titoli_totali": 43,
    "titoli_al_livello": 9,
    "titoli_che_mancano": 0,
-   "punti_dal_livello": -9,
-   "drawdown": -25.1,
-   "percentile_drawdown": 91,
+   "punti_dal_livello": -11.4,
+   "drawdown": -25.8,
+   "percentile_drawdown": 92,
    "per_il_trigger": {
-    "punti_che_mancano": 14,
+    "punti_che_mancano": 16.4,
     "ampiezza_obiettivo": 28,
-    "conferme_presenti": [
-     "divergenza prezzo/ampiezza"
-    ],
+    "conferme_presenti": [],
     "conferme_necessarie": 2,
     "rimbalzo_a_V_sopra": 48
    }
@@ -220,7 +218,7 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 1,
    "punti_dal_livello": 5.1,
-   "drawdown": -26.7,
+   "drawdown": -26.5,
    "percentile_drawdown": 90,
    "per_il_trigger": {
     "punti_che_mancano": 10.3,
@@ -274,8 +272,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 1,
    "punti_dal_livello": 6,
-   "drawdown": -15.7,
-   "percentile_drawdown": 78
+   "drawdown": -15.5,
+   "percentile_drawdown": 77
   },
   {
    "etf": "FTSE-JSE-TOP-40",
@@ -331,7 +329,7 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 2,
    "punti_dal_livello": 33,
-   "drawdown": -18.6,
+   "drawdown": -18.7,
    "percentile_drawdown": 70
   },
   {
@@ -350,8 +348,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 36.5,
-   "drawdown": -2.4,
-   "percentile_drawdown": 31
+   "drawdown": -2.8,
+   "percentile_drawdown": 35
   },
   {
    "etf": "EM-CONSUMI-DISCREZIONALI",
@@ -369,8 +367,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 24.3,
-   "drawdown": -18.2,
-   "percentile_drawdown": 80
+   "drawdown": -18.5,
+   "percentile_drawdown": 81
   },
   {
    "etf": "EM-FINANZIARI",
@@ -381,15 +379,15 @@
    "stato_nome": "Normale",
    "dal": "2020-12-02",
    "livello": 13,
-   "ampiezza": 29.1,
+   "ampiezza": 27.3,
    "ampiezza_un_mese_fa": 54.5,
-   "titoli_sopra": 16,
+   "titoli_sopra": 15,
    "titoli_totali": 55,
    "titoli_al_livello": 7,
-   "titoli_che_mancano": 9,
-   "punti_dal_livello": 16.1,
-   "drawdown": -12.4,
-   "percentile_drawdown": 73
+   "titoli_che_mancano": 8,
+   "punti_dal_livello": 14.3,
+   "drawdown": -12.8,
+   "percentile_drawdown": 74
   },
   {
    "etf": "EM-BENI-DI-PRIMA-NECESSITA",
@@ -407,8 +405,27 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 10,
    "punti_dal_livello": 32.3,
-   "drawdown": -7.3,
-   "percentile_drawdown": 68
+   "drawdown": -8,
+   "percentile_drawdown": 71
+  },
+  {
+   "etf": "WIG20",
+   "nome": "WIG20",
+   "codice": "WIG20",
+   "tipo": "indice",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2022-12-20",
+   "livello": 5,
+   "ampiezza": 55,
+   "ampiezza_un_mese_fa": 80,
+   "titoli_sopra": 11,
+   "titoli_totali": 20,
+   "titoli_al_livello": 1,
+   "titoli_che_mancano": 10,
+   "punti_dal_livello": 50,
+   "drawdown": -8.2,
+   "percentile_drawdown": 60
   },
   {
    "etf": "S-P-IPSA",
@@ -426,27 +443,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 38.3,
-   "drawdown": -11.9,
-   "percentile_drawdown": 62
-  },
-  {
-   "etf": "WIG20",
-   "nome": "WIG20",
-   "codice": "WIG20",
-   "tipo": "indice",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2022-12-20",
-   "livello": 5,
-   "ampiezza": 65,
-   "ampiezza_un_mese_fa": 80,
-   "titoli_sopra": 13,
-   "titoli_totali": 20,
-   "titoli_al_livello": 1,
-   "titoli_che_mancano": 12,
-   "punti_dal_livello": 60,
-   "drawdown": -6.3,
-   "percentile_drawdown": 54
+   "drawdown": -12.4,
+   "percentile_drawdown": 64
   },
   {
    "etf": "EM-INDUSTRIALI",
@@ -464,8 +462,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 13,
    "punti_dal_livello": 45,
-   "drawdown": -8.6,
-   "percentile_drawdown": 67
+   "drawdown": -9.1,
+   "percentile_drawdown": 69
   },
   {
    "etf": "S-P-BMV-IPC",
