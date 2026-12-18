@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-17",
- "generato": "2026-12-18T01:44:49Z",
+ "generato": "2026-12-18T06:29:00Z",
  "settori": [
   {
    "etf": "XLK",
@@ -14,7 +14,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -18.1,
-   "ultimo": 165.5
+   "ultimo": 165.48
   },
   {
    "etf": "SOXX",
@@ -28,7 +28,7 @@
    "simbolo_breadth": null,
    "parte_di": "XLK",
    "dd": -31.9,
-   "ultimo": 148.79
+   "ultimo": 148.78
   },
   {
    "etf": "XLC",
@@ -41,8 +41,8 @@
    "soglia_default": 5,
    "simbolo_breadth": null,
    "parte_di": null,
-   "dd": -7.4,
-   "ultimo": 111.14
+   "dd": -7.5,
+   "ultimo": 111.12
   },
   {
    "etf": "XLY",
@@ -55,8 +55,8 @@
    "soglia_default": 8,
    "simbolo_breadth": null,
    "parte_di": null,
-   "dd": -7.3,
-   "ultimo": 115.39
+   "dd": -7.4,
+   "ultimo": 115.36
   },
   {
    "etf": "XLP",
@@ -70,7 +70,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -5.0,
-   "ultimo": 88.04
+   "ultimo": 88.02
   },
   {
    "etf": "XLE",
@@ -84,21 +84,21 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -16.2,
-   "ultimo": 58.71
+   "ultimo": 58.69
   },
   {
    "etf": "XLF",
    "nome": "Finanziari",
    "b200": 39.0,
    "b50": 19.5,
-   "b20": 9.1,
+   "b20": 7.8,
    "n": 77,
    "sopra": 30,
    "soglia_default": 6,
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -8.4,
-   "ultimo": 54.24
+   "ultimo": 54.25
   },
   {
    "etf": "XLV",
@@ -111,22 +111,22 @@
    "soglia_default": 11,
    "simbolo_breadth": null,
    "parte_di": null,
-   "dd": -6.2,
-   "ultimo": 177.83
+   "dd": -6.3,
+   "ultimo": 177.8
   },
   {
    "etf": "XLI",
    "nome": "Industriali",
    "b200": 48.1,
    "b50": 32.5,
-   "b20": 28.9,
+   "b20": 27.7,
    "n": 81,
    "sopra": 39,
    "soglia_default": 5,
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -12.3,
-   "ultimo": 163.61
+   "ultimo": 163.64
   },
   {
    "etf": "XLB",
@@ -140,7 +140,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -10.1,
-   "ultimo": 48.48
+   "ultimo": 48.47
   },
   {
    "etf": "XLRE",
@@ -154,7 +154,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -3.9,
-   "ultimo": 44.22
+   "ultimo": 44.21
   },
   {
    "etf": "XLU",
@@ -168,7 +168,7 @@
    "simbolo_breadth": "SUTH",
    "parte_di": null,
    "dd": -10.5,
-   "ultimo": 42.71
+   "ultimo": 42.72
   }
  ],
  "fonti": {

@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-17",
- "generato": "2026-12-18T01:44:50Z",
+ "generato": "2026-12-18T06:29:03Z",
  "ritardo": {
   "attesa": "2026-12-17",
   "sedute": 0
@@ -50,7 +50,7 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 6,
    "punti_dal_livello": 21,
-   "drawdown": -31.8,
+   "drawdown": -31.9,
    "percentile_drawdown": 93,
    "trigger": {
     "data": "2026-12-01",
@@ -160,8 +160,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 10,
    "punti_dal_livello": 45,
-   "drawdown": -7.4,
-   "percentile_drawdown": 66
+   "drawdown": -7.5,
+   "percentile_drawdown": 67
   },
   {
    "etf": "XLRE",
@@ -211,7 +211,7 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 20,
    "punti_dal_livello": 39.9,
-   "drawdown": -7.3,
+   "drawdown": -7.4,
    "percentile_drawdown": 71
   },
   {
