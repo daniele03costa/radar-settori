@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-17",
- "generato": "2026-12-17T11:49:41Z",
+ "generato": "2026-12-18T01:51:50Z",
  "ritardo": {
-  "attesa": "2026-12-16",
+  "attesa": "2026-12-17",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-18",
- "ampiezza_indice": 33.7,
+ "ampiezza_indice": 34,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-07",
-  "ampiezza": 33.7,
+  "ampiezza": 34,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -32,7 +32,7 @@
    "ampiezza": 23.5,
    "titoli_sopra": 8,
    "titoli_totali": 34,
-   "drawdown": -15.7
+   "drawdown": -15.6
   }
  ],
  "cambi_recenti": [
@@ -48,7 +48,7 @@
    "ampiezza": 23.5,
    "titoli_sopra": 8,
    "titoli_totali": 34,
-   "drawdown": -15.7
+   "drawdown": -15.6
   },
   {
    "data": "2026-12-16",
@@ -129,9 +129,9 @@
    "a": "attenzione",
    "da_nome": "Normale",
    "a_nome": "Attenzione",
-   "ampiezza": 46.9,
-   "titoli_sopra": 105,
-   "titoli_totali": 224,
+   "ampiezza": 47.1,
+   "titoli_sopra": 106,
+   "titoli_totali": 225,
    "drawdown": -18
   },
   {
@@ -157,9 +157,9 @@
    "a": "normale",
    "da_nome": "Attenzione",
    "a_nome": "Normale",
-   "ampiezza": 49.1,
-   "titoli_sopra": 110,
-   "titoli_totali": 224,
+   "ampiezza": 49.3,
+   "titoli_sopra": 111,
+   "titoli_totali": 225,
    "drawdown": -17.1
   },
   {
@@ -185,9 +185,9 @@
    "a": "attenzione",
    "da_nome": "Normale",
    "a_nome": "Attenzione",
-   "ampiezza": 48.2,
-   "titoli_sopra": 108,
-   "titoli_totali": 224,
+   "ampiezza": 48.4,
+   "titoli_sopra": 109,
+   "titoli_totali": 225,
    "drawdown": -17.6
   }
  ],
@@ -208,7 +208,7 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 0,
    "punti_dal_livello": -0.9,
-   "drawdown": -40.8,
+   "drawdown": -40.6,
    "percentile_drawdown": 97,
    "trigger": {
     "data": "2026-11-27",
@@ -227,15 +227,15 @@
    "stato_nome": "Trigger",
    "dal": "2026-11-30",
    "livello": 17,
-   "ampiezza": 18.8,
+   "ampiezza": 19.5,
    "ampiezza_un_mese_fa": 18.1,
-   "titoli_sopra": 28,
+   "titoli_sopra": 29,
    "titoli_totali": 149,
    "titoli_al_livello": 25,
-   "titoli_che_mancano": 3,
-   "punti_dal_livello": 1.8,
-   "drawdown": -18.1,
-   "percentile_drawdown": 87,
+   "titoli_che_mancano": 4,
+   "punti_dal_livello": 2.5,
+   "drawdown": -18,
+   "percentile_drawdown": 86,
    "trigger": {
     "data": "2026-11-30",
     "conferme": [
@@ -262,7 +262,7 @@
    "titoli_che_mancano": 4,
    "punti_dal_livello": 2.9,
    "drawdown": -14.6,
-   "percentile_drawdown": 85,
+   "percentile_drawdown": 86,
    "trigger": {
     "data": "2026-12-03",
     "conferme": [
@@ -287,8 +287,8 @@
    "titoli_al_livello": 42,
    "titoli_che_mancano": 0,
    "punti_dal_livello": -2.5,
-   "drawdown": -9.8,
-   "percentile_drawdown": 70,
+   "drawdown": -10.1,
+   "percentile_drawdown": 71,
    "per_il_trigger": {
     "punti_che_mancano": 7.5,
     "ampiezza_obiettivo": 26,
@@ -316,7 +316,7 @@
    "titoli_al_livello": 8,
    "titoli_che_mancano": 0,
    "punti_dal_livello": -17,
-   "drawdown": -14.7,
+   "drawdown": -14.6,
    "percentile_drawdown": 93,
    "per_il_trigger": {
     "punti_che_mancano": 23.7,
@@ -342,8 +342,8 @@
    "titoli_al_livello": 15,
    "titoli_che_mancano": 4,
    "punti_dal_livello": 6.8,
-   "drawdown": -9.7,
-   "percentile_drawdown": 87
+   "drawdown": -9.5,
+   "percentile_drawdown": 86
   },
   {
    "etf": "FTSE-TWSE-TAIWAN-50",
@@ -361,7 +361,7 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 6,
    "punti_dal_livello": 12,
-   "drawdown": -25,
+   "drawdown": -24.7,
    "percentile_drawdown": 94
   },
   {
@@ -373,15 +373,15 @@
    "stato_nome": "Attenzione",
    "dal": "2026-12-09",
    "livello": 15,
-   "ampiezza": 44.2,
-   "ampiezza_un_mese_fa": 49.6,
-   "titoli_sopra": 99,
-   "titoli_totali": 224,
+   "ampiezza": 44.4,
+   "ampiezza_un_mese_fa": 49.3,
+   "titoli_sopra": 100,
+   "titoli_totali": 225,
    "titoli_al_livello": 33,
-   "titoli_che_mancano": 66,
-   "punti_dal_livello": 29.2,
-   "drawdown": -17.4,
-   "percentile_drawdown": 85
+   "titoli_che_mancano": 67,
+   "punti_dal_livello": 29.4,
+   "drawdown": -19.8,
+   "percentile_drawdown": 89
   },
   {
    "etf": "NIFTY-50",
@@ -392,15 +392,15 @@
    "stato_nome": "Cooldown",
    "dal": "2026-11-10",
    "livello": 21,
-   "ampiezza": 72,
+   "ampiezza": 76,
    "ampiezza_un_mese_fa": 68,
-   "titoli_sopra": 36,
+   "titoli_sopra": 38,
    "titoli_totali": 50,
    "titoli_al_livello": 10,
-   "titoli_che_mancano": 26,
-   "punti_dal_livello": 51,
-   "drawdown": -2.7,
-   "percentile_drawdown": 36
+   "titoli_che_mancano": 28,
+   "punti_dal_livello": 55,
+   "drawdown": -2.1,
+   "percentile_drawdown": 32
   },
   {
    "etf": "ASIA-ENERGIA",
@@ -418,7 +418,7 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 12.5,
-   "drawdown": -15.7,
+   "drawdown": -15.6,
    "percentile_drawdown": 85
   },
   {
@@ -437,8 +437,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 17.2,
-   "drawdown": -10.4,
-   "percentile_drawdown": 65
+   "drawdown": -10.1,
+   "percentile_drawdown": 64
   },
   {
    "etf": "ASIA-UTILITY",
@@ -456,8 +456,8 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 35,
-   "drawdown": -1.7,
-   "percentile_drawdown": 34
+   "drawdown": -1.4,
+   "percentile_drawdown": 30
   },
   {
    "etf": "HANG-SENG",
@@ -475,7 +475,7 @@
    "titoli_al_livello": 14,
    "titoli_che_mancano": 17,
    "punti_dal_livello": 17.6,
-   "drawdown": -21.8,
+   "drawdown": -21.5,
    "percentile_drawdown": 82
   },
   {
@@ -498,25 +498,6 @@
    "percentile_drawdown": 45
   },
   {
-   "etf": "ASIA-CONSUMI-DISCREZIONALI",
-   "nome": "Consumi discrezionali",
-   "codice": "Discrezionali",
-   "tipo": "settore",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2026-11-02",
-   "livello": 21,
-   "ampiezza": 40,
-   "ampiezza_un_mese_fa": 38.1,
-   "titoli_sopra": 42,
-   "titoli_totali": 105,
-   "titoli_al_livello": 22,
-   "titoli_che_mancano": 20,
-   "punti_dal_livello": 19,
-   "drawdown": -3.5,
-   "percentile_drawdown": 51
-  },
-  {
    "etf": "ASIA-BENI-DI-PRIMA-NECESSITA",
    "nome": "Beni di prima necessità",
    "codice": "Beni primari",
@@ -532,8 +513,8 @@
    "titoli_al_livello": 26,
    "titoli_che_mancano": 20,
    "punti_dal_livello": 22.3,
-   "drawdown": -4.6,
-   "percentile_drawdown": 65
+   "drawdown": -4.4,
+   "percentile_drawdown": 64
   },
   {
    "etf": "SET50",
@@ -551,8 +532,27 @@
    "titoli_al_livello": 7,
    "titoli_che_mancano": 20,
    "punti_dal_livello": 39.1,
-   "drawdown": -4.3,
-   "percentile_drawdown": 46
+   "drawdown": -3.8,
+   "percentile_drawdown": 43
+  },
+  {
+   "etf": "ASIA-CONSUMI-DISCREZIONALI",
+   "nome": "Consumi discrezionali",
+   "codice": "Discrezionali",
+   "tipo": "settore",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2026-11-02",
+   "livello": 21,
+   "ampiezza": 41,
+   "ampiezza_un_mese_fa": 38.1,
+   "titoli_sopra": 43,
+   "titoli_totali": 105,
+   "titoli_al_livello": 22,
+   "titoli_che_mancano": 21,
+   "punti_dal_livello": 20,
+   "drawdown": -3.4,
+   "percentile_drawdown": 51
   },
   {
    "etf": "ASIA-INDUSTRIALI",
@@ -563,15 +563,15 @@
    "stato_nome": "Normale",
    "dal": "2026-11-27",
    "livello": 17,
-   "ampiezza": 30,
-   "ampiezza_un_mese_fa": 31.1,
-   "titoli_sopra": 57,
-   "titoli_totali": 190,
+   "ampiezza": 30.9,
+   "ampiezza_un_mese_fa": 30.9,
+   "titoli_sopra": 59,
+   "titoli_totali": 191,
    "titoli_al_livello": 32,
-   "titoli_che_mancano": 25,
-   "punti_dal_livello": 13,
-   "drawdown": -7.1,
-   "percentile_drawdown": 68
+   "titoli_che_mancano": 27,
+   "punti_dal_livello": 13.9,
+   "drawdown": -6.7,
+   "percentile_drawdown": 67
   },
   {
    "etf": "ASIA-FINANZIARI",
@@ -589,7 +589,7 @@
    "titoli_al_livello": 17,
    "titoli_che_mancano": 36,
    "punti_dal_livello": 24.6,
-   "drawdown": -4.1,
+   "drawdown": -3.9,
    "percentile_drawdown": 58
   },
   {
@@ -601,13 +601,13 @@
    "stato_nome": "Normale",
    "dal": "2026-10-26",
    "livello": 13,
-   "ampiezza": 34.4,
+   "ampiezza": 34.8,
    "ampiezza_un_mese_fa": 33.4,
-   "titoli_sopra": 103,
+   "titoli_sopra": 104,
    "titoli_totali": 299,
    "titoli_al_livello": 39,
-   "titoli_che_mancano": 64,
-   "punti_dal_livello": 21.4,
+   "titoli_che_mancano": 65,
+   "punti_dal_livello": 21.8,
    "drawdown": -1.9,
    "percentile_drawdown": 22
   }
