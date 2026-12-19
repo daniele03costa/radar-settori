@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-18",
- "generato": "2026-12-18T11:30:01Z",
+ "generato": "2026-12-19T01:47:06Z",
  "ritardo": {
-  "attesa": "2026-12-17",
+  "attesa": "2026-12-18",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-21",
- "ampiezza_indice": 34.1,
+ "ampiezza_indice": 34.2,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-07",
-  "ampiezza": 34.1,
+  "ampiezza": 34.2,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -19,37 +19,8 @@
   "cambi_ultima_seduta": [],
   "cambi_recenti": []
  },
- "cambi_ultima_seduta": [
-  {
-   "data": "2026-12-18",
-   "etf": "NIKKEI-225",
-   "nome": "Nikkei 225",
-   "codice": "Nikkei 225",
-   "da": "attenzione",
-   "a": "normale",
-   "da_nome": "Attenzione",
-   "a_nome": "Normale",
-   "ampiezza": 46.7,
-   "titoli_sopra": 105,
-   "titoli_totali": 225,
-   "drawdown": -16.4
-  }
- ],
+ "cambi_ultima_seduta": [],
  "cambi_recenti": [
-  {
-   "data": "2026-12-18",
-   "etf": "NIKKEI-225",
-   "nome": "Nikkei 225",
-   "codice": "Nikkei 225",
-   "da": "attenzione",
-   "a": "normale",
-   "da_nome": "Attenzione",
-   "a_nome": "Normale",
-   "ampiezza": 46.7,
-   "titoli_sopra": 105,
-   "titoli_totali": 225,
-   "drawdown": -16.4
-  },
   {
    "data": "2026-12-17",
    "etf": "ASIA-ENERGIA",
@@ -222,7 +193,7 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 1,
    "punti_dal_livello": 1.3,
-   "drawdown": -38.8,
+   "drawdown": -40.8,
    "percentile_drawdown": 97,
    "trigger": {
     "data": "2026-11-27",
@@ -248,8 +219,8 @@
    "titoli_al_livello": 25,
    "titoli_che_mancano": 2,
    "punti_dal_livello": 1.1,
-   "drawdown": -18.6,
-   "percentile_drawdown": 87,
+   "drawdown": -18.8,
+   "percentile_drawdown": 88,
    "trigger": {
     "data": "2026-11-30",
     "conferme": [
@@ -275,7 +246,7 @@
    "titoli_al_livello": 18,
    "titoli_che_mancano": 4,
    "punti_dal_livello": 2.9,
-   "drawdown": -14.5,
+   "drawdown": -14.3,
    "percentile_drawdown": 85,
    "trigger": {
     "data": "2026-12-03",
@@ -301,8 +272,8 @@
    "titoli_al_livello": 42,
    "titoli_che_mancano": 0,
    "punti_dal_livello": -6.5,
-   "drawdown": -9.9,
-   "percentile_drawdown": 71,
+   "drawdown": -9.5,
+   "percentile_drawdown": 69,
    "per_il_trigger": {
     "punti_che_mancano": 11.5,
     "ampiezza_obiettivo": 26,
@@ -330,7 +301,7 @@
    "titoli_al_livello": 8,
    "titoli_che_mancano": 0,
    "punti_dal_livello": -13.7,
-   "drawdown": -14.4,
+   "drawdown": -14.7,
    "percentile_drawdown": 93,
    "per_il_trigger": {
     "punti_che_mancano": 20.4,
@@ -356,8 +327,8 @@
    "titoli_al_livello": 15,
    "titoli_che_mancano": 3,
    "punti_dal_livello": 5,
-   "drawdown": -9.1,
-   "percentile_drawdown": 85
+   "drawdown": -8.5,
+   "percentile_drawdown": 83
   },
   {
    "etf": "FTSE-TWSE-TAIWAN-50",
@@ -375,8 +346,27 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 6,
    "punti_dal_livello": 12,
-   "drawdown": -26.1,
+   "drawdown": -26,
    "percentile_drawdown": 95
+  },
+  {
+   "etf": "NIKKEI-225",
+   "nome": "Nikkei 225",
+   "codice": "Nikkei 225",
+   "tipo": "indice",
+   "stato": "attenzione",
+   "stato_nome": "Attenzione",
+   "dal": "2026-12-09",
+   "livello": 15,
+   "ampiezza": 46.7,
+   "ampiezza_un_mese_fa": 48.4,
+   "titoli_sopra": 105,
+   "titoli_totali": 225,
+   "titoli_al_livello": 33,
+   "titoli_che_mancano": 72,
+   "punti_dal_livello": 31.7,
+   "drawdown": -17.4,
+   "percentile_drawdown": 85
   },
   {
    "etf": "NIFTY-50",
@@ -394,8 +384,8 @@
    "titoli_al_livello": 10,
    "titoli_che_mancano": 26,
    "punti_dal_livello": 51,
-   "drawdown": -2.5,
-   "percentile_drawdown": 35
+   "drawdown": -3.1,
+   "percentile_drawdown": 40
   },
   {
    "etf": "ASIA-ENERGIA",
@@ -413,8 +403,8 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 12.5,
-   "drawdown": -15.2,
-   "percentile_drawdown": 84
+   "drawdown": -14.5,
+   "percentile_drawdown": 82
   },
   {
    "etf": "ASIA-IMMOBILIARE",
@@ -451,8 +441,8 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 35,
-   "drawdown": -1.7,
-   "percentile_drawdown": 34
+   "drawdown": -1.4,
+   "percentile_drawdown": 31
   },
   {
    "etf": "ASIA-BENI-DI-PRIMA-NECESSITA",
@@ -470,8 +460,8 @@
    "titoli_al_livello": 26,
    "titoli_che_mancano": 17,
    "punti_dal_livello": 18.9,
-   "drawdown": -4.8,
-   "percentile_drawdown": 67
+   "drawdown": -4.4,
+   "percentile_drawdown": 65
   },
   {
    "etf": "HANG-SENG",
@@ -489,7 +479,7 @@
    "titoli_al_livello": 14,
    "titoli_che_mancano": 19,
    "punti_dal_livello": 19.7,
-   "drawdown": -21.3,
+   "drawdown": -21.8,
    "percentile_drawdown": 82
   },
   {
@@ -509,7 +499,7 @@
    "titoli_che_mancano": 20,
    "punti_dal_livello": 19,
    "drawdown": -3.1,
-   "percentile_drawdown": 49
+   "percentile_drawdown": 48
   },
   {
    "etf": "ASIA-SANITA",
@@ -527,8 +517,8 @@
    "titoli_al_livello": 19,
    "titoli_che_mancano": 20,
    "punti_dal_livello": 28.5,
-   "drawdown": -2.6,
-   "percentile_drawdown": 41
+   "drawdown": -2.8,
+   "percentile_drawdown": 43
   },
   {
    "etf": "SET50",
@@ -546,8 +536,8 @@
    "titoli_al_livello": 7,
    "titoli_che_mancano": 20,
    "punti_dal_livello": 39.1,
-   "drawdown": -4.4,
-   "percentile_drawdown": 46
+   "drawdown": -4.2,
+   "percentile_drawdown": 45
   },
   {
    "etf": "ASIA-INDUSTRIALI",
@@ -558,14 +548,14 @@
    "stato_nome": "Normale",
    "dal": "2026-11-27",
    "livello": 17,
-   "ampiezza": 32.5,
+   "ampiezza": 33,
    "ampiezza_un_mese_fa": 30.4,
-   "titoli_sopra": 62,
+   "titoli_sopra": 63,
    "titoli_totali": 191,
    "titoli_al_livello": 32,
-   "titoli_che_mancano": 30,
-   "punti_dal_livello": 15.5,
-   "drawdown": -6.4,
+   "titoli_che_mancano": 31,
+   "punti_dal_livello": 16,
+   "drawdown": -6.3,
    "percentile_drawdown": 65
   },
   {
@@ -596,34 +586,15 @@
    "stato_nome": "Normale",
    "dal": "2026-10-26",
    "livello": 13,
-   "ampiezza": 35.5,
+   "ampiezza": 35.8,
    "ampiezza_un_mese_fa": 33.1,
-   "titoli_sopra": 106,
+   "titoli_sopra": 107,
    "titoli_totali": 299,
    "titoli_al_livello": 39,
-   "titoli_che_mancano": 67,
-   "punti_dal_livello": 22.5,
-   "drawdown": -2.1,
-   "percentile_drawdown": 23
-  },
-  {
-   "etf": "NIKKEI-225",
-   "nome": "Nikkei 225",
-   "codice": "Nikkei 225",
-   "tipo": "indice",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2026-12-18",
-   "livello": 15,
-   "ampiezza": 46.7,
-   "ampiezza_un_mese_fa": 48.4,
-   "titoli_sopra": 105,
-   "titoli_totali": 225,
-   "titoli_al_livello": 33,
-   "titoli_che_mancano": 72,
-   "punti_dal_livello": 31.7,
-   "drawdown": -16.4,
-   "percentile_drawdown": 83
+   "titoli_che_mancano": 68,
+   "punti_dal_livello": 22.8,
+   "drawdown": -2.5,
+   "percentile_drawdown": 26
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti (europa.json → soglie, altrimenti il 5° percentile dell'ampiezza dal 2005) e le regole di signals.js."
