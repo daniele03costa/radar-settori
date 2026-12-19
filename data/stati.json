@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-18",
- "generato": "2026-12-19T01:39:32Z",
+ "generato": "2026-12-19T06:06:13Z",
  "ritardo": {
   "attesa": "2026-12-18",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-21",
- "ampiezza_sp500": 50.2,
+ "ampiezza_sp500": 50,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2025-04-09",
-  "ampiezza": 50.2,
+  "ampiezza": 50,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -28,8 +28,8 @@
    "a": "normale",
    "da_nome": "Attenzione",
    "a_nome": "Normale",
-   "ampiezza": 53.1,
-   "titoli_sopra": 43,
+   "ampiezza": 51.9,
+   "titoli_sopra": 42,
    "titoli_totali": 81,
    "drawdown": -11
   }
@@ -43,8 +43,8 @@
    "a": "normale",
    "da_nome": "Attenzione",
    "a_nome": "Normale",
-   "ampiezza": 53.1,
-   "titoli_sopra": 43,
+   "ampiezza": 51.9,
+   "titoli_sopra": 42,
    "titoli_totali": 81,
    "drawdown": -11
   },
@@ -136,7 +136,7 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 19.2,
-   "drawdown": -9.1,
+   "drawdown": -9.2,
    "percentile_drawdown": 68
   },
   {
@@ -242,6 +242,23 @@
    "percentile_drawdown": 60
   },
   {
+   "etf": "XLI",
+   "nome": "Industriali",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2026-12-18",
+   "livello": 5,
+   "ampiezza": 51.9,
+   "ampiezza_un_mese_fa": 50.6,
+   "titoli_sopra": 42,
+   "titoli_totali": 81,
+   "titoli_al_livello": 4,
+   "titoli_che_mancano": 38,
+   "punti_dal_livello": 46.9,
+   "drawdown": -11,
+   "percentile_drawdown": 83
+  },
+  {
    "etf": "XLV",
    "nome": "Sanità",
    "stato": "normale",
@@ -257,23 +274,6 @@
    "punti_dal_livello": 65.3,
    "drawdown": -6.1,
    "percentile_drawdown": 65
-  },
-  {
-   "etf": "XLI",
-   "nome": "Industriali",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2026-12-18",
-   "livello": 5,
-   "ampiezza": 53.1,
-   "ampiezza_un_mese_fa": 50.6,
-   "titoli_sopra": 43,
-   "titoli_totali": 81,
-   "titoli_al_livello": 4,
-   "titoli_che_mancano": 39,
-   "punti_dal_livello": 48.1,
-   "drawdown": -11,
-   "percentile_drawdown": 83
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti di settings.json e le regole di signals.js."

@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-18",
- "generato": "2026-12-19T01:39:32Z",
+ "generato": "2026-12-19T06:06:12Z",
  "settori": [
   {
    "etf": "XLK",
@@ -14,7 +14,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -16.7,
-   "ultimo": 168.3
+   "ultimo": 168.27
   },
   {
    "etf": "SOXX",
@@ -27,8 +27,8 @@
    "soglia_default": 4,
    "simbolo_breadth": null,
    "parte_di": "XLK",
-   "dd": -32.0,
-   "ultimo": 148.57
+   "dd": -31.9,
+   "ultimo": 148.74
   },
   {
    "etf": "XLC",
@@ -56,7 +56,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -5.5,
-   "ultimo": 117.68
+   "ultimo": 117.67
   },
   {
    "etf": "XLP",
@@ -70,7 +70,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -3.8,
-   "ultimo": 89.13
+   "ultimo": 89.14
   },
   {
    "etf": "XLE",
@@ -84,7 +84,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -14.2,
-   "ultimo": 60.07
+   "ultimo": 60.05
   },
   {
    "etf": "XLF",
@@ -112,41 +112,41 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -6.1,
-   "ultimo": 178.08
+   "ultimo": 178.04
   },
   {
    "etf": "XLI",
    "nome": "Industriali",
-   "b200": 53.1,
+   "b200": 51.9,
    "b50": 48.2,
    "b20": 44.6,
    "n": 81,
-   "sopra": 43,
+   "sopra": 42,
    "soglia_default": 5,
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -11.0,
-   "ultimo": 165.99
+   "ultimo": 165.98
   },
   {
    "etf": "XLB",
    "nome": "Materiali",
    "b200": 29.2,
    "b50": 20.8,
-   "b20": 20.8,
+   "b20": 16.7,
    "n": 24,
    "sopra": 7,
    "soglia_default": 10,
    "simbolo_breadth": null,
    "parte_di": null,
-   "dd": -9.1,
-   "ultimo": 48.97
+   "dd": -9.2,
+   "ultimo": 48.96
   },
   {
    "etf": "XLRE",
    "nome": "Immobiliare",
    "b200": 46.7,
-   "b50": 60.0,
+   "b50": 56.7,
    "b20": 46.7,
    "n": 30,
    "sopra": 14,
@@ -160,7 +160,7 @@
    "etf": "XLU",
    "nome": "Utility",
    "b200": 16.7,
-   "b50": 30.0,
+   "b50": 26.7,
    "b20": 16.7,
    "n": 30,
    "sopra": 5,
@@ -177,8 +177,8 @@
  },
  "punto_nel_tempo": true,
  "indice": {
-  "b200": 50.2,
-  "b50": 42.1,
+  "b200": 50.0,
+  "b50": 41.7,
   "n": 500
  },
  "parametri": {}
