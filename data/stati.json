@@ -1,17 +1,17 @@
 {
- "aggiornato": "2026-12-17",
- "generato": "2026-12-18T06:29:03Z",
+ "aggiornato": "2026-12-18",
+ "generato": "2026-12-19T01:39:32Z",
  "ritardo": {
-  "attesa": "2026-12-17",
+  "attesa": "2026-12-18",
   "sedute": 0
  },
- "prossima_seduta": "2026-12-18",
- "ampiezza_sp500": 47.2,
+ "prossima_seduta": "2026-12-21",
+ "ampiezza_sp500": 50.2,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2025-04-09",
-  "ampiezza": 47.2,
+  "ampiezza": 50.2,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -19,8 +19,35 @@
   "cambi_ultima_seduta": [],
   "cambi_recenti": []
  },
- "cambi_ultima_seduta": [],
+ "cambi_ultima_seduta": [
+  {
+   "data": "2026-12-18",
+   "etf": "XLI",
+   "nome": "Industriali",
+   "da": "attenzione",
+   "a": "normale",
+   "da_nome": "Attenzione",
+   "a_nome": "Normale",
+   "ampiezza": 53.1,
+   "titoli_sopra": 43,
+   "titoli_totali": 81,
+   "drawdown": -11
+  }
+ ],
  "cambi_recenti": [
+  {
+   "data": "2026-12-18",
+   "etf": "XLI",
+   "nome": "Industriali",
+   "da": "attenzione",
+   "a": "normale",
+   "da_nome": "Attenzione",
+   "a_nome": "Normale",
+   "ampiezza": 53.1,
+   "titoli_sopra": 43,
+   "titoli_totali": 81,
+   "drawdown": -11
+  },
   {
    "data": "2026-12-10",
    "etf": "XLI",
@@ -68,32 +95,15 @@
    "stato_nome": "Attenzione",
    "dal": "2026-11-05",
    "livello": 6,
-   "ampiezza": 51.3,
-   "ampiezza_un_mese_fa": 42.1,
-   "titoli_sopra": 39,
+   "ampiezza": 55.3,
+   "ampiezza_un_mese_fa": 44.7,
+   "titoli_sopra": 42,
    "titoli_totali": 76,
    "titoli_al_livello": 4,
-   "titoli_che_mancano": 35,
-   "punti_dal_livello": 45.3,
-   "drawdown": -18.1,
-   "percentile_drawdown": 90
-  },
-  {
-   "etf": "XLI",
-   "nome": "Industriali",
-   "stato": "attenzione",
-   "stato_nome": "Attenzione",
-   "dal": "2026-12-10",
-   "livello": 5,
-   "ampiezza": 48.1,
-   "ampiezza_un_mese_fa": 50.6,
-   "titoli_sopra": 39,
-   "titoli_totali": 81,
-   "titoli_al_livello": 4,
-   "titoli_che_mancano": 35,
-   "punti_dal_livello": 43.1,
-   "drawdown": -12.3,
-   "percentile_drawdown": 85
+   "titoli_che_mancano": 38,
+   "punti_dal_livello": 49.3,
+   "drawdown": -16.7,
+   "percentile_drawdown": 89
   },
   {
    "etf": "XLU",
@@ -102,32 +112,15 @@
    "stato_nome": "Cooldown",
    "dal": "2026-11-09",
    "livello": 5,
-   "ampiezza": 13.3,
-   "ampiezza_un_mese_fa": 43.3,
-   "titoli_sopra": 4,
+   "ampiezza": 16.7,
+   "ampiezza_un_mese_fa": 46.7,
+   "titoli_sopra": 5,
    "titoli_totali": 30,
    "titoli_al_livello": 1,
-   "titoli_che_mancano": 3,
-   "punti_dal_livello": 8.3,
-   "drawdown": -10.5,
-   "percentile_drawdown": 77
-  },
-  {
-   "etf": "XLE",
-   "nome": "Energia",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2023-09-07",
-   "livello": 1,
-   "ampiezza": 23.8,
-   "ampiezza_un_mese_fa": 42.9,
-   "titoli_sopra": 5,
-   "titoli_totali": 21,
-   "titoli_al_livello": 0,
-   "titoli_che_mancano": 5,
-   "punti_dal_livello": 22.8,
-   "drawdown": -16.2,
-   "percentile_drawdown": 74
+   "titoli_che_mancano": 4,
+   "punti_dal_livello": 11.7,
+   "drawdown": -10,
+   "percentile_drawdown": 75
   },
   {
    "etf": "XLB",
@@ -143,8 +136,25 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 19.2,
-   "drawdown": -10.1,
-   "percentile_drawdown": 72
+   "drawdown": -9.1,
+   "percentile_drawdown": 68
+  },
+  {
+   "etf": "XLE",
+   "nome": "Energia",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2023-09-07",
+   "livello": 1,
+   "ampiezza": 33.3,
+   "ampiezza_un_mese_fa": 42.9,
+   "titoli_sopra": 7,
+   "titoli_totali": 21,
+   "titoli_al_livello": 0,
+   "titoli_che_mancano": 7,
+   "punti_dal_livello": 32.3,
+   "drawdown": -14.2,
+   "percentile_drawdown": 69
   },
   {
    "etf": "XLC",
@@ -160,8 +170,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 10,
    "punti_dal_livello": 45,
-   "drawdown": -7.5,
-   "percentile_drawdown": 67
+   "drawdown": -5.1,
+   "percentile_drawdown": 55
   },
   {
    "etf": "XLRE",
@@ -177,8 +187,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 38.7,
-   "drawdown": -3.9,
-   "percentile_drawdown": 35
+   "drawdown": -3.7,
+   "percentile_drawdown": 34
   },
   {
    "etf": "XLP",
@@ -187,15 +197,15 @@
    "stato_nome": "Normale",
    "dal": "2026-10-08",
    "livello": 11,
-   "ampiezza": 59.4,
-   "ampiezza_un_mese_fa": 71.9,
-   "titoli_sopra": 19,
+   "ampiezza": 62.5,
+   "ampiezza_un_mese_fa": 75,
+   "titoli_sopra": 20,
    "titoli_totali": 32,
    "titoli_al_livello": 3,
-   "titoli_che_mancano": 16,
-   "punti_dal_livello": 48.4,
-   "drawdown": -5,
-   "percentile_drawdown": 69
+   "titoli_che_mancano": 17,
+   "punti_dal_livello": 51.5,
+   "drawdown": -3.8,
+   "percentile_drawdown": 60
   },
   {
    "etf": "XLY",
@@ -204,15 +214,15 @@
    "stato_nome": "Normale",
    "dal": "2025-05-07",
    "livello": 8,
-   "ampiezza": 47.9,
-   "ampiezza_un_mese_fa": 55.3,
-   "titoli_sopra": 23,
+   "ampiezza": 52.1,
+   "ampiezza_un_mese_fa": 59.6,
+   "titoli_sopra": 25,
    "titoli_totali": 48,
    "titoli_al_livello": 3,
-   "titoli_che_mancano": 20,
-   "punti_dal_livello": 39.9,
-   "drawdown": -7.4,
-   "percentile_drawdown": 71
+   "titoli_che_mancano": 22,
+   "punti_dal_livello": 44.1,
+   "drawdown": -5.5,
+   "percentile_drawdown": 62
   },
   {
    "etf": "XLF",
@@ -221,15 +231,15 @@
    "stato_nome": "Normale",
    "dal": "2022-10-21",
    "livello": 6,
-   "ampiezza": 39,
-   "ampiezza_un_mese_fa": 68.4,
-   "titoli_sopra": 30,
+   "ampiezza": 41.6,
+   "ampiezza_un_mese_fa": 64.5,
+   "titoli_sopra": 32,
    "titoli_totali": 77,
    "titoli_al_livello": 4,
-   "titoli_che_mancano": 26,
-   "punti_dal_livello": 33,
-   "drawdown": -8.4,
-   "percentile_drawdown": 64
+   "titoli_che_mancano": 28,
+   "punti_dal_livello": 35.6,
+   "drawdown": -7.2,
+   "percentile_drawdown": 60
   },
   {
    "etf": "XLV",
@@ -239,14 +249,31 @@
    "dal": "2025-09-30",
    "livello": 11,
    "ampiezza": 76.3,
-   "ampiezza_un_mese_fa": 86.4,
+   "ampiezza_un_mese_fa": 81.4,
    "titoli_sopra": 45,
    "titoli_totali": 59,
    "titoli_al_livello": 6,
    "titoli_che_mancano": 39,
    "punti_dal_livello": 65.3,
-   "drawdown": -6.2,
+   "drawdown": -6.1,
    "percentile_drawdown": 65
+  },
+  {
+   "etf": "XLI",
+   "nome": "Industriali",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2026-12-18",
+   "livello": 5,
+   "ampiezza": 53.1,
+   "ampiezza_un_mese_fa": 50.6,
+   "titoli_sopra": 43,
+   "titoli_totali": 81,
+   "titoli_al_livello": 4,
+   "titoli_che_mancano": 39,
+   "punti_dal_livello": 48.1,
+   "drawdown": -11,
+   "percentile_drawdown": 83
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti di settings.json e le regole di signals.js."
