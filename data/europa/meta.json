@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-21",
- "generato": "2026-12-22T03:31:21Z",
+ "generato": "2026-12-22T07:31:17Z",
  "inizio": "2005-01-03",
  "calendario": "milano",
  "regione": "Europa",
@@ -474,7 +474,7 @@
    "sopra": 8,
    "soglia_default": 13,
    "dd": -3.5,
-   "ultimo": 1777.45,
+   "ultimo": 1777.44,
    "prezzo_tipo": "paniere",
    "titoli": 15,
    "m1_eur": 2.3,
