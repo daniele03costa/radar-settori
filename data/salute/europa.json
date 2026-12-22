@@ -1,19 +1,23 @@
 {
  "passo": "europa",
  "esito": "ok",
- "ultimo_tentativo": "2026-12-19T10:17:22Z",
- "ultimo_successo": "2026-12-19T10:17:22Z",
+ "ultimo_tentativo": "2026-12-22T03:31:22Z",
+ "ultimo_successo": "2026-12-22T03:31:22Z",
  "errori_di_fila": 0,
  "messaggio": "",
  "avvisi": [],
- "aggiornato": "2026-12-18",
- "titoli": 467,
+ "aggiornato": "2026-12-21",
+ "titoli": 466,
  "totale": 472,
  "indici": 15,
  "mancanti": [
   {
    "t": "IIA.VI",
    "nome": "Immofinanz"
+  },
+  {
+   "t": "IR5B.IR",
+   "nome": "Irish Continental Group"
   },
   {
    "t": "GOGL.OL",
@@ -32,13 +36,7 @@
    "nome": "Roche"
   }
  ],
- "fermi": [
-  {
-   "t": "IR5B.IR",
-   "nome": "Irish Continental Group",
-   "dal": "2026-11-20"
-  }
- ],
+ "fermi": [],
  "indici_mancanti": [
   {
    "nome": "OMX Stockholm 30",
