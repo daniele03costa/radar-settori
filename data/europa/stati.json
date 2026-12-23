@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-22",
- "generato": "2026-12-23T02:53:37Z",
+ "generato": "2026-12-23T11:46:46Z",
  "ritardo": {
   "attesa": "2026-12-22",
   "sedute": 0
@@ -76,8 +76,8 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 8,
    "punti_dal_livello": 36,
-   "drawdown": -2.4,
-   "percentile_drawdown": 35
+   "drawdown": -3.1,
+   "percentile_drawdown": 40
   },
   {
    "etf": "PSI",
@@ -114,8 +114,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 9,
    "punti_dal_livello": 46.6,
-   "drawdown": -10.2,
-   "percentile_drawdown": 59
+   "drawdown": -10.8,
+   "percentile_drawdown": 61
   },
   {
    "etf": "ISEQ",
@@ -133,8 +133,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 10,
    "punti_dal_livello": 73.6,
-   "drawdown": -3.1,
-   "percentile_drawdown": 35
+   "drawdown": -3.2,
+   "percentile_drawdown": 36
   },
   {
    "etf": "TECNOLOGIA",
@@ -152,7 +152,7 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 11,
    "punti_dal_livello": 44,
-   "drawdown": -9.6,
+   "drawdown": -9.7,
    "percentile_drawdown": 75
   },
   {
@@ -171,8 +171,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 62.4,
-   "drawdown": -6.1,
-   "percentile_drawdown": 46
+   "drawdown": -6.3,
+   "percentile_drawdown": 47
   },
   {
    "etf": "MATERIALI",
@@ -228,8 +228,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 72.9,
-   "drawdown": -1.6,
-   "percentile_drawdown": 31
+   "drawdown": -2.5,
+   "percentile_drawdown": 38
   },
   {
    "etf": "OBX",
@@ -285,8 +285,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 17,
    "punti_dal_livello": 48,
-   "drawdown": -4.5,
-   "percentile_drawdown": 43
+   "drawdown": -5.3,
+   "percentile_drawdown": 46
   },
   {
    "etf": "AEX",
@@ -304,8 +304,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 17,
    "punti_dal_livello": 66,
-   "drawdown": -1.7,
-   "percentile_drawdown": 33
+   "drawdown": -2.1,
+   "percentile_drawdown": 38
   },
   {
    "etf": "UTILITY",
@@ -323,7 +323,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 18,
    "punti_dal_livello": 58.3,
-   "drawdown": -2.1,
+   "drawdown": -2.2,
    "percentile_drawdown": 36
   },
   {
@@ -381,7 +381,7 @@
    "titoli_che_mancano": 21,
    "punti_dal_livello": 63.5,
    "drawdown": -0.6,
-   "percentile_drawdown": 25
+   "percentile_drawdown": 24
   },
   {
    "etf": "DAX",
@@ -399,8 +399,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 21,
    "punti_dal_livello": 50.5,
-   "drawdown": -3.1,
-   "percentile_drawdown": 45
+   "drawdown": -3.7,
+   "percentile_drawdown": 50
   },
   {
    "etf": "CAC-40",
@@ -418,8 +418,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 21,
    "punti_dal_livello": 51.5,
-   "drawdown": -5.3,
-   "percentile_drawdown": 52
+   "drawdown": -5.8,
+   "percentile_drawdown": 55
   },
   {
    "etf": "BENI-DI-PRIMA-NECESSITA",
@@ -437,8 +437,8 @@
    "titoli_al_livello": 7,
    "titoli_che_mancano": 22,
    "punti_dal_livello": 60.6,
-   "drawdown": -3.5,
-   "percentile_drawdown": 60
+   "drawdown": -3.6,
+   "percentile_drawdown": 61
   },
   {
    "etf": "FTSE-MIB",
@@ -456,8 +456,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 23,
    "punti_dal_livello": 55.5,
-   "drawdown": -5.6,
-   "percentile_drawdown": 47
+   "drawdown": -6.3,
+   "percentile_drawdown": 50
   },
   {
    "etf": "FTSE-100",
@@ -475,8 +475,8 @@
    "titoli_al_livello": 18,
    "titoli_che_mancano": 46,
    "punti_dal_livello": 45.6,
-   "drawdown": -1.6,
-   "percentile_drawdown": 30
+   "drawdown": -2,
+   "percentile_drawdown": 36
   },
   {
    "etf": "INDUSTRIALI",
@@ -513,8 +513,8 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 56,
    "punti_dal_livello": 58.2,
-   "drawdown": -2.5,
-   "percentile_drawdown": 39
+   "drawdown": -2.6,
+   "percentile_drawdown": 40
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti (europa.json → soglie, altrimenti il 5° percentile dell'ampiezza dal 2005) e le regole di signals.js."
