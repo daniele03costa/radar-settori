@@ -1,13 +1,14 @@
 {
  "passo": "usa-ampiezza",
- "esito": "errore",
- "ultimo_tentativo": "2026-12-23T02:51:53Z",
- "ultimo_successo": "2026-12-22T11:58:07Z",
- "errori_di_fila": 1,
- "messaggio": "ERRORE: ETF senza dati: ['XLP']",
- "aggiornato": "2026-12-21",
- "titoli": 528,
+ "esito": "avvisi",
+ "ultimo_tentativo": "2026-12-23T07:05:58Z",
+ "ultimo_successo": "2026-12-23T07:05:58Z",
+ "errori_di_fila": 0,
+ "messaggio": "",
  "avvisi": [
   "Storico composizione non disponibile ('start_date'): uso solo i titoli attuali"
- ]
+ ],
+ "aggiornato": "2026-12-22",
+ "settori": 12,
+ "titoli": 528
 }
