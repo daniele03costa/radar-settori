@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-23",
- "generato": "2026-12-24T02:56:44Z",
+ "generato": "2026-12-24T11:50:34Z",
  "ritardo": {
   "attesa": "2026-12-23",
   "sedute": 0
@@ -38,8 +38,8 @@
    "titoli_al_livello": 0,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 49,
-   "drawdown": -4.2,
-   "percentile_drawdown": 48
+   "drawdown": -4.3,
+   "percentile_drawdown": 49
   },
   {
    "etf": "PSI",
@@ -172,7 +172,7 @@
    "titoli_che_mancano": 12,
    "punti_dal_livello": 62.4,
    "drawdown": -6.2,
-   "percentile_drawdown": 46
+   "percentile_drawdown": 47
   },
   {
    "etf": "OMX-COPENHAGEN-25",
@@ -323,7 +323,7 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 19,
    "punti_dal_livello": 61.3,
-   "drawdown": -1.6,
+   "drawdown": -1.7,
    "percentile_drawdown": 34
   },
   {
@@ -514,7 +514,7 @@
    "titoli_che_mancano": 60,
    "punti_dal_livello": 62.4,
    "drawdown": -1.5,
-   "percentile_drawdown": 31
+   "percentile_drawdown": 32
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti (europa.json → soglie, altrimenti il 5° percentile dell'ampiezza dal 2005) e le regole di signals.js."
