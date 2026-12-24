@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-23",
- "generato": "2026-12-24T02:55:16Z",
+ "generato": "2026-12-24T07:19:06Z",
  "settori": [
   {
    "etf": "XLK",
@@ -42,7 +42,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -2.9,
-   "ultimo": 116.59
+   "ultimo": 116.62
   },
   {
    "etf": "XLY",
@@ -119,7 +119,7 @@
    "nome": "Industriali",
    "b200": 60.5,
    "b50": 60.2,
-   "b20": 54.2,
+   "b20": 55.4,
    "n": 81,
    "sopra": 49,
    "soglia_default": 5,
@@ -154,7 +154,7 @@
    "simbolo_breadth": null,
    "parte_di": null,
    "dd": -3.0,
-   "ultimo": 44.63
+   "ultimo": 44.64
   },
   {
    "etf": "XLU",
