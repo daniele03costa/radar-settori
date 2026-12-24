@@ -1,17 +1,17 @@
 {
- "aggiornato": "2026-12-22",
- "generato": "2026-12-23T12:31:47Z",
+ "aggiornato": "2026-12-23",
+ "generato": "2026-12-24T02:58:50Z",
  "ritardo": {
-  "attesa": "2026-12-22",
+  "attesa": "2026-12-23",
   "sedute": 0
  },
- "prossima_seduta": "2026-12-23",
- "ampiezza_indice": 39.7,
+ "prossima_seduta": "2026-12-24",
+ "ampiezza_indice": 40.9,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-27",
-  "ampiezza": 39.7,
+  "ampiezza": 40.9,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -21,21 +21,35 @@
  },
  "cambi_ultima_seduta": [
   {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "etf": "EM-IMMOBILIARE",
    "nome": "Immobiliare",
    "codice": "Immobiliare",
-   "da": "normale",
-   "a": "attenzione",
-   "da_nome": "Normale",
-   "a_nome": "Attenzione",
-   "ampiezza": 20,
-   "titoli_sopra": 2,
+   "da": "attenzione",
+   "a": "normale",
+   "da_nome": "Attenzione",
+   "a_nome": "Normale",
+   "ampiezza": 30,
+   "titoli_sopra": 3,
    "titoli_totali": 10,
-   "drawdown": -14.7
+   "drawdown": -14.6
   }
  ],
  "cambi_recenti": [
+  {
+   "data": "2026-12-23",
+   "etf": "EM-IMMOBILIARE",
+   "nome": "Immobiliare",
+   "codice": "Immobiliare",
+   "da": "attenzione",
+   "a": "normale",
+   "da_nome": "Attenzione",
+   "a_nome": "Normale",
+   "ampiezza": 30,
+   "titoli_sopra": 3,
+   "titoli_totali": 10,
+   "drawdown": -14.6
+  },
   {
    "data": "2026-12-22",
    "etf": "EM-IMMOBILIARE",
@@ -105,34 +119,6 @@
    "titoli_sopra": 5,
    "titoli_totali": 20,
    "drawdown": -23.4
-  },
-  {
-   "data": "2026-12-09",
-   "etf": "EM-COMUNICAZIONI",
-   "nome": "Comunicazioni",
-   "codice": "Comunicazioni",
-   "da": "cooldown",
-   "a": "normale",
-   "da_nome": "Cooldown",
-   "a_nome": "Normale",
-   "ampiezza": 72.7,
-   "titoli_sopra": 8,
-   "titoli_totali": 11,
-   "drawdown": -3
-  },
-  {
-   "data": "2026-12-09",
-   "etf": "EM-IMMOBILIARE",
-   "nome": "Immobiliare",
-   "codice": "Immobiliare",
-   "da": "normale",
-   "a": "attenzione",
-   "da_nome": "Normale",
-   "a_nome": "Attenzione",
-   "ampiezza": 20,
-   "titoli_sopra": 2,
-   "titoli_totali": 10,
-   "drawdown": -14.8
   }
  ],
  "settori": [
@@ -145,15 +131,15 @@
    "stato_nome": "Trigger",
    "dal": "2026-11-26",
    "livello": 24,
-   "ampiezza": 37,
-   "ampiezza_un_mese_fa": 18.5,
-   "titoli_sopra": 10,
+   "ampiezza": 40.7,
+   "ampiezza_un_mese_fa": 25.9,
+   "titoli_sopra": 11,
    "titoli_totali": 27,
    "titoli_al_livello": 6,
-   "titoli_che_mancano": 4,
-   "punti_dal_livello": 13,
-   "drawdown": -10.9,
-   "percentile_drawdown": 64,
+   "titoli_che_mancano": 5,
+   "punti_dal_livello": 16.7,
+   "drawdown": -11.3,
+   "percentile_drawdown": 65,
    "trigger": {
     "data": "2026-11-26",
     "conferme": [
@@ -178,7 +164,7 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 6,
    "punti_dal_livello": 29,
-   "drawdown": -19,
+   "drawdown": -19.2,
    "percentile_drawdown": 55,
    "trigger": {
     "data": "2026-12-15",
@@ -188,6 +174,34 @@
      "prezzo sopra la media 20 in salita"
     ],
     "annullato_se_chiude_sotto": 2040.62
+   }
+  },
+  {
+   "etf": "EM-ENERGIA",
+   "nome": "Energia",
+   "codice": "Energia",
+   "tipo": "settore",
+   "stato": "blu",
+   "stato_nome": "Zona blu",
+   "dal": "2026-11-20",
+   "livello": 18,
+   "ampiezza": 15.4,
+   "ampiezza_un_mese_fa": 23.1,
+   "titoli_sopra": 2,
+   "titoli_totali": 13,
+   "titoli_al_livello": 2,
+   "titoli_che_mancano": 0,
+   "punti_dal_livello": -2.6,
+   "drawdown": -21.8,
+   "percentile_drawdown": 84,
+   "per_il_trigger": {
+    "punti_che_mancano": 18,
+    "ampiezza_obiettivo": 33.4,
+    "conferme_presenti": [
+     "prezzo sopra la media 20 in salita"
+    ],
+    "conferme_necessarie": 1,
+    "rimbalzo_a_V_sopra": 43
    }
   },
   {
@@ -206,42 +220,14 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 0,
    "punti_dal_livello": -4.4,
-   "drawdown": -23.2,
-   "percentile_drawdown": 89,
+   "drawdown": -23.4,
+   "percentile_drawdown": 90,
    "per_il_trigger": {
     "punti_che_mancano": 9.4,
     "ampiezza_obiettivo": 28,
     "conferme_presenti": [],
     "conferme_necessarie": 2,
     "rimbalzo_a_V_sopra": 48
-   }
-  },
-  {
-   "etf": "EM-ENERGIA",
-   "nome": "Energia",
-   "codice": "Energia",
-   "tipo": "settore",
-   "stato": "blu",
-   "stato_nome": "Zona blu",
-   "dal": "2026-11-20",
-   "livello": 18,
-   "ampiezza": 23.1,
-   "ampiezza_un_mese_fa": 15.4,
-   "titoli_sopra": 3,
-   "titoli_totali": 13,
-   "titoli_al_livello": 2,
-   "titoli_che_mancano": 1,
-   "punti_dal_livello": 5.1,
-   "drawdown": -20.9,
-   "percentile_drawdown": 83,
-   "per_il_trigger": {
-    "punti_che_mancano": 10.3,
-    "ampiezza_obiettivo": 33.4,
-    "conferme_presenti": [
-     "prezzo sopra la media 20 in salita"
-    ],
-    "conferme_necessarie": 1,
-    "rimbalzo_a_V_sopra": 43
    }
   },
   {
@@ -253,15 +239,15 @@
    "stato_nome": "Zona blu",
    "dal": "2026-12-16",
    "livello": 19,
-   "ampiezza": 25,
-   "ampiezza_un_mese_fa": 22.4,
-   "titoli_sopra": 19,
+   "ampiezza": 28.9,
+   "ampiezza_un_mese_fa": 23.7,
+   "titoli_sopra": 22,
    "titoli_totali": 76,
    "titoli_al_livello": 14,
-   "titoli_che_mancano": 5,
-   "punti_dal_livello": 6,
-   "drawdown": -19.9,
-   "percentile_drawdown": 87,
+   "titoli_che_mancano": 8,
+   "punti_dal_livello": 9.9,
+   "drawdown": -20.1,
+   "percentile_drawdown": 88,
    "per_il_trigger": {
     "punti_che_mancano": 0,
     "ampiezza_obiettivo": 24,
@@ -273,25 +259,6 @@
    }
   },
   {
-   "etf": "EM-IMMOBILIARE",
-   "nome": "Immobiliare",
-   "codice": "Immobiliare",
-   "tipo": "settore",
-   "stato": "attenzione",
-   "stato_nome": "Attenzione",
-   "dal": "2026-12-22",
-   "livello": 14,
-   "ampiezza": 20,
-   "ampiezza_un_mese_fa": 20,
-   "titoli_sopra": 2,
-   "titoli_totali": 10,
-   "titoli_al_livello": 1,
-   "titoli_che_mancano": 1,
-   "punti_dal_livello": 6,
-   "drawdown": -14.7,
-   "percentile_drawdown": 76
-  },
-  {
    "etf": "FTSE-JSE-TOP-40",
    "nome": "FTSE/JSE Top 40",
    "codice": "JSE Top 40",
@@ -301,14 +268,14 @@
    "dal": "2026-09-14",
    "livello": 25,
    "ampiezza": 34.1,
-   "ampiezza_un_mese_fa": 36.6,
+   "ampiezza_un_mese_fa": 39,
    "titoli_sopra": 14,
    "titoli_totali": 41,
    "titoli_al_livello": 10,
    "titoli_che_mancano": 4,
    "punti_dal_livello": 9.1,
-   "drawdown": -15.9,
-   "percentile_drawdown": 93
+   "drawdown": -14.7,
+   "percentile_drawdown": 91
   },
   {
    "etf": "BIST-30",
@@ -320,14 +287,33 @@
    "dal": "2026-12-07",
    "livello": 17,
    "ampiezza": 23.3,
-   "ampiezza_un_mese_fa": 20,
+   "ampiezza_un_mese_fa": 13.3,
    "titoli_sopra": 7,
    "titoli_totali": 30,
    "titoli_al_livello": 5,
    "titoli_che_mancano": 2,
    "punti_dal_livello": 6.3,
-   "drawdown": -18.6,
-   "percentile_drawdown": 79
+   "drawdown": -19.8,
+   "percentile_drawdown": 81
+  },
+  {
+   "etf": "EM-IMMOBILIARE",
+   "nome": "Immobiliare",
+   "codice": "Immobiliare",
+   "tipo": "settore",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2026-12-23",
+   "livello": 14,
+   "ampiezza": 30,
+   "ampiezza_un_mese_fa": 20,
+   "titoli_sopra": 3,
+   "titoli_totali": 10,
+   "titoli_al_livello": 1,
+   "titoli_che_mancano": 2,
+   "punti_dal_livello": 16,
+   "drawdown": -14.6,
+   "percentile_drawdown": 76
   },
   {
    "etf": "EM-SANITA",
@@ -345,8 +331,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 3,
    "punti_dal_livello": 49.7,
-   "drawdown": -16.2,
-   "percentile_drawdown": 65
+   "drawdown": -17,
+   "percentile_drawdown": 67
   },
   {
    "etf": "EM-CONSUMI-DISCREZIONALI",
@@ -364,7 +350,7 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 24.3,
-   "drawdown": -17,
+   "drawdown": -17.3,
    "percentile_drawdown": 78
   },
   {
@@ -383,8 +369,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 8,
    "punti_dal_livello": 63.8,
-   "drawdown": -0.3,
-   "percentile_drawdown": 12
+   "drawdown": 0,
+   "percentile_drawdown": 0
   },
   {
    "etf": "EM-BENI-DI-PRIMA-NECESSITA",
@@ -395,34 +381,34 @@
    "stato_nome": "Normale",
    "dal": "2026-11-03",
    "livello": 29,
-   "ampiezza": 58.1,
+   "ampiezza": 61.3,
    "ampiezza_un_mese_fa": 61.3,
-   "titoli_sopra": 18,
+   "titoli_sopra": 19,
    "titoli_totali": 31,
    "titoli_al_livello": 9,
-   "titoli_che_mancano": 9,
-   "punti_dal_livello": 29.1,
-   "drawdown": -6.2,
-   "percentile_drawdown": 62
+   "titoli_che_mancano": 10,
+   "punti_dal_livello": 32.3,
+   "drawdown": -7,
+   "percentile_drawdown": 66
   },
   {
-   "etf": "EM-FINANZIARI",
-   "nome": "Finanziari",
-   "codice": "Finanziari",
-   "tipo": "settore",
+   "etf": "S-P-IPSA",
+   "nome": "S&P IPSA",
+   "codice": "IPSA",
+   "tipo": "indice",
    "stato": "normale",
    "stato_nome": "Normale",
-   "dal": "2020-12-02",
-   "livello": 13,
-   "ampiezza": 32.7,
-   "ampiezza_un_mese_fa": 45.5,
-   "titoli_sopra": 18,
-   "titoli_totali": 55,
-   "titoli_al_livello": 7,
+   "dal": "2022-03-04",
+   "livello": 15,
+   "ampiezza": 50,
+   "ampiezza_un_mese_fa": 50,
+   "titoli_sopra": 15,
+   "titoli_totali": 30,
+   "titoli_al_livello": 4,
    "titoli_che_mancano": 11,
-   "punti_dal_livello": 19.7,
-   "drawdown": -8.7,
-   "percentile_drawdown": 65
+   "punti_dal_livello": 35,
+   "drawdown": -11.3,
+   "percentile_drawdown": 60
   },
   {
    "etf": "WIG20",
@@ -440,27 +426,27 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 11,
    "punti_dal_livello": 55,
-   "drawdown": -4.2,
-   "percentile_drawdown": 45
+   "drawdown": -4.6,
+   "percentile_drawdown": 47
   },
   {
-   "etf": "S-P-IPSA",
-   "nome": "S&P IPSA",
-   "codice": "IPSA",
-   "tipo": "indice",
+   "etf": "EM-FINANZIARI",
+   "nome": "Finanziari",
+   "codice": "Finanziari",
+   "tipo": "settore",
    "stato": "normale",
    "stato_nome": "Normale",
-   "dal": "2022-03-04",
-   "livello": 15,
-   "ampiezza": 53.3,
-   "ampiezza_un_mese_fa": 46.7,
-   "titoli_sopra": 16,
-   "titoli_totali": 30,
-   "titoli_al_livello": 4,
+   "dal": "2020-12-02",
+   "livello": 13,
+   "ampiezza": 34.5,
+   "ampiezza_un_mese_fa": 41.8,
+   "titoli_sopra": 19,
+   "titoli_totali": 55,
+   "titoli_al_livello": 7,
    "titoli_che_mancano": 12,
-   "punti_dal_livello": 38.3,
-   "drawdown": -9.7,
-   "percentile_drawdown": 55
+   "punti_dal_livello": 21.5,
+   "drawdown": -8.9,
+   "percentile_drawdown": 65
   },
   {
    "etf": "EM-INDUSTRIALI",
@@ -478,8 +464,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 13,
    "punti_dal_livello": 45,
-   "drawdown": -6.6,
-   "percentile_drawdown": 60
+   "drawdown": -6.5,
+   "percentile_drawdown": 59
   },
   {
    "etf": "S-P-BMV-IPC",
@@ -490,15 +476,15 @@
    "stato_nome": "Normale",
    "dal": "2026-10-09",
    "livello": 24,
-   "ampiezza": 68.6,
+   "ampiezza": 71.4,
    "ampiezza_un_mese_fa": 71.4,
-   "titoli_sopra": 24,
+   "titoli_sopra": 25,
    "titoli_totali": 35,
    "titoli_al_livello": 8,
-   "titoli_che_mancano": 16,
-   "punti_dal_livello": 44.6,
-   "drawdown": -3.4,
-   "percentile_drawdown": 40
+   "titoli_che_mancano": 17,
+   "punti_dal_livello": 47.4,
+   "drawdown": -1.8,
+   "percentile_drawdown": 26
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti (europa.json → soglie, altrimenti il 5° percentile dell'ampiezza dal 2005) e le regole di signals.js."
