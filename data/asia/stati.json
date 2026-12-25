@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-24",
- "generato": "2026-12-24T12:40:16Z",
+ "generato": "2026-12-25T02:50:02Z",
  "ritardo": {
-  "attesa": "2026-12-23",
+  "attesa": "2026-12-24",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-28",
- "ampiezza_indice": 37.6,
+ "ampiezza_indice": 37.7,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-07",
-  "ampiezza": 37.6,
+  "ampiezza": 37.7,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -190,8 +190,8 @@
    "titoli_al_livello": 18,
    "titoli_che_mancano": 6,
    "punti_dal_livello": 4.5,
-   "drawdown": -13.3,
-   "percentile_drawdown": 83,
+   "drawdown": -13,
+   "percentile_drawdown": 82,
    "trigger": {
     "data": "2026-12-03",
     "conferme": [
@@ -273,7 +273,7 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 1,
    "punti_dal_livello": 2,
-   "drawdown": -27.8,
+   "drawdown": -27.7,
    "percentile_drawdown": 96
   },
   {
@@ -292,8 +292,8 @@
    "titoli_al_livello": 10,
    "titoli_che_mancano": 24,
    "punti_dal_livello": 47,
-   "drawdown": -4.8,
-   "percentile_drawdown": 48
+   "drawdown": -4.5,
+   "percentile_drawdown": 47
   },
   {
    "etf": "ASIA-ENERGIA",
@@ -311,8 +311,8 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 6,
    "punti_dal_livello": 15.5,
-   "drawdown": -14.1,
-   "percentile_drawdown": 80
+   "drawdown": -13.3,
+   "percentile_drawdown": 77
   },
   {
    "etf": "ASIA-COMUNICAZIONI",
@@ -330,8 +330,8 @@
    "titoli_al_livello": 15,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 12.5,
-   "drawdown": -6.8,
-   "percentile_drawdown": 75
+   "drawdown": -6.2,
+   "percentile_drawdown": 70
   },
   {
    "etf": "ASIA-IMMOBILIARE",
@@ -349,7 +349,7 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 10,
    "punti_dal_livello": 38,
-   "drawdown": -8.5,
+   "drawdown": -8.3,
    "percentile_drawdown": 57
   },
   {
@@ -368,8 +368,8 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 17,
    "punti_dal_livello": 42.7,
-   "drawdown": -0.3,
-   "percentile_drawdown": 14
+   "drawdown": 0,
+   "percentile_drawdown": 0
   },
   {
    "etf": "ASIA-SANITA",
@@ -387,7 +387,7 @@
    "titoli_al_livello": 19,
    "titoli_che_mancano": 18,
    "punti_dal_livello": 25.6,
-   "drawdown": -1.9,
+   "drawdown": -1.7,
    "percentile_drawdown": 34
   },
   {
@@ -406,8 +406,8 @@
    "titoli_al_livello": 26,
    "titoli_che_mancano": 21,
    "punti_dal_livello": 23.4,
-   "drawdown": -3.7,
-   "percentile_drawdown": 59
+   "drawdown": -3.2,
+   "percentile_drawdown": 56
   },
   {
    "etf": "HANG-SENG",
@@ -444,8 +444,8 @@
    "titoli_al_livello": 7,
    "titoli_che_mancano": 24,
    "punti_dal_livello": 47.3,
-   "drawdown": -2.8,
-   "percentile_drawdown": 37
+   "drawdown": -3.1,
+   "percentile_drawdown": 39
   },
   {
    "etf": "ASIA-CONSUMI-DISCREZIONALI",
@@ -475,15 +475,15 @@
    "stato_nome": "Normale",
    "dal": "2026-11-27",
    "livello": 17,
-   "ampiezza": 36.6,
+   "ampiezza": 37.2,
    "ampiezza_un_mese_fa": 27.2,
-   "titoli_sopra": 70,
+   "titoli_sopra": 71,
    "titoli_totali": 191,
    "titoli_al_livello": 32,
-   "titoli_che_mancano": 38,
-   "punti_dal_livello": 19.6,
-   "drawdown": -3.8,
-   "percentile_drawdown": 52
+   "titoli_che_mancano": 39,
+   "punti_dal_livello": 20.2,
+   "drawdown": -3.6,
+   "percentile_drawdown": 50
   },
   {
    "etf": "ASIA-FINANZIARI",
@@ -501,8 +501,8 @@
    "titoli_al_livello": 17,
    "titoli_che_mancano": 41,
    "punti_dal_livello": 28,
-   "drawdown": -1.6,
-   "percentile_drawdown": 36
+   "drawdown": -1.4,
+   "percentile_drawdown": 33
   },
   {
    "etf": "CSI-300",
@@ -513,15 +513,15 @@
    "stato_nome": "Normale",
    "dal": "2026-10-26",
    "livello": 13,
-   "ampiezza": 36.1,
+   "ampiezza": 36.5,
    "ampiezza_un_mese_fa": 30.8,
-   "titoli_sopra": 108,
+   "titoli_sopra": 109,
    "titoli_totali": 299,
    "titoli_al_livello": 39,
-   "titoli_che_mancano": 69,
-   "punti_dal_livello": 23.1,
+   "titoli_che_mancano": 70,
+   "punti_dal_livello": 23.5,
    "drawdown": -2.3,
-   "percentile_drawdown": 24
+   "percentile_drawdown": 25
   },
   {
    "etf": "NIKKEI-225",
