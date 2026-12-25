@@ -1,13 +1,14 @@
 {
  "passo": "usa-ampiezza",
- "esito": "errore",
- "ultimo_tentativo": "2026-12-24T11:49:20Z",
- "ultimo_successo": "2026-12-24T07:19:07Z",
- "errori_di_fila": 1,
- "messaggio": "ERRORE: ETF senza dati: ['XLC']",
- "aggiornato": "2026-12-23",
- "titoli": 528,
+ "esito": "avvisi",
+ "ultimo_tentativo": "2026-12-25T02:45:36Z",
+ "ultimo_successo": "2026-12-25T02:45:36Z",
+ "errori_di_fila": 0,
+ "messaggio": "",
  "avvisi": [
   "Storico composizione non disponibile ('start_date'): uso solo i titoli attuali"
- ]
+ ],
+ "aggiornato": "2026-12-24",
+ "settori": 12,
+ "titoli": 528
 }
