@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-24",
- "generato": "2026-12-25T02:46:48Z",
+ "generato": "2026-12-25T11:45:24Z",
  "ritardo": {
   "attesa": "2026-12-23",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-28",
- "ampiezza_indice": 68.7,
+ "ampiezza_indice": 68.4,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2022-10-17",
-  "ampiezza": 68.7,
+  "ampiezza": 68.4,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -39,7 +39,7 @@
    "titoli_che_mancano": 7,
    "punti_dal_livello": 49,
    "drawdown": -4,
-   "percentile_drawdown": 47
+   "percentile_drawdown": 48
   },
   {
    "etf": "PSI",
@@ -305,7 +305,7 @@
    "titoli_che_mancano": 18,
    "punti_dal_livello": 58.3,
    "drawdown": -1.2,
-   "percentile_drawdown": 26
+   "percentile_drawdown": 25
   },
   {
    "etf": "OMX-STOCKHOLM-30",
@@ -361,8 +361,27 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 22,
    "punti_dal_livello": 51.3,
-   "drawdown": -4.8,
-   "percentile_drawdown": 58
+   "drawdown": -4.9,
+   "percentile_drawdown": 59
+  },
+  {
+   "etf": "BENI-DI-PRIMA-NECESSITA",
+   "nome": "Beni di prima necessità",
+   "codice": "Beni primari",
+   "tipo": "settore",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2026-06-09",
+   "livello": 20,
+   "ampiezza": 80.6,
+   "ampiezza_un_mese_fa": 86.1,
+   "titoli_sopra": 29,
+   "titoli_totali": 36,
+   "titoli_al_livello": 7,
+   "titoli_che_mancano": 22,
+   "punti_dal_livello": 60.6,
+   "drawdown": -2.3,
+   "percentile_drawdown": 48
   },
   {
    "etf": "SANITA",
@@ -401,25 +420,6 @@
    "punti_dal_livello": 54,
    "drawdown": -3.9,
    "percentile_drawdown": 43
-  },
-  {
-   "etf": "BENI-DI-PRIMA-NECESSITA",
-   "nome": "Beni di prima necessità",
-   "codice": "Beni primari",
-   "tipo": "settore",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2026-06-09",
-   "livello": 20,
-   "ampiezza": 83.3,
-   "ampiezza_un_mese_fa": 86.1,
-   "titoli_sopra": 30,
-   "titoli_totali": 36,
-   "titoli_al_livello": 7,
-   "titoli_che_mancano": 23,
-   "punti_dal_livello": 63.3,
-   "drawdown": -2.3,
-   "percentile_drawdown": 48
   },
   {
    "etf": "DAX",
@@ -468,13 +468,13 @@
    "stato_nome": "Normale",
    "dal": "2025-04-10",
    "livello": 19,
-   "ampiezza": 70.7,
+   "ampiezza": 69.7,
    "ampiezza_un_mese_fa": 53.5,
-   "titoli_sopra": 70,
+   "titoli_sopra": 69,
    "titoli_totali": 99,
    "titoli_al_livello": 18,
-   "titoli_che_mancano": 52,
-   "punti_dal_livello": 51.7,
+   "titoli_che_mancano": 51,
+   "punti_dal_livello": 50.7,
    "drawdown": -0.4,
    "percentile_drawdown": 12
   },
@@ -513,7 +513,7 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 62,
    "punti_dal_livello": 64.5,
-   "drawdown": -1.2,
+   "drawdown": -1.3,
    "percentile_drawdown": 29
   }
  ],
