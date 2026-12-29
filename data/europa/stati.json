@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-28",
- "generato": "2026-12-29T08:09:50Z",
+ "generato": "2026-12-29T12:58:23Z",
  "ritardo": {
   "attesa": "2026-12-28",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-29",
- "ampiezza_indice": 68.4,
+ "ampiezza_indice": 68.9,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2022-10-17",
-  "ampiezza": 68.4,
+  "ampiezza": 68.9,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -22,6 +22,25 @@
  "cambi_ultima_seduta": [],
  "cambi_recenti": [],
  "settori": [
+  {
+   "etf": "IMMOBILIARE",
+   "nome": "Immobiliare",
+   "codice": "Immobiliare",
+   "tipo": "settore",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2025-04-16",
+   "livello": 1,
+   "ampiezza": 57.1,
+   "ampiezza_un_mese_fa": 35.7,
+   "titoli_sopra": 8,
+   "titoli_totali": 14,
+   "titoli_al_livello": 0,
+   "titoli_che_mancano": 8,
+   "punti_dal_livello": 56.1,
+   "drawdown": -4,
+   "percentile_drawdown": 47
+  },
   {
    "etf": "PSI",
    "nome": "PSI",
@@ -42,25 +61,6 @@
    "percentile_drawdown": 17
   },
   {
-   "etf": "IMMOBILIARE",
-   "nome": "Immobiliare",
-   "codice": "Immobiliare",
-   "tipo": "settore",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2025-04-16",
-   "livello": 1,
-   "ampiezza": 64.3,
-   "ampiezza_un_mese_fa": 35.7,
-   "titoli_sopra": 9,
-   "titoli_totali": 14,
-   "titoli_al_livello": 0,
-   "titoli_che_mancano": 9,
-   "punti_dal_livello": 63.3,
-   "drawdown": -4,
-   "percentile_drawdown": 47
-  },
-  {
    "etf": "OMX-HELSINKI-25",
    "nome": "OMX Helsinki 25",
    "codice": "OMXH25",
@@ -76,8 +76,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 9,
    "punti_dal_livello": 35.8,
-   "drawdown": -7.1,
-   "percentile_drawdown": 66
+   "drawdown": -6.8,
+   "percentile_drawdown": 65
   },
   {
    "etf": "ATX",
@@ -171,8 +171,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 62.4,
-   "drawdown": -5.5,
-   "percentile_drawdown": 43
+   "drawdown": -5.4,
+   "percentile_drawdown": 42
   },
   {
    "etf": "MATERIALI",
@@ -194,25 +194,6 @@
    "percentile_drawdown": 71
   },
   {
-   "etf": "OMX-COPENHAGEN-25",
-   "nome": "OMX Copenhagen 25",
-   "codice": "OMXC25",
-   "tipo": "indice",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2025-04-23",
-   "livello": 13,
-   "ampiezza": 69.6,
-   "ampiezza_un_mese_fa": 69.6,
-   "titoli_sopra": 16,
-   "titoli_totali": 23,
-   "titoli_al_livello": 3,
-   "titoli_che_mancano": 13,
-   "punti_dal_livello": 56.6,
-   "drawdown": 0,
-   "percentile_drawdown": 0
-  },
-  {
    "etf": "SMI",
    "nome": "SMI",
    "codice": "SMI",
@@ -230,6 +211,25 @@
    "punti_dal_livello": 72.9,
    "drawdown": -0.2,
    "percentile_drawdown": 11
+  },
+  {
+   "etf": "OMX-COPENHAGEN-25",
+   "nome": "OMX Copenhagen 25",
+   "codice": "OMXC25",
+   "tipo": "indice",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2025-04-23",
+   "livello": 13,
+   "ampiezza": 73.9,
+   "ampiezza_un_mese_fa": 69.6,
+   "titoli_sopra": 17,
+   "titoli_totali": 23,
+   "titoli_al_livello": 3,
+   "titoli_che_mancano": 14,
+   "punti_dal_livello": 60.9,
+   "drawdown": 0,
+   "percentile_drawdown": 0
   },
   {
    "etf": "OBX",
@@ -251,6 +251,25 @@
    "percentile_drawdown": 29
   },
   {
+   "etf": "COMUNICAZIONI",
+   "nome": "Comunicazioni",
+   "codice": "Comunicazioni",
+   "tipo": "settore",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2023-01-23",
+   "livello": 12,
+   "ampiezza": 86.4,
+   "ampiezza_un_mese_fa": 50,
+   "titoli_sopra": 19,
+   "titoli_totali": 22,
+   "titoli_al_livello": 2,
+   "titoli_che_mancano": 17,
+   "punti_dal_livello": 74.4,
+   "drawdown": -0.3,
+   "percentile_drawdown": 12
+  },
+  {
    "etf": "AEX",
    "nome": "AEX",
    "codice": "AEX",
@@ -266,25 +285,6 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 17,
    "punti_dal_livello": 66,
-   "drawdown": -0.1,
-   "percentile_drawdown": 10
-  },
-  {
-   "etf": "COMUNICAZIONI",
-   "nome": "Comunicazioni",
-   "codice": "Comunicazioni",
-   "tipo": "settore",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2023-01-23",
-   "livello": 12,
-   "ampiezza": 90.9,
-   "ampiezza_un_mese_fa": 50,
-   "titoli_sopra": 20,
-   "titoli_totali": 22,
-   "titoli_al_livello": 2,
-   "titoli_che_mancano": 18,
-   "punti_dal_livello": 78.9,
    "drawdown": -0.1,
    "percentile_drawdown": 10
   },
@@ -305,7 +305,7 @@
    "titoli_che_mancano": 18,
    "punti_dal_livello": 58.3,
    "drawdown": -1,
-   "percentile_drawdown": 24
+   "percentile_drawdown": 23
   },
   {
    "etf": "OMX-STOCKHOLM-30",
@@ -316,15 +316,15 @@
    "stato_nome": "Normale",
    "dal": "2025-04-16",
    "livello": 12,
-   "ampiezza": 73.3,
+   "ampiezza": 76.7,
    "ampiezza_un_mese_fa": 66.7,
-   "titoli_sopra": 22,
+   "titoli_sopra": 23,
    "titoli_totali": 30,
    "titoli_al_livello": 3,
-   "titoli_che_mancano": 19,
-   "punti_dal_livello": 61.3,
-   "drawdown": -1.4,
-   "percentile_drawdown": 31
+   "titoli_che_mancano": 20,
+   "punti_dal_livello": 64.7,
+   "drawdown": -1.1,
+   "percentile_drawdown": 28
   },
   {
    "etf": "IBEX-35",
@@ -335,13 +335,13 @@
    "stato_nome": "Normale",
    "dal": "2022-10-13",
    "livello": 12,
-   "ampiezza": 68.6,
+   "ampiezza": 71.4,
    "ampiezza_un_mese_fa": 48.6,
-   "titoli_sopra": 24,
+   "titoli_sopra": 25,
    "titoli_totali": 35,
    "titoli_al_livello": 4,
-   "titoli_che_mancano": 20,
-   "punti_dal_livello": 56.6,
+   "titoli_che_mancano": 21,
+   "punti_dal_livello": 59.4,
    "drawdown": -3.3,
    "percentile_drawdown": 35
   },
@@ -361,8 +361,8 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 22,
    "punti_dal_livello": 51.3,
-   "drawdown": -4.9,
-   "percentile_drawdown": 59
+   "drawdown": -4.8,
+   "percentile_drawdown": 58
   },
   {
    "etf": "BENI-DI-PRIMA-NECESSITA",
@@ -384,6 +384,25 @@
    "percentile_drawdown": 49
   },
   {
+   "etf": "CAC-40",
+   "nome": "CAC 40",
+   "codice": "CAC 40",
+   "tipo": "indice",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2022-10-17",
+   "livello": 11,
+   "ampiezza": 65,
+   "ampiezza_un_mese_fa": 42.5,
+   "titoli_sopra": 26,
+   "titoli_totali": 40,
+   "titoli_al_livello": 4,
+   "titoli_che_mancano": 22,
+   "punti_dal_livello": 54,
+   "drawdown": -3.7,
+   "percentile_drawdown": 42
+  },
+  {
    "etf": "SANITA",
    "nome": "Sanità",
    "codice": "Sanità",
@@ -392,13 +411,13 @@
    "stato_nome": "Normale",
    "dal": "2026-08-20",
    "livello": 24,
-   "ampiezza": 90.6,
+   "ampiezza": 93.8,
    "ampiezza_un_mese_fa": 87.5,
-   "titoli_sopra": 29,
+   "titoli_sopra": 30,
    "titoli_totali": 32,
    "titoli_al_livello": 7,
-   "titoli_che_mancano": 22,
-   "punti_dal_livello": 66.6,
+   "titoli_che_mancano": 23,
+   "punti_dal_livello": 69.8,
    "drawdown": 0,
    "percentile_drawdown": 0
   },
@@ -420,25 +439,6 @@
    "punti_dal_livello": 55.5,
    "drawdown": -1.2,
    "percentile_drawdown": 27
-  },
-  {
-   "etf": "CAC-40",
-   "nome": "CAC 40",
-   "codice": "CAC 40",
-   "tipo": "indice",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2022-10-17",
-   "livello": 11,
-   "ampiezza": 67.5,
-   "ampiezza_un_mese_fa": 42.5,
-   "titoli_sopra": 27,
-   "titoli_totali": 40,
-   "titoli_al_livello": 4,
-   "titoli_che_mancano": 23,
-   "punti_dal_livello": 56.5,
-   "drawdown": -3.7,
-   "percentile_drawdown": 42
   },
   {
    "etf": "FTSE-MIB",
@@ -506,15 +506,15 @@
    "stato_nome": "Normale",
    "dal": "2022-07-29",
    "livello": 6,
-   "ampiezza": 70.5,
+   "ampiezza": 73.7,
    "ampiezza_un_mese_fa": 61.1,
-   "titoli_sopra": 67,
+   "titoli_sopra": 70,
    "titoli_totali": 95,
    "titoli_al_livello": 5,
-   "titoli_che_mancano": 62,
-   "punti_dal_livello": 64.5,
-   "drawdown": -1.3,
-   "percentile_drawdown": 30
+   "titoli_che_mancano": 65,
+   "punti_dal_livello": 67.7,
+   "drawdown": -1.2,
+   "percentile_drawdown": 28
   }
  ],
  "nota": "Stati calcolati con i livelli blu predefiniti (europa.json → soglie, altrimenti il 5° percentile dell'ampiezza dal 2005) e le regole di signals.js."
