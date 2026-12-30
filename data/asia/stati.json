@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-29",
- "generato": "2026-12-29T13:46:16Z",
+ "generato": "2026-12-30T03:06:46Z",
  "ritardo": {
-  "attesa": "2026-12-28",
+  "attesa": "2026-12-29",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-30",
- "ampiezza_indice": 38,
+ "ampiezza_indice": 38.1,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-07",
-  "ampiezza": 38,
+  "ampiezza": 38.1,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -177,8 +177,8 @@
    "titoli_al_livello": 42,
    "titoli_che_mancano": 4,
    "punti_dal_livello": 2,
-   "drawdown": -4.3,
-   "percentile_drawdown": 43,
+   "drawdown": -4.7,
+   "percentile_drawdown": 46,
    "per_il_trigger": {
     "punti_che_mancano": 3,
     "ampiezza_obiettivo": 26,
@@ -244,7 +244,7 @@
    "titoli_al_livello": 25,
    "titoli_che_mancano": 4,
    "punti_dal_livello": 2.5,
-   "drawdown": -20,
+   "drawdown": -20.2,
    "percentile_drawdown": 89
   },
   {
@@ -263,8 +263,8 @@
    "titoli_al_livello": 10,
    "titoli_che_mancano": 21,
    "punti_dal_livello": 41,
-   "drawdown": -5.5,
-   "percentile_drawdown": 52
+   "drawdown": -5.2,
+   "percentile_drawdown": 50
   },
   {
    "etf": "ASIA-ENERGIA",
@@ -282,8 +282,8 @@
    "titoli_al_livello": 3,
    "titoli_che_mancano": 5,
    "punti_dal_livello": 12.5,
-   "drawdown": -14.7,
-   "percentile_drawdown": 82
+   "drawdown": -14.1,
+   "percentile_drawdown": 80
   },
   {
    "etf": "ASIA-COMUNICAZIONI",
@@ -301,8 +301,8 @@
    "titoli_al_livello": 15,
    "titoli_che_mancano": 8,
    "punti_dal_livello": 14.4,
-   "drawdown": -7.4,
-   "percentile_drawdown": 78
+   "drawdown": -7,
+   "percentile_drawdown": 76
   },
   {
    "etf": "ASIA-IMMOBILIARE",
@@ -320,8 +320,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 12,
    "punti_dal_livello": 46.3,
-   "drawdown": -8.2,
-   "percentile_drawdown": 56
+   "drawdown": -8.3,
+   "percentile_drawdown": 57
   },
   {
    "etf": "ASIA-UTILITY",
@@ -339,8 +339,8 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 16,
    "punti_dal_livello": 40.1,
-   "drawdown": -0.2,
-   "percentile_drawdown": 13
+   "drawdown": 0,
+   "percentile_drawdown": 0
   },
   {
    "etf": "ASIA-SANITA",
@@ -358,8 +358,8 @@
    "titoli_al_livello": 19,
    "titoli_che_mancano": 20,
    "punti_dal_livello": 28.5,
-   "drawdown": -1.7,
-   "percentile_drawdown": 33
+   "drawdown": -1.8,
+   "percentile_drawdown": 34
   },
   {
    "etf": "ASIA-BENI-DI-PRIMA-NECESSITA",
@@ -377,8 +377,8 @@
    "titoli_al_livello": 26,
    "titoli_che_mancano": 21,
    "punti_dal_livello": 23.4,
-   "drawdown": -3.3,
-   "percentile_drawdown": 56
+   "drawdown": -3.1,
+   "percentile_drawdown": 54
   },
   {
    "etf": "ASIA-CONSUMI-DISCREZIONALI",
@@ -396,8 +396,8 @@
    "titoli_al_livello": 22,
    "titoli_che_mancano": 24,
    "punti_dal_livello": 22.8,
-   "drawdown": -0.9,
-   "percentile_drawdown": 25
+   "drawdown": -1,
+   "percentile_drawdown": 27
   },
   {
    "etf": "HANG-SENG",
@@ -434,27 +434,8 @@
    "titoli_al_livello": 7,
    "titoli_che_mancano": 25,
    "punti_dal_livello": 49.3,
-   "drawdown": -1.6,
-   "percentile_drawdown": 26
-  },
-  {
-   "etf": "ASIA-INDUSTRIALI",
-   "nome": "Industriali",
-   "codice": "Industriali",
-   "tipo": "settore",
-   "stato": "normale",
-   "stato_nome": "Normale",
-   "dal": "2026-11-27",
-   "livello": 17,
-   "ampiezza": 38.2,
-   "ampiezza_un_mese_fa": 31.4,
-   "titoli_sopra": 73,
-   "titoli_totali": 191,
-   "titoli_al_livello": 32,
-   "titoli_che_mancano": 41,
-   "punti_dal_livello": 21.2,
-   "drawdown": -2.6,
-   "percentile_drawdown": 41
+   "drawdown": -1.8,
+   "percentile_drawdown": 28
   },
   {
    "etf": "ASIA-FINANZIARI",
@@ -476,6 +457,25 @@
    "percentile_drawdown": 21
   },
   {
+   "etf": "ASIA-INDUSTRIALI",
+   "nome": "Industriali",
+   "codice": "Industriali",
+   "tipo": "settore",
+   "stato": "normale",
+   "stato_nome": "Normale",
+   "dal": "2026-11-27",
+   "livello": 17,
+   "ampiezza": 38.7,
+   "ampiezza_un_mese_fa": 31.4,
+   "titoli_sopra": 74,
+   "titoli_totali": 191,
+   "titoli_al_livello": 32,
+   "titoli_che_mancano": 42,
+   "punti_dal_livello": 21.7,
+   "drawdown": -2.6,
+   "percentile_drawdown": 42
+  },
+  {
    "etf": "CSI-300",
    "nome": "CSI 300",
    "codice": "CSI 300",
@@ -484,15 +484,15 @@
    "stato_nome": "Normale",
    "dal": "2026-10-26",
    "livello": 13,
-   "ampiezza": 35.8,
+   "ampiezza": 36.1,
    "ampiezza_un_mese_fa": 35.1,
-   "titoli_sopra": 107,
+   "titoli_sopra": 108,
    "titoli_totali": 299,
    "titoli_al_livello": 39,
-   "titoli_che_mancano": 68,
-   "punti_dal_livello": 22.8,
-   "drawdown": -2.6,
-   "percentile_drawdown": 26
+   "titoli_che_mancano": 69,
+   "punti_dal_livello": 23.1,
+   "drawdown": -3,
+   "percentile_drawdown": 29
   },
   {
    "etf": "NIKKEI-225",
