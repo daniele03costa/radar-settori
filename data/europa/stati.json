@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-29",
- "generato": "2026-12-30T03:00:12Z",
+ "generato": "2026-12-30T07:50:58Z",
  "ritardo": {
   "attesa": "2026-12-29",
   "sedute": 0
@@ -419,7 +419,7 @@
    "titoli_che_mancano": 23,
    "punti_dal_livello": 69.8,
    "drawdown": -0.2,
-   "percentile_drawdown": 18
+   "percentile_drawdown": 17
   },
   {
    "etf": "DAX",
@@ -467,14 +467,14 @@
    "stato": "normale",
    "stato_nome": "Normale",
    "dal": "2025-04-10",
-   "livello": 18,
+   "livello": 19,
    "ampiezza": 69.7,
    "ampiezza_un_mese_fa": 61.6,
    "titoli_sopra": 69,
    "titoli_totali": 99,
-   "titoli_al_livello": 17,
-   "titoli_che_mancano": 52,
-   "punti_dal_livello": 51.7,
+   "titoli_al_livello": 18,
+   "titoli_che_mancano": 51,
+   "punti_dal_livello": 50.7,
    "drawdown": -0.3,
    "percentile_drawdown": 11
   },
