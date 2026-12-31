@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-30",
- "generato": "2026-12-31T03:12:56Z",
+ "generato": "2026-12-31T13:19:56Z",
  "ritardo": {
   "attesa": "2026-12-30",
   "sedute": 0
  },
  "prossima_seduta": "2026-12-31",
- "ampiezza_indice": 44,
+ "ampiezza_indice": 44.4,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-27",
-  "ampiezza": 44,
+  "ampiezza": 44.4,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -130,15 +130,15 @@
    "stato_nome": "Trigger",
    "dal": "2026-12-29",
    "livello": 18,
-   "ampiezza": 46.2,
+   "ampiezza": 38.5,
    "ampiezza_un_mese_fa": 38.5,
-   "titoli_sopra": 6,
+   "titoli_sopra": 5,
    "titoli_totali": 13,
    "titoli_al_livello": 2,
-   "titoli_che_mancano": 4,
-   "punti_dal_livello": 28.2,
-   "drawdown": -19.4,
-   "percentile_drawdown": 81,
+   "titoli_che_mancano": 3,
+   "punti_dal_livello": 20.5,
+   "drawdown": -20,
+   "percentile_drawdown": 82,
    "trigger": {
     "data": "2026-12-29",
     "conferme": [
@@ -163,7 +163,7 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 0,
    "punti_dal_livello": -2.1,
-   "drawdown": -22,
+   "drawdown": -22.1,
    "percentile_drawdown": 88,
    "per_il_trigger": {
     "punti_che_mancano": 7.1,
@@ -182,13 +182,13 @@
    "stato_nome": "Zona blu",
    "dal": "2026-12-16",
    "livello": 19,
-   "ampiezza": 31.6,
+   "ampiezza": 32.9,
    "ampiezza_un_mese_fa": 48.7,
-   "titoli_sopra": 24,
+   "titoli_sopra": 25,
    "titoli_totali": 76,
    "titoli_al_livello": 14,
-   "titoli_che_mancano": 10,
-   "punti_dal_livello": 12.6,
+   "titoli_che_mancano": 11,
+   "punti_dal_livello": 13.9,
    "drawdown": -19.6,
    "percentile_drawdown": 86,
    "per_il_trigger": {
@@ -229,13 +229,13 @@
    "stato_nome": "Cooldown",
    "dal": "2026-12-24",
    "livello": 24,
-   "ampiezza": 29.6,
+   "ampiezza": 33.3,
    "ampiezza_un_mese_fa": 48.1,
-   "titoli_sopra": 8,
+   "titoli_sopra": 9,
    "titoli_totali": 27,
    "titoli_al_livello": 6,
-   "titoli_che_mancano": 2,
-   "punti_dal_livello": 5.6,
+   "titoli_che_mancano": 3,
+   "punti_dal_livello": 9.3,
    "drawdown": -11.5,
    "percentile_drawdown": 66
   },
@@ -293,7 +293,7 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 3,
    "punti_dal_livello": 49.7,
-   "drawdown": -16.7,
+   "drawdown": -16.8,
    "percentile_drawdown": 66
   },
   {
@@ -312,8 +312,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 54.7,
-   "drawdown": -0.6,
-   "percentile_drawdown": 15
+   "drawdown": -0.8,
+   "percentile_drawdown": 16
   },
   {
    "etf": "EM-CONSUMI-DISCREZIONALI",
@@ -331,8 +331,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 8,
    "punti_dal_livello": 27.9,
-   "drawdown": -16.9,
-   "percentile_drawdown": 78
+   "drawdown": -16.6,
+   "percentile_drawdown": 77
   },
   {
    "etf": "EM-BENI-DI-PRIMA-NECESSITA",
@@ -343,15 +343,15 @@
    "stato_nome": "Normale",
    "dal": "2026-11-03",
    "livello": 29,
-   "ampiezza": 58.1,
+   "ampiezza": 61.3,
    "ampiezza_un_mese_fa": 64.5,
-   "titoli_sopra": 18,
+   "titoli_sopra": 19,
    "titoli_totali": 31,
    "titoli_al_livello": 9,
-   "titoli_che_mancano": 9,
-   "punti_dal_livello": 29.1,
-   "drawdown": -6,
-   "percentile_drawdown": 61
+   "titoli_che_mancano": 10,
+   "punti_dal_livello": 32.3,
+   "drawdown": -5.6,
+   "percentile_drawdown": 59
   },
   {
    "etf": "S-P-IPSA",
@@ -388,8 +388,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 48.7,
-   "drawdown": -5.1,
-   "percentile_drawdown": 52
+   "drawdown": -5,
+   "percentile_drawdown": 51
   },
   {
    "etf": "WIG20",
@@ -407,8 +407,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 15,
    "punti_dal_livello": 75,
-   "drawdown": -1,
-   "percentile_drawdown": 20
+   "drawdown": -1.4,
+   "percentile_drawdown": 24
   },
   {
    "etf": "EM-FINANZIARI",
@@ -427,7 +427,7 @@
    "titoli_che_mancano": 18,
    "punti_dal_livello": 32.5,
    "drawdown": -6.9,
-   "percentile_drawdown": 60
+   "percentile_drawdown": 59
   },
   {
    "etf": "S-P-BMV-IPC",
