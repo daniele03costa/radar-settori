@@ -1,17 +1,17 @@
 {
  "aggiornato": "2026-12-31",
- "generato": "2027-01-01T03:23:03Z",
+ "generato": "2027-01-01T13:51:53Z",
  "ritardo": {
   "attesa": "2026-12-31",
   "sedute": 0
  },
  "prossima_seduta": "2027-01-04",
- "ampiezza_indice": 44,
+ "ampiezza_indice": 44.4,
  "ampiezza_stato": {
   "stato": "normale",
   "stato_nome": "Normale",
   "dal": "2020-04-27",
-  "ampiezza": 44,
+  "ampiezza": 44.4,
   "soglie": {
    "attenzione": 20,
    "zona_rossa": 15
@@ -137,8 +137,8 @@
    "titoli_al_livello": 2,
    "titoli_che_mancano": 3,
    "punti_dal_livello": 20.5,
-   "drawdown": -20.1,
-   "percentile_drawdown": 82,
+   "drawdown": -19.8,
+   "percentile_drawdown": 81,
    "trigger": {
     "data": "2026-12-29",
     "conferme": [
@@ -156,17 +156,17 @@
    "stato_nome": "Zona blu",
    "dal": "2026-11-19",
    "livello": 23,
-   "ampiezza": 20.9,
+   "ampiezza": 23.3,
    "ampiezza_un_mese_fa": 23.3,
-   "titoli_sopra": 9,
+   "titoli_sopra": 10,
    "titoli_totali": 43,
    "titoli_al_livello": 9,
-   "titoli_che_mancano": 0,
-   "punti_dal_livello": -2.1,
-   "drawdown": -22.1,
+   "titoli_che_mancano": 1,
+   "punti_dal_livello": 0.3,
+   "drawdown": -21.3,
    "percentile_drawdown": 88,
    "per_il_trigger": {
-    "punti_che_mancano": 7.1,
+    "punti_che_mancano": 4.7,
     "ampiezza_obiettivo": 28,
     "conferme_presenti": [],
     "conferme_necessarie": 2,
@@ -210,13 +210,13 @@
    "stato_nome": "Attenzione",
    "dal": "2026-09-14",
    "livello": 25,
-   "ampiezza": 36.6,
+   "ampiezza": 39,
    "ampiezza_un_mese_fa": 41.5,
-   "titoli_sopra": 15,
+   "titoli_sopra": 16,
    "titoli_totali": 41,
    "titoli_al_livello": 10,
-   "titoli_che_mancano": 5,
-   "punti_dal_livello": 11.6,
+   "titoli_che_mancano": 6,
+   "punti_dal_livello": 14,
    "drawdown": -14.6,
    "percentile_drawdown": 91
   },
@@ -274,8 +274,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 2,
    "punti_dal_livello": 16,
-   "drawdown": -13.4,
-   "percentile_drawdown": 74
+   "drawdown": -13.7,
+   "percentile_drawdown": 75
   },
   {
    "etf": "EM-SANITA",
@@ -312,8 +312,8 @@
    "titoli_al_livello": 1,
    "titoli_che_mancano": 7,
    "punti_dal_livello": 54.7,
-   "drawdown": -0.9,
-   "percentile_drawdown": 17
+   "drawdown": -0.6,
+   "percentile_drawdown": 15
   },
   {
    "etf": "EM-CONSUMI-DISCREZIONALI",
@@ -350,8 +350,8 @@
    "titoli_al_livello": 9,
    "titoli_che_mancano": 10,
    "punti_dal_livello": 32.3,
-   "drawdown": -5.7,
-   "percentile_drawdown": 60
+   "drawdown": -5.6,
+   "percentile_drawdown": 59
   },
   {
    "etf": "S-P-IPSA",
@@ -388,8 +388,8 @@
    "titoli_al_livello": 4,
    "titoli_che_mancano": 14,
    "punti_dal_livello": 48.7,
-   "drawdown": -5.4,
-   "percentile_drawdown": 54
+   "drawdown": -4.8,
+   "percentile_drawdown": 50
   },
   {
    "etf": "WIG20",
