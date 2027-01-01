@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-31",
- "generato": "2027-01-01T03:12:45Z",
+ "generato": "2027-01-01T13:05:49Z",
  "ritardo": {
   "attesa": "2026-12-30",
   "sedute": 0
@@ -342,7 +342,7 @@
    "titoli_al_livello": 5,
    "titoli_che_mancano": 21,
    "punti_dal_livello": 48.9,
-   "drawdown": -5.1,
+   "drawdown": -5,
    "percentile_drawdown": 60
   },
   {
@@ -362,7 +362,7 @@
    "titoli_che_mancano": 22,
    "punti_dal_livello": 66.6,
    "drawdown": -0.2,
-   "percentile_drawdown": 17
+   "percentile_drawdown": 16
   },
   {
    "etf": "CAC-40",
@@ -467,14 +467,14 @@
    "stato": "normale",
    "stato_nome": "Normale",
    "dal": "2025-04-10",
-   "livello": 18,
+   "livello": 19,
    "ampiezza": 66.7,
    "ampiezza_un_mese_fa": 66.7,
    "titoli_sopra": 66,
    "titoli_totali": 99,
-   "titoli_al_livello": 17,
-   "titoli_che_mancano": 49,
-   "punti_dal_livello": 48.7,
+   "titoli_al_livello": 18,
+   "titoli_che_mancano": 48,
+   "punti_dal_livello": 47.7,
    "drawdown": -0.2,
    "percentile_drawdown": 9
   },
