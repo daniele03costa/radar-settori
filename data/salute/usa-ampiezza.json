@@ -1,14 +1,14 @@
 {
  "passo": "usa-ampiezza",
  "esito": "avvisi",
- "ultimo_tentativo": "2026-12-31T12:38:05Z",
- "ultimo_successo": "2026-12-31T12:38:05Z",
+ "ultimo_tentativo": "2027-01-01T03:11:12Z",
+ "ultimo_successo": "2027-01-01T03:11:12Z",
  "errori_di_fila": 0,
  "messaggio": "",
  "avvisi": [
   "Storico composizione non disponibile ('start_date'): uso solo i titoli attuali"
  ],
- "aggiornato": "2026-12-30",
+ "aggiornato": "2026-12-31",
  "settori": 12,
  "titoli": 528
 }

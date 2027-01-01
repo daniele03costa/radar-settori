@@ -1,8 +1,8 @@
 {
  "passo": "miei",
  "esito": "ok",
- "ultimo_tentativo": "2026-12-31T12:38:20Z",
- "ultimo_successo": "2026-12-31T12:38:20Z",
+ "ultimo_tentativo": "2027-01-01T03:11:29Z",
+ "ultimo_successo": "2027-01-01T03:11:29Z",
  "errori_di_fila": 0,
  "messaggio": "",
  "avvisi": [],
@@ -10,5 +10,5 @@
  "mancanti": [
   "ISGR"
  ],
- "aggiornato": "2026-12-30"
+ "aggiornato": "2026-12-31"
 }
