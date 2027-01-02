@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-31",
- "generato": "2027-01-02T02:59:25Z",
+ "generato": "2027-01-02T12:27:51Z",
  "inizio": "2005-01-03",
  "calendario": "feriale",
  "regione": "Asia",
@@ -94,7 +94,7 @@
    "sopra": 13,
    "soglia_default": 11,
    "dd": -12.4,
-   "ultimo": 28597.33,
+   "ultimo": 28597.32,
    "prezzo_tipo": "paniere",
    "titoli": 35,
    "m1_eur": -0.6,
